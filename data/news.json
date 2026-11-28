@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-11-28T23:00:07.817750+00:00",
+  "updatedAt": "2026-11-28T23:59:41.361503+00:00",
   "articles": [
-    {
-      "title": "Match of the Day",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00351f4?at_medium=RSS&at_campaign=rss",
-      "description": "Highlights from four Premier League matches, including Manchester United v Brentford.",
-      "source": "BBC Sport",
-      "pubDate": "2026-11-29T09:00:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp681.jpg"
-    },
     {
       "title": "La Liga condemns racist abuse of Williams brothers",
       "link": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
@@ -47,7 +39,7 @@
       "description": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
       "source": "BBC Sport",
       "pubDate": "2026-11-28T21:26:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5563/live/38d73080-eb6f-11f1-a306-ff3ced3f36cb.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bad/live/ce6bb920-eb85-11f1-99a1-253766e7ad8b.png"
     },
     {
       "title": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
@@ -114,14 +106,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3183/live/dc9181e0-eb5f-11f1-9cf7-135cfa88f02c.jpg"
     },
     {
-      "title": "Bevestigde transfers van spelers naar FC Haak-Bir - www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUFOeVZjSUxkQ2tDdG44ZFpHWjNwVlpObEFJU29IN0JPQTBablRoUGd1bU5iZ1dkYUR6VDAzTENIcGFOMWcxWDUxd3ZKX3NoUTFNNEpwMTY5Wnp3dW84ZFJWRC16R3BrZmllWU4wczZ5b2FWcG83X1ZPV29PVlpQXw?oc=5",
-      "description": "Bevestigde transfers van spelers naar FC Haak-Bir www.footballtransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-11-28T19:47:50+00:00",
-      "image": ""
-    },
-    {
       "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
       "description": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
@@ -152,14 +136,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-11-28T19:30:00+00:00",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-leif-davis-premier-league_7419110.jpg?20261128185024"
-    },
-    {
-      "title": "GVVV ongeslagen onder leiding van trainer Jord Roos - Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0M2bDZrTDJxMzhnWDFkWHZyYnNnYjJxUlFXSlQ1eGFYTU5qWFo1M25meS1HUEtkWmVQTUtHMHFnaXZfa3MyWEdCNDhXaTRFSldYb1Z6REZNWjBUckhVLVhWdnJ5bEE2UkQtU0FNUEd0UHJDREVXQnBBbUZuTmxmMTZtYmllMWR1U0xfVTJ0WXI1aERieWc?oc=5",
-      "description": "GVVV ongeslagen onder leiding van trainer Jord Roos Head Topics",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-28T19:28:00+00:00",
-      "image": ""
     },
     {
       "title": "West Ham latest: Injured Bowen to have scan on Sunday, reveals Parker",
@@ -538,6 +514,14 @@
       "image": ""
     },
     {
+      "title": "Ajax-trainer Míchel Sánchez openhartig over angstklachten - ESPN.nl",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOem9rbWRpb2xINXhRWkRKcE01cDMxS2pZbnpqSUZhdlBZYXVVQnVOSmZpek5iQjlCS2FHclZab3lxQXpIN0ZWX2RnQ0gyT2E4aS1EQTBaamtjRVZrU2NUenJORUNEcG51S3Q1WUc1Mk1BYjNiSzFJWGx0MElsNWVHU1RlLThlOW5URm5r?oc=5",
+      "description": "Ajax-trainer Míchel Sánchez openhartig over angstklachten ESPN.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-28T11:40:47+00:00",
+      "image": ""
+    },
+    {
       "title": "Thiago Silva verlengt op zijn 42e in Brazilië - Voetbalkrant.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1VnZmlpSWRTb1VKNUlBRGV2Tks0TXdpdk94bm9reTJrN1JwSTJ5N2c2QUJ2andvaUppMjFZQ0lrRTJaSEEzVEtFOFYxZ1NzMzRCVDlzcFo0d0lsMEpmT3dqY3BaRnRXcGI4a2diY19IYl8wRXNQcXNFNmM1R1ZUYjhmbkRGTHdOOGJicFhPM044ZlJrS0xiQU1FWl9iTmxvdHfSAacBQVVfeXFMT0pTV0drTTVqUmJTTlc0TXR3cWRhWHZ5dnZXQURwZ21WUlplQjQzdWZvUjdDbkNrUDNQYVMxZmxUT01xR19NREU3aGF0dF9OTmFfLXlDZVFOU2VWRHE4ME1IR0JlR3FocXdkNDdxR05XY3dHc2d1d0ZwM0RUX09XVTgxenlpMWZmdXhxeThSZGlyTHFCcG1tR05wQ01GdXJuRWdGTEF2cDA?oc=5",
       "description": "Thiago Silva verlengt op zijn 42e in Brazilië Voetbalkrant.com",
@@ -578,6 +562,14 @@
       "image": ""
     },
     {
+      "title": "De Cambuur Curse slaat weer toe: Sparta-trainer Rogier Meijer slaapt vast niet lekker - AD.nl",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWjZXeWN6MG5BSFBxQlBIeWFUazUyUTNDWjBMS0hCcDZKTERVa2xJVEthUzk3RW9PQ0d0NkhGRFlielBsWmNDWGlWUlBCb3kxLTE1X1FVWmRrSVlzaXZqUllMMzRZWjBxdU5OUHZlT1FTbklqb200cWY2YU9yWHNCMDFURTFlTS1IRndScWZfeE5GeGVoT2U2cjRndFlhUzktRjA2ZnpmT0Q1YmpSUllkMHBKTkFveHllQ2ZDVmIwRXBFUUxGLUJRVDlSS0tiQQ?oc=5",
+      "description": "De Cambuur Curse slaat weer toe: Sparta-trainer Rogier Meijer slaapt vast niet lekker AD.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-28T10:00:16+00:00",
+      "image": ""
+    },
+    {
       "title": "Rigaux wilde deze grote naam naar Club halen - Voetbal24.be",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnY5R2FsNE1VOXVZVmFiT3prZHBnT2FCbzQtYzVfdnR2UmxXTjNDakU4OWtycnM1MlU0X0VYZEhZQnlBY09WQktDZER1dHRqV2FtOFgwQWNfaHpqNTNzem9Ha1QwSE5ySms3SVJRT2dyczlhWTlDbmhFWG1VclRqOQ?oc=5",
       "description": "Rigaux wilde deze grote naam naar Club halen Voetbal24.be",
@@ -591,14 +583,6 @@
       "description": "Adelgaard eerlijk over FC Twente-transfer: \"Dat heeft geholpen\" Twentefans.nl",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-11-28T09:44:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "'PSV wil ex-speler Club Brugge Jashari weghalen bij AC Milan' - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNejZVeGlCeENGcUZwMVhlSnRCNTBta0FQMFN5X0RGalFjUnl1ZXRGOVdlSmFkaVRNbm92SXY5QTJsU1hOYlEtQkxnMVRvUlk1NjQyZjA5eTNGRnVIdGdmMlRYUXlCaXdRanc4ZWdIeklQMkREXzFXMW0tSXRzbV9vay1jajBqOUlJbFZYSlFHRFRxUFF5ampPYQ?oc=5",
-      "description": "'PSV wil ex-speler Club Brugge Jashari weghalen bij AC Milan' VoetbalPrimeur.be",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-11-28T09:43:00+00:00",
       "image": ""
     },
     {
@@ -639,6 +623,22 @@
       "description": "PSV meldt zich voor transfer Ardon Jashari van AC Milan FootballTransfers.com",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-11-28T08:18:42+00:00",
+      "image": ""
+    },
+    {
+      "title": "Ranking the Premier League's ultimate free-kick specialists",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
+      "description": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
+      "source": "BBC Sport",
+      "pubDate": "2026-11-28T08:14:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9c/live/aafa5b20-e8fd-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "title": "Jaap Stam heeft spijt van korte periode als trainer van Feyenoord - Nieuwskoerier.nl",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVZXLWpSR0E0VkFiZDc3emZ1Si0zbmxsMFNCb0ptNnVRN2J3M3BGbEItalVCRm5pVTJaazhnTWgtd0tTNExlMzBORTNDMTAwaU1HN3JoS3FZd2xXOGRMaUpMQlhteW5scXJUaFdEbm9hMS0wWF9IQUlBTjd5QUpwNzlpbXFnLVo5MDJOWFJ0ejBSdlJoRm8tYnB2NXJZbFE4TUVvNlQ4WjEyV0lUSFd0WnQ2Yk9ZY3c?oc=5",
+      "description": "Jaap Stam heeft spijt van korte periode als trainer van Feyenoord Nieuwskoerier.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-28T08:00:00+00:00",
       "image": ""
     }
   ]
