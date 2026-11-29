@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-11-29T13:24:57.503525+00:00",
+  "updatedAt": "2026-11-29T15:02:59.430031+00:00",
   "articles": [
+    {
+      "title": "Moyes praises 'excellent' Everton players after derby draw",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o?at_medium=RSS&at_campaign=rss",
+      "description": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+      "source": "BBC Sport",
+      "pubDate": "2026-11-29T14:51:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3f3/live/d1530f40-ec01-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Point not good enough for Liverpool - Iraola",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+      "description": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+      "source": "BBC Sport",
+      "pubDate": "2026-11-29T14:45:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Raya arrives with Arsenal squad for Man City clash LIVE!",
+      "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T14:40:00+00:00",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-now-tv-premier-league_7417664.jpg?20261127091930"
+    },
+    {
+      "title": "Arsenal vs Man City team news and build-up LIVE!",
+      "link": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
+      "description": "",
+      "source": "Sky Premier League",
+      "pubDate": "2026-11-29T14:40:00+00:00",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-now-tv-premier-league_7417664.jpg?20261127091930"
+    },
+    {
+      "title": "'Don't ruin my day!' - Ferdinand chats F1 then goes in on Man Utd woes!",
+      "link": "https://www.skysports.com/watch/video/13617961/qatar-gp-rio-ferdinand-chats-f1-then-goes-in-on-man-utd-woes",
+      "description": "Rio Ferdinand discusses Kimi Antonelli's sensational season in F1 and shares his throughts on Man Utd woes.",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T14:24:00+00:00",
+      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-rio-ferdinand-f1_7419549.jpg?20261129143032"
+    },
+    {
+      "title": "Liverpool latest: Iraola bemoans 'sloppy' performance in Merseyside derby",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T14:19:00+00:00",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+    },
+    {
+      "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner",
+      "link": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+      "description": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T14:15:00+00:00",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-everton_7419433.jpg?20261129121426"
+    },
+    {
+      "title": "Points shared in entertaining Merseyside derby",
+      "link": "https://www.skysports.com/watch/video/13617950/everton-1-1-liverpool-premier-league-highlights",
+      "description": "FREE TO WATCH: Highlights from Everton’s match against Liverpool in the Premier League.",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T14:06:00+00:00",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-liverpool-everton_7419494.jpg?20261129140153"
+    },
+    {
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+      "description": "How Everton and Liverpool's players rated in their Premier League match",
+      "source": "BBC Sport",
+      "pubDate": "2026-11-29T13:53:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f0b/live/c097f670-ebf7-11f1-a13d-afbe46c7013a.jpg"
+    },
+    {
+      "title": "Swansea thrash Cardiff in South Wales derby",
+      "link": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710",
+      "description": "Swansea claimed the South Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship play-off places.",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T13:50:00+00:00",
+      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-efl-championship_7419445.jpg?20261129122306"
+    },
+    {
+      "title": "Can Celtic reclaim top spot vs Hearts LIVE on Sky!",
+      "link": "https://www.skysports.com/football/hearts-vs-celtic/live/558419",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T13:35:00+00:00",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-martin-oneill-wouter_7380149.jpg?20261018184257"
+    },
+    {
+      "title": "Park out of England's World-Cup play-off against Ukraine",
+      "link": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-11-29T13:18:00+00:00",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-jess-park-england_7419465.jpg?20261129131757"
+    },
     {
       "title": "Fulham latest: Bobb to undergo scan on groin injury",
       "link": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -18,36 +114,36 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg"
     },
     {
-      "title": "Scott on Bournemouth bench vs Fulham LIVE!",
+      "title": "Fulham level against Bournemouth as Bassey reprieved for error LIVE!",
       "link": "https://www.skysports.com/football/fulham-vs-bournemouth/live/559558",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-11-29T12:35:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-fulham_7414205.jpg?20261123092515"
+      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-rodrigo-muniz-fulham_7419557.jpg?20261129143846"
     },
     {
-      "title": "Frank makes seven Palace changes ahead of PL Selhurst bow vs Hull LIVE!",
+      "title": "McBurnie heads Hull in front at Crystal Palace LIVE!",
       "link": "https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-11-29T12:30:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7414207.jpg?20261123092547"
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-hull_7419581.jpg?20261129145140"
     },
     {
-      "title": "Spurs make SIX changes at Sunderland as Tonali returns LIVE!",
+      "title": "Ten-man Sunderland miss chance to equalise against Tottenham LIVE!",
       "link": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/live/559563",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-11-29T12:25:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-sunderland_7414204.jpg?20261123092444"
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-james-maddison-spurs_7419570.jpg?20261129144609"
     },
     {
-      "title": "Brighton without Dunk as Livramento starts for Newcastle LIVE!",
+      "title": "Newcastle in front at Brighton through Barnes penalty LIVE!",
       "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/live/559555",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-11-29T12:15:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-brighton_7414209.jpg?20261123092616"
+      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-harvey-barnes-premier-league_7419547.jpg?20261129142810"
     },
     {
       "title": "Bristol Rovers sack Evans after latest home defeat",
@@ -66,11 +162,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a01d/live/2d053140-ebe1-11f1-8b3e-2f7fe53d3e04.jpg"
     },
     {
-      "title": "Van 't Schip stopt als trainer Kazachstan: keuze op emotie voor Scott Mann - Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGJzTzNOeklLTkotcUZfV3VLb2laRF9TT3JkSEZ4RDFRQ0FlVWt1UVlQal95dkVicHZVWmpsZDIxZXIzUVUzdm1CMFc3cjVJbnpoMXVQRU1RQi1BZ29TYzlLeF9HZ0RQbUpxemtsRzc2VWZ2OEt0dERpbFlfTEVtZXZPdlVDZE5xUnlSSlp3MXRKWUp5Zk0xTmdhWkM?oc=5",
-      "description": "Van 't Schip stopt als trainer Kazachstan: keuze op emotie voor Scott Mann Head Topics",
+      "title": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen - AD.nl",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWndPSDdob2pMOUo0U2JyOC1VSjZuajEtbnhsRmpyb1UteUZDY0ZpTDM5QWcyX0tCUk45MnFqazdQRldleGg1UGNGeWlLZGtpQ3hYUWhWOXdhZFQ0WFBMUUV6OVFZdDY2RUwyaEdYbGJSeFdUTFQ0TXJCQ3RmazNoUlc3VkZmTWl3S25HMzZyNnIzMFN6SUhXVWduSWpnNXREcTQ3UktWY0ktV21PbGZPMmVqTXJiakZrX2tTdURYZ2tXRUNkNnVqUnd0bl9ldFE?oc=5",
+      "description": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen AD.nl",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T11:24:00+00:00",
+      "pubDate": "2026-11-29T11:00:00+00:00",
       "image": ""
     },
     {
@@ -90,22 +186,6 @@
       "image": ""
     },
     {
-      "title": "Swansea extend lead over Cardiff in South Wales derby LIVE!",
-      "link": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/live/560710",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-11-29T10:52:00+00:00",
-      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-efl-championship_7419445.jpg?20261129122306"
-    },
-    {
-      "title": "Marco Lustrinelli ontslagen als trainer van Union Berlin - Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjRiWGVLR084SUFBSzhMMlc1bGtsempSVWdjbG4wWFA3RFBxajdGWEJKWGoxeWoxbWV0UDVaa3E4d0RjNEFmZGVlMm4wdTVkbnlOY2RPWDRGR2RFUXRwb0JZV1JfYjJuNzJSNVgzMWtna1diZ2VWbVI3cVY1Y0RybWQyS2pOX1NzSzJxSVduY25vcTNRVjM0dnU2M1g?oc=5",
-      "description": "Marco Lustrinelli ontslagen als trainer van Union Berlin Head Topics",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T10:19:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Trainer Johnson na nieuw puntenverlies bij Lommel: “We zijn onze weg nog aan het zoeken in deze competitie” - AD.nl",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeGkwQmlydTZTNy1mWF9QOHlNbjBmVG9xanNaX00wUUVqd3VSN0U0Q09OZ0hSRWZ4YzZWNUlteGZTdzJUZmVmRjFLbUlmWjlGWTg4MjNPRG9zdENGbkZjOWhGaERPZzZQazNLeFhsaWVBcUpBdm1nVVBEMHRYR180SVA1d3ZFWlJQLW9TdUtYdGRXcmxOVjFWOWt5MmU3YUtvSERMcVNubnRqUUttZ1ZEQjBPQk5HNG90MEVBNzJRaDZ1cFBCV2dmdXdGb2pkYUNhczlUOGQwbG5QQm5RTUE?oc=5",
       "description": "Trainer Johnson na nieuw puntenverlies bij Lommel: “We zijn onze weg nog aan het zoeken in deze competitie” AD.nl",
@@ -114,35 +194,11 @@
       "image": ""
     },
     {
-      "title": "Trainer Johnson na nieuw puntenverlies bij Lommel: “We zijn onze weg nog aan het zoeken in deze competitie” - ed.nl",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR3EtRnJfdTgtNDZ1T3AtalJUUEFHOU45cER4REttMlJKMW15c2FMdm5Od1d0SnNXdkxKajF1VUZkbmF0NGwxVkQ0ZTJVZWF5Mm93WFEwcldfVjRmOXBtN1dXdjlNNFRGNzJ0Y0FpUzZQQVNFZ19CMkI4RE5FeXB6LXNqc3k1YmFOSzFQNnFPYUdEQnRhY0xJRFNJOElBb0wtV0g1OW1VY1FwMWpZa29pXzlBRHJwYnZkWGRzY2Y5Nnd3Y3lFV0djN3hwYnhYV1QyUmo1N3BxYU1PNnI3U2c?oc=5",
-      "description": "Trainer Johnson na nieuw puntenverlies bij Lommel: “We zijn onze weg nog aan het zoeken in deze competitie” ed.nl",
+      "title": "Trainer Johnson na nieuw puntenverlies bij Lommel: “We zijn onze weg nog aan het zoeken in deze competitie” - HLN",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRndHOE81YTNQYUhKS0dvOFdLMXFNbDRNbW82YzFydVZLR3hVSF9pVkpjNE9sYkVxZlZCNE1GOVZ0SG9PUGkyOG8zV2NpVUR0RDQ0N3Utdkt5aVVJblZSSlo3SGk2cWVEWm12ZVZLYnU0dnlZQWMxZDF4RGc0RlFHZlFpY3IzOW9rVm9BNFFDQVFWdWt3YUtPMjhYT2FsWWwxX3NzRUlYbWZZNGhqNTNFTl9lUHdENV9oSUMwZEVuWGhJZ3hra3N0MEh5dUN5N0VsRTNyZ3Z1RERBOWdrRVhXZmx3Tk54QQ?oc=5",
+      "description": "Trainer Johnson na nieuw puntenverlies bij Lommel: “We zijn onze weg nog aan het zoeken in deze competitie” HLN",
       "source": "Google Nieuws NL",
       "pubDate": "2026-11-29T10:12:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Liverpool pegged back at Everton after Szoboszlai stunner LIVE!",
-      "link": "https://www.skysports.com/football/everton-vs-liverpool/live/559557",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-11-29T10:00:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-everton_7419450.jpg?20261129123444"
-    },
-    {
-      "title": "Anderlecht werkt aan verrassende stunt op transfermarkt - Voetbal24.be",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVYwUjJmMUoxY1FXNmdEeFJMb2d2VzFhTDRqU2haZDNOc1R6dTlIRHVwclJmNnpLSlV0S19HUEVGV0FnTlNpdUpvR0JBcmxwRS1La0NGaTZIc19ON2hra2RlcXgtX1JaZG1Ccm1lM0ZtSzAzWmhYUkpCemQ5YmpTWE12MVBxTUxxWDhsOWZyZw?oc=5",
-      "description": "Anderlecht werkt aan verrassende stunt op transfermarkt Voetbal24.be",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-11-29T10:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Chesron Geuns zegt het voetbal voor een jaar vaarwel - Nederweert24",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeG5VWHg2WFR5QWFsMkREYno5YVR0S0ozZG5va1NrSWpGU2pRZDVUaUNXMThFNk40aDhJN2xNMGNwVkUwejdOXzBHZEFTUUdlUTJteFFKRGROUUlrSG5Ua243WjIzdGt0X1JRRlhTUnpRLV9WbUwyR3RxSWYxX3BtMFJKWFhDNUp2ZjJHdjQ1dVhYX291QUpv?oc=5",
-      "description": "Chesron Geuns zegt het voetbal voor een jaar vaarwel Nederweert24",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T09:03:20+00:00",
       "image": ""
     },
     {
@@ -168,14 +224,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-11-29T08:43:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c8d/live/4cadd520-e7df-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "title": "\"Leko is niet alleen een goede trainer, maar ook een mooi mens\" - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjFKaFBDZFVCWkc5TEJHdFJZa0NhWjZFRjNnNmFNamJ1MU1NTjQ5b1Z0WnJrekdGX1BVZDNXLUl1QmN0YkpKa01fb054TE8yZ01iaGtfdlRtTG9NWDdKM2xyOFdXMUZSelVFMElNWFJwdXVYaGlJRDBaaTlTYjN0OGs4UURSQWxpcDh1alNnOTU2SGF2aFdIV0ZDTQ?oc=5",
-      "description": "\"Leko is niet alleen een goede trainer, maar ook een mooi mens\" VoetbalPrimeur.be",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T07:44:00+00:00",
-      "image": ""
     },
     {
       "title": "Who am I? Plus today's other quizzes",
@@ -218,14 +266,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba03/live/a8ae8b30-ebc2-11f1-a094-5fdc692f3e33.png"
     },
     {
-      "title": "'Opvallende piste voor Hayen: Zweedse topclub denkt aan trainer' - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHQtX3ZTVWNxSkMwZXJKT29qTXhzRlE5eEZPRFNHbFJ3ak5NNmwxRWZIel9aQkZuQnJNdDFfYktRTlBGT29fMmluSzdHcldDSThjdE5uLWg2cktnemN0NzQ0aW5pWlVBeVQwOTNvaDV1WXFIUEkxN2FWcEF5bFV2OTJJcmZkbnp2Nlo2eU5NbzF4cEJpUEc0R1EyR24xdENNYXdueVU2QkRnZFdxdVBlU2ktNVNnYTQ?oc=5",
-      "description": "'Opvallende piste voor Hayen: Zweedse topclub denkt aan trainer' VoetbalPrimeur.be",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T06:30:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
       "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
       "description": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
@@ -240,14 +280,6 @@
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-11-29T06:14:00+00:00",
       "image": ""
-    },
-    {
-      "title": "Derby day arrives as Liverpool find belief again with Iraola",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-      "description": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-      "source": "BBC Sport",
-      "pubDate": "2026-11-29T06:08:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/803b/live/1bbc2af0-ebc4-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "title": "Geert Arend Roorda kandidaat om trainer bij Kloetinge te worden - pzc.nl",
@@ -410,14 +442,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
     },
     {
-      "title": "Ipswich come from behind TWICE to share points with Villa",
-      "link": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
-      "description": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
-      "source": "Sky Sports",
-      "pubDate": "2026-11-28T19:35:00+00:00",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-football-premier-league_7419159.jpg?20261128193715"
-    },
-    {
       "title": "Ipswich twice fight back in exciting draw with Villa",
       "link": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
       "description": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
@@ -440,14 +464,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-11-28T18:51:44+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
-    },
-    {
-      "title": "Westerlo beleeft dramatische weken: opvallende VAR-beslissing doet trainer Charaï helemaal ontploffen - Redactie24",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa1ZPS045T1l1Y0NpWGRSenBfcU5NUG9UTDJoRV84Y24xYUZVLTFGT3dIR1ljUnNKRkp0Y2g4QVd4ZHBfOVlmUzdqWU8zVkhhMWN2bFVzbXpfRTBUVUY4WTBvS0d0VmF3Y2xkeVN2WGJUMkdKRGdkWlF6ZXVfX0EzU2NBTHYwQmtKclFmRXVGX2ZwdkJRTTVjem5tTWhManpJb2s1eDhqSUE2WFNJb0tIRDJrd0VlZEt1WlFvMWR2S3V5bzhNVklEcWd1cVlCSHE3clJBVjl6eWc?oc=5",
-      "description": "Westerlo beleeft dramatische weken: opvallende VAR-beslissing doet trainer Charaï helemaal ontploffen Redactie24",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-28T18:31:50+00:00",
-      "image": ""
     },
     {
       "title": "Debuut voor interim-trainer Joshua Broeders eindigt in nederlaag, maar SC Welberg houdt moed: ‘We hebben onze huid duur verkocht’ - BN DeStem",
@@ -490,14 +506,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "UDI-trainer kondigt vertrek aan na spectaculair gelijkspel bij Noordwijk: ‘Twee punten laten liggen’ - Brabants Dagblad",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdEZqYkdMU3N0WGNRZXNPc242OVNVdkJQZkVQY1prcGh5dW9mcWNvRXI2OHJHN2FaRGs2TGRwelh6WFMxQ2YwSEhYUTB0TjhPVDNCOWxDVkM1UFlVVzMya0dacWo0UmRnUUNzdldwSGZWdnJJY1RzQzBYMDdiNW9yYk5FNHBpRHhSYWVOX2EzWjBhTFV2ZC1SbS13TGxPeTRSV0FCNE5aQWNXaVI1RHNXbXFBLWJkT1VJSG0tUi1FOVBIanJYQ2loTC1lOUxROWdPLUhmZ0xZcw?oc=5",
-      "description": "UDI-trainer kondigt vertrek aan na spectaculair gelijkspel bij Noordwijk: ‘Twee punten laten liggen’ Brabants Dagblad",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-28T17:42:49+00:00",
-      "image": ""
-    },
-    {
       "title": "Difficult to be positive after Brentford loss - Pochettino",
       "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
       "description": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
@@ -507,9 +515,9 @@
     },
     {
       "title": "Man Utd latest: Poch says club must 'accept reality' over relegation fight",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
-      "source": "Sky Sports",
+      "source": "Sky Premier League",
       "pubDate": "2026-11-28T17:30:00+00:00",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
     },
@@ -570,14 +578,6 @@
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7418844.jpg?20261128165831"
     },
     {
-      "title": "Lang opnieuw in de basis bij Napoli, twijfel over Beukema en Rafa Marin - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03azlhdkFtbWlQeks5dDRiVmhJSHNEanc3NlUyZ05LUlp1WGVDUVRUYWRNLU1EMDl6Zmk2enF2UVRSRkt6WnJrMi0tbFVzZEk?oc=5",
-      "description": "Lang opnieuw in de basis bij Napoli, twijfel over Beukema en Rafa Marin 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-11-28T16:28:58+00:00",
-      "image": ""
-    },
-    {
       "title": "Wie is Mark Otten, de nieuwe interim-trainer van FC Utrecht? - VoetbalNieuws.nl",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmE2S1Ata19YWnk1WWlqVFRRYkhXVVNjdVZ6bmNrZ2RIZWpYNVlFTUt3ZmpzNDBTWHdmbzZQMXBRdjNpd1VORUlwT2ZUcHRMZmNpdDhGVTBLUHZhZGRMeFcyUTU1QUxnOC1lSUR0Nmx3S3Z3T0pCM1ZVdm5ZUUhfT1hOUHNLbFh0QVB3dEp4dnpTQWxnSVJDWXQ5UC1nQ1JQc2VwNm9YcFZWTk1HaE40?oc=5",
       "description": "Wie is Mark Otten, de nieuwe interim-trainer van FC Utrecht? VoetbalNieuws.nl",
@@ -591,14 +591,6 @@
       "description": "Vader Koutsoupias onthult hoe transfer naar Anderlecht alsnog doorging VoetbalFocus",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-11-28T14:01:12+00:00",
-      "image": ""
-    },
-    {
-      "title": "OFFICIEEL: Geraerts kiest voor opvallende uitdaging in Kazachstan - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzd0SHlyU29aTTNNc3JYXzlBbDVDbUFYNDkyYmx3LTdSRE0zRkRlN25GTmtfNDVFcnltM2N0dTByckE0VmZaLU5lbGVWdEVmcjA4QTA3X2tMd2ZUN1l4TnJibkFKRFZhUHZLYUgxZlBCZzdqcE1Ra1RzTUJ5dGV0MVV0TUlfdk91ZlF6MXBPdjItWHhzU3NBcG5LUEVwRFVwc0FR?oc=5",
-      "description": "OFFICIEEL: Geraerts kiest voor opvallende uitdaging in Kazachstan VoetbalPrimeur.be",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-28T13:47:00+00:00",
       "image": ""
     },
     {
@@ -640,6 +632,14 @@
       "source": "BBC Sport",
       "pubDate": "2026-11-28T11:53:00+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc45/live/56fecdd0-e8da-11f1-a3b9-79c60ec9ab33.jpg"
+    },
+    {
+      "title": "Adelgaard eerlijk over FC Twente-transfer: \"Dat heeft geholpen\" - Twentefans.nl",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaGJCRXI1b05JYWVOMHJEaGVQSDZSR05LUDAzdEdZSF9yOWhWRGVsSDlyM3N2ci1wZmZrVUFMTklLQmlOalNBNVJTd015NGdaRjdTYWhzX2dYQWpXTlhQWkhKLTZkMWVxM2hEVXNNME92bUxaVVIwT0VaVXhYU1dHWjF4NU1tUkI5TXRKOWNGalg?oc=5",
+      "description": "Adelgaard eerlijk over FC Twente-transfer: \"Dat heeft geholpen\" Twentefans.nl",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-11-28T09:44:00+00:00",
+      "image": ""
     }
   ]
 }
