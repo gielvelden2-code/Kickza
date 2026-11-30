@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T23:05:05.248100+00:00",
+  "updatedAt": "2026-11-30T00:02:23.890276+00:00",
   "articles": [
     {
-      "title": "Watch: Match of the Day",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
-      "description": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+      "description": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
       "source": "BBC Sport",
-      "pubDate": "2026-11-30T00:01:59+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp7bz.jpg"
+      "pubDate": "2026-11-29T23:16:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
     },
     {
       "title": "Liverpool latest: Carra on 'major full-back issues' and poor forwards in derby",
@@ -32,14 +32,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-11-29T21:46:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eef/live/b455e730-ec30-11f1-8af5-9744093ca9e9.jpg"
-    },
-    {
-      "title": "Bundesliga",
-      "link": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
-      "description": "Watch highlights from matchday 11 in the Bundesliga.",
-      "source": "BBC Sport",
-      "pubDate": "2026-11-29T21:42:57+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppnkjk.jpg"
     },
     {
       "title": "Man Utd latest: Club needs better defenders, says Nev",
@@ -88,14 +80,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-11-29T20:44:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
-    },
-    {
-      "title": "SV Someren vlamt volgens trainer Teun Custers eigenlijk te vroeg - ed.nl",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRFVSRzZfSXpnNUFLNW5vNEVMNFBZc0ZpamY2Q290c1hwekdyMEZmcGcwVnpvRGU0MFFVdkljdEZ1bl9FdFI3SFJqekF3NWNYbmVHbmMwdUp0aVJwemlsQXV6ZHBDU3Rpek1uY3pUbUlRVWF0ZHRNR0NVcG52RXQwQW5lUy1XQkJ6cDNuYmNBUjk1MTVWV3p1UDRSUUhqdjZZWGk5YXhUMFFjOXc?oc=5",
-      "description": "SV Someren vlamt volgens trainer Teun Custers eigenlijk te vroeg ed.nl",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T20:33:30+00:00",
-      "image": ""
     },
     {
       "title": "Arsenal not at their best - but do they have realistic title rivals?",
@@ -322,14 +306,6 @@
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
     },
     {
-      "title": "Een pluim voor Ajax-trainer Míchel, die open durft te zijn over zijn mentale problemen - de Volkskrant",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1dyUEZ3aHZUMlI5QnpjbVNvS1BXUFV5eWlTOHN3S3Y3RThwTzF4Sm14dmZXOFpiY2t1T0wyTm82bmVuWFdEVzI3Qnc2Z0VqN28wcXBEbFlpbjVScmJZTlgyQUZfVnh0Vk9haEVvOE42Yl9UMHdRWWVIS0Mya19yTVNPTl9INXpfNW0yNWpxVUxrMXNmM0RMQTFwaTh6SDAwRzV1TTFYN1AwZlVyclFrNzZ6Zko0cnRLR1g3MDZDYVlaMGJ6amFJ?oc=5",
-      "description": "Een pluim voor Ajax-trainer Míchel, die open durft te zijn over zijn mentale problemen de Volkskrant",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T18:00:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Bayern keeper Neuer to retire at end of season",
       "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
       "description": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
@@ -344,6 +320,14 @@
       "source": "Sky Premier League",
       "pubDate": "2026-11-29T17:54:00+00:00",
       "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg?20260820165121"
+    },
+    {
+      "title": "Listen: Reaction as Hearts overwhelm Celtic to claim vital three points",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pqjkb4?at_medium=RSS&at_campaign=rss",
+      "description": "Richard Gordon, Michael Stewart and Pat Bonner review Hearts 3-1 Celtic",
+      "source": "BBC Sport",
+      "pubDate": "2026-11-29T17:48:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
     },
     {
       "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
@@ -562,14 +546,6 @@
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-everton_7419433.jpg?20261129121426"
     },
     {
-      "title": "Manchester United-trainer Mauricio Pochettino bekent na nieuwe nederlaag: 'Zwaarder dan verwacht' - Vandaag Inside",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX0hOWFBLTEtfOUlIM1RrSkJ4WVhaY04wOFV1RXotQzE1a21tZlpma29GR2pDQ1VHZlBEY1N0SDNCQlluZk12YkVMU0NXQ0JRNVNodF9Ga05BRVFQcExyZXhpUEJOSkFLcld1WXlxRTRCRGtzTng5em5Pb2JDSW9VWkZheUtyeXoyd05QaHM3cmdlazZRRE04ZEEwcG91TTN2em5TTDk3RXNRTmdxd0lGOFREdlVKem5ZLVJHaEl2RlNxTHVNSEpxcUpJaW15R2lJX2ViLVF2UQ?oc=5",
-      "description": "Manchester United-trainer Mauricio Pochettino bekent na nieuwe nederlaag: 'Zwaarder dan verwacht' Vandaag Inside",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T14:09:30+00:00",
-      "image": ""
-    },
-    {
       "title": "Points shared in entertaining Merseyside derby",
       "link": "https://www.skysports.com/watch/video/13617950/everton-1-1-liverpool-premier-league-highlights",
       "description": "FREE TO WATCH: Highlights from Everton’s match against Liverpool in the Premier League.",
@@ -584,14 +560,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-11-29T13:53:50+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccbb/live/e2599e40-ec32-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Interim Otten boekt meteen succes met FC Utrecht in spektakelstuk bij ADO - NOS",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXI5NVVmVlNuZkc1V2FtN28zT0NiZGp0VUt3dm1iQ1NKWXdESVBUTzd4YmJBWnIyM0taUFFDVWNEM3Y0ellUNWo0XzU4QkdrU05SR21XdVJlTjZKVnotNUlJaE5NbnJ1SXJLTDY2djJDd2xvSDAtRlFiSEU4S3Qxa1lHUGZpNkMtZjJrUmZiRkJoMEhQRkl0S0k0X2E1SEJQbEhIeHBVSQ?oc=5",
-      "description": "Interim Otten boekt meteen succes met FC Utrecht in spektakelstuk bij ADO NOS",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T13:13:34+00:00",
-      "image": ""
     },
     {
       "title": "England call up Wubben-Moy for World Cup play-off",
@@ -634,11 +602,43 @@
       "image": ""
     },
     {
-      "title": "Interim-trainer Kotysch pakt vier op zes met SK Beveren: \"Met lef en durf spelen\" - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3JxeTVxNkQ5a1pfLTJCNGhIT29MbUZNRFllVGh4OFlESHNGSGRobkdFci1zeVU1dWlpemlnLUtmS1N0QmZacXhMaDZRd1NYRVBua1dHY3pjWEJSaGItM2tITFV0bW1ObEI3enp0X0NfUUh5TE11dG41Q3FZUVZPaE00QnZqTTBqMWNyS3czUGdRcUFiZDEwMmFEcmVyajJZN3c?oc=5",
-      "description": "Interim-trainer Kotysch pakt vier op zes met SK Beveren: \"Met lef en durf spelen\" VoetbalPrimeur.be",
+      "title": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen - AD.nl",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWndPSDdob2pMOUo0U2JyOC1VSjZuajEtbnhsRmpyb1UteUZDY0ZpTDM5QWcyX0tCUk45MnFqazdQRldleGg1UGNGeWlLZGtpQ3hYUWhWOXdhZFQ0WFBMUUV6OVFZdDY2RUwyaEdYbGJSeFdUTFQ0TXJCQ3RmazNoUlc3VkZmTWl3S25HMzZyNnIzMFN6SUhXVWduSWpnNXREcTQ3UktWY0ktV21PbGZPMmVqTXJiakZrX2tTdURYZ2tXRUNkNnVqUnd0bl9ldFE?oc=5",
+      "description": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen AD.nl",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-11-29T11:12:54+00:00",
+      "pubDate": "2026-11-29T11:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen - De Gelderlander",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNk9vak1aWlhnVTU4dFNMbUhxYVYyNm55QU15Y1g3NmpXNF9jQjlsTnlwM2Q0Mk5YZi00cW5idTZBNWN4MDBxazc4UU9DMi1WV1RpQjZjUHAyeC1HZ2VzZ19OaWsxMm96SDMwQll5dWVwc1lRS2l1VUtpR0lGeVNUc19JVVVlcXNPRnhJUmVWVk5XZWF6OWdHb2dtTE55RmVWc0lFalNXZi01ZmhkWXZwSkpfYzRHWk94Q3psTjhPbTBpN2V3S1I1a2ZIZnY2b1BhbWZkYzhvSVVTV0xQ?oc=5",
+      "description": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen De Gelderlander",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-29T11:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen - BN DeStem",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnJwRl90RjQtREFxc1pzYjAwcmtybFVoY0k1a2YwN3FvZ0pkTVRYVFRQaUFsaFptOTBkbW42STU3d0UwRWtSbXpIUXk4dEM0TzRnWG1qVU4xSXdJT0tnWU5IQ1UwTWg4RGVESGs1UFR1SFVjcU1OaGNjYUpabHlnbC1hUllUNU12UDBBTnczdmF6LWd3bnpFNWNwVzhRWkpmSEZfa1ZHeEdVWnZUcFV2dGp4aW82WjBwajhDd3d6cXhLX2JuaGR5SVJkNjJVNzU4T1VEZkdURQ?oc=5",
+      "description": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen BN DeStem",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-29T11:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen - de Stentor",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNGxhMWtNM0JNOWJWQnZ2c25Ya19OUGlZNkVIWlBHX2NuU01xNmJydkRFdXJDbTNRVnRYdGUzS0Vtd2hiUlg1OFVJZHRxM0plVmVUVFVkdTJwVXFEQW1Jd1dsbzhrSGNSeVhWTGlVclJpT1NQR1ZZU0VQUVlMT2d2SVVfOXRPblpKLTlGQnZGa050dkVpd2NmeEdVa1gyNUVNanFiXzRtWTdaX3NpV2tKOGt3X3NDc3g3WWt2ekZESjNKRE0xYWRJU1hSVmRXRnF4b0NlSEVDSHc?oc=5",
+      "description": "PEC Zwolle-trainer Alex Pastoor grijpt terug op oude Sacchi-truc: zo leren spelers afstanden voelen de Stentor",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-29T11:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Stam over United: 'Blijven zoeken naar een trainer met een toverstaf' - Voetbal International",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTQyVEhBa1Vqckx3UXhpMHRJcmRIU3o5XzVOZzM4bDlRZ3Y5WHNJcXd2c2dnejJabWdaUjNQX1RZNWl0VnJqWlZqS0twZms0eVFnU3FZZk1aT0xRXy1DaHgxRnBpMUpJamtuY2UxYWtERWRRUVl6VjJQM2RvZmx3WVJ4U2RnLWlvZHBDZU5URlhjWjhXSFE?oc=5",
+      "description": "Stam over United: 'Blijven zoeken naar een trainer met een toverstaf' Voetbal International",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-11-29T10:40:00+00:00",
       "image": ""
     }
   ]
