@@ -1,29 +1,181 @@
 {
-  "updatedAt": "2026-12-02T23:05:51.378267+00:00",
+  "updatedAt": "2026-12-03T01:14:19.273998+00:00",
   "articles": [
     {
-      "title": "Aston Villa latest: Madjo 'speechless' after winner against Everton",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+      "description": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:36:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg"
+    },
+    {
+      "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+      "description": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:35:45+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2776/live/696b2e50-eeb1-11f1-b6db-b10e6944dbb6.jpg"
+    },
+    {
+      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
+      "description": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland \"devastating\" as he reaches 100 home goals for Manchester City.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:26:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f77b/live/2fc41ad0-eead-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+      "description": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:16:50+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
+      "description": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:14:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20bf/live/a27a99e0-eeae-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o?at_medium=RSS&at_campaign=rss",
+      "description": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:07:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd4/live/8c00bc00-eeac-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Football Daily",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
+      "description": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-03T00:05:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
+    },
+    {
+      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+      "description": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:59:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4168/live/f047dfa0-eea6-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
+      "description": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:59:13+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c103/live/ae7cb1c0-eea8-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
+      "description": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:58:36+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ac/live/4c6396e0-ee9c-11f1-84ef-d165e8353ef2.jpg"
+    },
+    {
+      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
+      "description": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:38:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
+      "description": "Xabi Alonso reacts to Chelsea's dramatic late win against Crystal Palace at Stamford Bridge in the Premier League.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:21:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3243/live/ad245940-ee9e-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
       "source": "Sky Sports",
+      "pubDate": "2026-12-02T23:20:00+00:00",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+    },
+    {
+      "title": "Forest latest: Club to lodge complaint with ProRef after draw at Hull",
+      "link": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-02T23:17:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
+    },
+    {
+      "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+      "description": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:13:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Bournemouth's 11-game winning streak ends against Brighton",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
+      "description": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:09:51+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e5b/live/638a7970-eea5-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+      "description": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fe",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:05:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg"
+    },
+    {
+      "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
+      "link": "https://www.skysports.com/football/news/11095/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+      "description": "Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaround against Crystal Palace.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-02T23:04:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-estevao_7422954.jpg?20261202225443"
+    },
+    {
+      "title": "Aston Villa latest: Madjo 'speechless' after winner against Everton",
+      "link": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Premier League",
       "pubDate": "2026-12-02T23:02:00+00:00",
       "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
     },
     {
-      "title": "Spurs latest: De Zerbi keen to stay at Tottenham for ‘a long time’",
-      "link": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Premier League",
-      "pubDate": "2026-12-02T22:47:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
+      "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
+      "description": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T23:00:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad1f/live/6b4bd300-eea2-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "Liverpool latest: Winner big moment for Barcola's confidence, says Iraola",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
+      "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+      "link": "https://www.skysports.com/football/news/11095/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+      "description": "Jamie Carragher says Mauricio Pochettino \"doesn't know the squad\" after his team selection came under fire during Manchester United's 2-1 defeat at Newcastle, extending their winless run to 11 games.",
       "source": "Sky Sports",
-      "pubDate": "2026-12-02T22:45:00+00:00",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+      "pubDate": "2026-12-02T22:50:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-pochettino-manchester-united_7422990.jpg?20261202233252"
+    },
+    {
+      "title": "Iraola hails 'big moment' for match-winner Barcola",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqrmgdjzdlyyo?at_medium=RSS&at_campaign=rss",
+      "description": "Liverpool head coach Andoni Iraola says Bradley Barcola's injury-time winner against Sunderland is a \"big moment\" for the player, as he opens his Premier League account.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-02T22:46:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c9b/live/d451e8d0-ee9d-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "title": "Man Utd woes continue with defeat at Newcastle",
@@ -64,14 +216,6 @@
       "source": "Sky Premier League",
       "pubDate": "2026-12-02T22:35:00+00:00",
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg?20260820165402"
-    },
-    {
-      "title": "Sunderland latest: Le Bris criticises award of Wirtz goal - 'It's out of play'",
-      "link": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-02T22:33:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538"
     },
     {
       "title": "McBurnie scores again as Hull come from behind to draw with Forest",
@@ -130,7 +274,7 @@
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-aston-villa-everton_7422869.jpg?20261202222149"
     },
     {
-      "title": "Ouattara scores late leveller to deny Arsenal win",
+      "title": "Ouattara scores late Brentford leveller to deny Arsenal win",
       "link": "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
       "description": "Highlights from the Premier League match between Brentford and Arsenal.",
       "source": "Sky Sports",
@@ -194,30 +338,6 @@
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-oli-mcburnie-hull-city_7422704.jpg?20261202205136"
     },
     {
-      "title": "Celtic come from behind as Duran double downs Dundee",
-      "link": "https://www.skysports.com/football/dundee-vs-celtic/report/558423",
-      "description": "Camilo Duran's double and a nightmare own-goal from Ryan Astley saw Celtic return to winning ways while piling more pressure on Dundee.",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-02T21:35:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-celtic-camilo-duran_7422803.jpg?20261202215218"
-    },
-    {
-      "title": "Rangers go 16 unbeaten and retain top spot with Dundee United win",
-      "link": "https://www.skysports.com/football/rangers-vs-dundee-united/report/558427",
-      "description": "Rangers extended their unbeaten run in all competitions to 16 games as they dispatched Dundee United 3-0 at Ibrox.",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-02T21:35:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nicolas-raskin-rangers_7422673.jpg?20261202203525"
-    },
-    {
-      "title": "Hakimi and Temwa Chawinga named African players of the year",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss",
-      "description": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-02T21:26:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62f7/live/31157170-ee96-11f1-a094-5fdc692f3e33.png"
-    },
-    {
       "title": "Actor Jackman 'on verge of Norwich investment'",
       "link": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
       "description": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
@@ -239,14 +359,6 @@
       "description": "RWDM-trainer Sébastien Grandjean voor topper op Mons: “Niet kansloos tegen leider als we aanvallers aan banden leggen” HLN",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-02T20:33:06+00:00",
-      "image": ""
-    },
-    {
-      "title": "Jaarrekening bewijst: Anderlecht heeft nog een lange weg af te leggen - Voetbalkrant.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWt1OEhSczdUNmRPVXVoN3lyZGhfWC1tNmZieXN2LUNsank3MTBZUDdRdVh0NFlOTFYwUUdSS1lnU0x6c1ktU19ZMTlkVDNVdm55WVJDTDhWRWJuNDhjXzJCZHI4UE1DeTMyMWU0M1hFVU8yM3B2TkxoTl94NnNKMGp2V2gwSnlTTlhPb243dE45bUJ2a2dvZXlIclYyMk9sVHVEOVNRLU4tTnlNVlB5RThiY19SUDhDSkZ4dUs3Nkc1bFnSAcgBQVVfeXFMUHV1SjlMdG9iNVdtODlHNjZ6TmtNRzhWSXB1Z2V5OENXdGNvTUFmMkpPaUMyQ09rQi1WV0VhcWFIWFRzeUxtSHVXbS0wdGVyS3RqRmRmWEtrWEVoeWt4b2daUXNoNHlpM3VmSG4xU3RBV0tiOEtibEJnUXJQSHhyZFNXaFVXdGxCX2YwX1ZTSWdJdnl5Z1UzMW42aXJpME1USDBhekNzbW00SXI3M0ZmTGVFMEZac21SQzRqcFZ0Skl6a2lualJiMWU?oc=5",
-      "description": "Jaarrekening bewijst: Anderlecht heeft nog een lange weg af te leggen Voetbalkrant.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-02T20:22:29+00:00",
       "image": ""
     },
     {
@@ -290,20 +402,12 @@
       "image": ""
     },
     {
-      "title": "Man Utd latest: 'A lot of disruption' - Neville reacts to Wilcox sacking",
-      "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "title": "Man Utd latest: 'Completely unfair' - Poch hits back at new-manager bounce question",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
-      "source": "Sky Premier League",
+      "source": "Sky Sports",
       "pubDate": "2026-12-02T19:00:00+00:00",
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
-    },
-    {
-      "title": "OFFICIEEL: Kotysch blijft tot de winterstop de trainer van Beveren - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQlNwNXhCZklZOXZfX0xSSmVKY0ZrbkFOVll4dnIxMUJMNF9xRHRLOVVjWEFtWVQ1Xy1MR0VHaTNzelE5dWp0cy0xbi1WVmVTOVZ2ZElHd1QybU5VM0VTRk05S2RjMU94bUZtNm1OamVoREgxeFRUQ0pPQUZxSURuMEVDaGFUOGxvTC1OQWdyYnpaZURyU09Jb2RMT3JVQ005anplaWFqeHpXRXNIQ2s2MFJmVWJIQQ?oc=5",
-      "description": "OFFICIEEL: Kotysch blijft tot de winterstop de trainer van Beveren VoetbalPrimeur.be",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T19:00:00+00:00",
-      "image": ""
     },
     {
       "title": "Boy, 10, removed from stadium over alleged racial abuse",
@@ -314,19 +418,27 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png"
     },
     {
-      "title": "Man Utd lose again under Poch after Barnes' double for Newcastle LIVE!",
-      "link": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/live/559572",
-      "description": "",
-      "source": "Sky Premier League",
-      "pubDate": "2026-12-02T18:45:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle_7422709.jpg?20261202205431"
-    },
-    {
       "title": "Ex-Europese kampioen riskeert vier jaar schorsing - Voetbalkrant.com",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORDRKSUdNWTJ1S2JNbUhxUERCZEZ1WDJwbHptLUs2V0cyM280TjNEMFhkNjBoSXYyRDAtYnJ5NVhWUzNsdGdiOXFKUERkOEVrbElUQWdjd3lMemhuZXNLYkxxMDFSSWI0bVJuNnVhUGQyVllMSm9jSjllOVpnU2dCZlF1aGZZcWdKRzh4aU1KUVlSY3R0TVgyYmd0YkhnVDhBN3oxbnQyT1dIbGRRRHM4SG1LaGJtUk1GalVPVG5GVFlReEptLTJJTUR4R3A5dzI1R0o3ZlJIUmPSAd4BQVVfeXFMTTdBTUMtbTJWMWtTdkRwa2xyR1dtekFpR1Y0bVlmaTZ4X1JOaFplWkhXbENZQW9tS05oOXV0aXJQa3lIMGhnQUVGZXdYdzNwRkdjekVVZl9KWXpib2RSajdyc3BoaUlyQzJzbk1hUmM5Y3pDZjdqd2d5ZDFNTVZrTFgyYzJsdEtLSGRIX2RDX19FakF0QWcyYlV4a25nU0NRM3FlTTBRRE9LU09vR25rTkhSSnJtb25PLXhsb0tfVHBpVE9fZEVFOE1VRFJ0R1c2VXFNRk9BVFhEMEYwQ1BB?oc=5",
       "description": "Ex-Europese kampioen riskeert vier jaar schorsing Voetbalkrant.com",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-02T18:38:53+00:00",
+      "image": ""
+    },
+    {
+      "title": "Virgil van Dijk bij transfer naar Turkije direct één van beste spelers in Süper Lig - FootballTransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUG1XU3h4YkJuZGVWNllFU05WVXZHNXRNS2oxYnBlRjNwNUNhNThkSG1tR1NBaVA1cS1sam05SXlKeVhxUV8xMW40bWRQc0lPelN4WGE1d2VFQ0RZOFlWQWIwXzdkcVcwaHI2ZkhsX25IMnNqQUIxamg1bk9CbGkxaUhOVDdTNFY3NG5LSzlmSTZNaG5iRXVRR2pSajN1c2RVNElQb1pBX1lrMmFsdWRlSFVFMkFLRWFIUEFfdERyaVd2VjBYQmNVdS1OMEZoSTBvVFhfT3JreUt1U0tqaV9kMFc5LVg0ME5saGNtbE1CSFc3dXc?oc=5",
+      "description": "Virgil van Dijk bij transfer naar Turkije direct één van beste spelers in Süper Lig FootballTransfers.com",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-02T18:15:41+00:00",
+      "image": ""
+    },
+    {
+      "title": "Purmersteijn-trainer Ab Persijn draagt bekerstunt na dood zoon - De Telegraaf",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbnVtRFF3cE9DdUNqcGZpV01SSDBheEpzanRuMThIT3dYMHk0QVpVd24ybW1LSEJmM1lMNXFJVE5kb0pmRUktR0NINzE4V3IwRVR0RTZpV3BHaEd2c09paGxwZ0tKWF9Xc0JkbWNwb3JRa1JXenI2MmljcGFGaVdzZ0pzT1JyM0l0SzduMFhrNVRDNVRRVkgtSkM0WThlQXdsQUpKQk1WdmxjdXBFRk50cnlrS18wUDIyMUNvZjVnbk95ZHBUOHp5Y0ZvbUVQekJXYXhnYUlCd1lKVjNFNjlLQmJiRFBXdnplX0pLRzR5cERGbmZ2VEM2QWlacTRkNWxRSXhSamkxTVZmclhCYzhXUU0zQkpLWUxoUF9hOGVnejBiZnFrdVRYdUl2djk2QQ?oc=5",
+      "description": "Purmersteijn-trainer Ab Persijn draagt bekerstunt na dood zoon De Telegraaf",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-02T18:10:00+00:00",
       "image": ""
     },
     {
@@ -336,22 +448,6 @@
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-02T17:51:32+00:00",
       "image": ""
-    },
-    {
-      "title": "Trainer Feyenoord O19 wil Youth League winnen en betaald voetbal halen - Headliner.nl",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3RsNW9HYllLYm5TT3JTX1pOdktIeE0waTJ1Q3dNcFpIMUh3WHJmb2x6NklISEdaeGp2ZHR1RDF0ZS0tbWlNNS02b0tZMklSRWRfbHJXYS1DS0p0QUs5eFBpaFpIemprNmUtRUhZYWQ1QllpbUVvT1FTaXJ2Q3BERlVjVTJzLVg5OUdLNmVPX2V1QmcxMEVXOERlalpmUGJBT2FxOEctRHRhcWhuQy1JU0lsZzNRYjlTa196akN3VQ?oc=5",
-      "description": "Trainer Feyenoord O19 wil Youth League winnen en betaald voetbal halen Headliner.nl",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T17:37:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Southampton & Boro charged after celebration melee",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmkgk9pvw3v1o?at_medium=RSS&at_campaign=rss",
-      "description": "Southampton and Middlesbrough are charged by the Football Association following their fiery Championship encounter at St Mary's.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-02T17:33:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e825/live/2ca3fb70-ee73-11f1-b90e-97940d1d4fba.jpg"
     },
     {
       "title": "Trainer Feyenoord O19 wil Youth League winnen en betaald voetbal halen - Head Topics",
@@ -418,38 +514,6 @@
       "image": ""
     },
     {
-      "title": "Bayern München-trainer Vincent Kompany haalt uit naar tegenstander na uitvallen doelman: ’Dit zeg ik bijna nooit’ - De Telegraaf",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSTNwYlcwUDlYRE9lU3pzWGw2aDFiNWtzMTVhSkpnNlJMTnVpVVRCa19wT1FTMnIyZUlwRGY3OVp5OTBBbHVpQ2JlMW9fZ05CYWI2UloxbTVIUmIwcjZjUEl5eHI5NE9xTHA5ai0zV2xCTTBiMEZQeDZIMDIzdU1QUzlpaHY1dGZCS3hNMzVTd2RLcVIzaDZnVkpNbGkxVkkxbkxvSHk1emZGMWhlQjI5NGpUU2xkWHFuZlJDaG5rRTlvUVNoOUYxd3R2WlBUZWczbFlZZTFWcUdhaExVM0kzSFoxMWFIank4UFd5QkVGUm90Ri1QaFNj?oc=5",
-      "description": "Bayern München-trainer Vincent Kompany haalt uit naar tegenstander na uitvallen doelman: ’Dit zeg ik bijna nooit’ De Telegraaf",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T16:55:25+00:00",
-      "image": ""
-    },
-    {
-      "title": "Bevestigde transfers van spelers naar Dunajska - www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vcHhMOEV5UzdUYXJMb1B5c254M0tONHM3aGluRG0zNVd6YnBqNkRKaE90VGpjdXZiX1JBeWVVRWJucmxJRzNncGdtTThWX3NGSUlOZEU5V09vci1YTGVMNFplZnJ5N0pJMk95dzhfdUtBTk1Pc1lUUFY3RndMZw?oc=5",
-      "description": "Bevestigde transfers van spelers naar Dunajska www.footballtransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-02T16:49:49+00:00",
-      "image": ""
-    },
-    {
-      "title": "KVC Westerlo zoekt naar nieuwe trainer, de mogelijke opvolgers van Charaï - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXl2TE5aWFZvNzRoR3ZxNDFaNmJLMFNfU1BmM2N3V0MxLVg1ZUVURWF1ZkpoZktqU0oxTVItOWJKOHpFWDVUNE1fV2tKd2h0djVPdE1nS2hOM09FdW9fSGVOUDdXcFZDLWt6UmxLLXA2VzhLMHZEcHEwRjdfTWxIZFFoRjQzQkdaVWpkbnBudWRiRnhvTGFRWkRsaGctajFoajd2bDlXelJYREVITFdN?oc=5",
-      "description": "KVC Westerlo zoekt naar nieuwe trainer, de mogelijke opvolgers van Charaï VoetbalPrimeur.be",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T16:35:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Parker unsure how long Bowen might be sidelined",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckpqr4pp8dwro?at_medium=RSS&at_campaign=rss",
-      "description": "West Ham head coach Scott Parker unsure how long Jarrod Bowen will be out but says it will be at least a few weeks.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-02T16:17:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0db6/live/c7a4ecc0-ee68-11f1-96aa-933bdc599977.jpg"
-    },
-    {
       "title": "Merida AD vs Zamora CF live: aftraptijd, opstellingen & tussenstand (Primera Federación) | All Football - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzVHVRYlZtMU00SFRqVzlGdmNqaEZmUVVITnZiNFptSjhFR3UxU21kSkpJakxTS082UTQ0U3htMlpsTjR3S1NMcHJHMTRmN1VIRU1BM1BUM2VGd214bHp1SGhsbXZBXzRFYkFZd3g2M19oQ1NlaTFXUnBBemQ?oc=5",
       "description": "Merida AD vs Zamora CF live: aftraptijd, opstellingen & tussenstand (Primera Federación) | All Football 懂球帝",
@@ -490,14 +554,6 @@
       "image": ""
     },
     {
-      "title": "SV Zulte Waregem maakt 2026 af met interim-trainer Steve Colpaert - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1o1TmdmNURuUFBxaXB0VTNWY05YT1A0OEx4X3VLVDY0VEFfNTNqajM3elI5bG94WjdGQV82cFoyeURLNURkckV0aE9DRy1MNGtUNlAydUtBTlA0Q3N0SlJtdGY1SzU5UVBNQTVZNWM5WnlqR2hPQWRUU21FTUpJM1NraVlubzZsOVN2WjlpT3ZEbHRud3VfSWdIQ1c?oc=5",
-      "description": "SV Zulte Waregem maakt 2026 af met interim-trainer Steve Colpaert VoetbalPrimeur.be",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T15:20:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Noa Lang ziet Napoli plannen verrassend omgooien: besluit over transfer genomen - FCUpdate.nl",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNUZUSDNWbWlfQUpVWXY3bDFSRno4WWJyYWplOEI4UjJoNFNPZlptYlY1RVdzYXdyNkZ5SnZScVZlQWh6blp5ZmJKblpYa2RwN0cyS1ZiZEpGeU5mdjlVRy1JQUhrREFZVnI5REFCWlZHbzRXZXZ4U2Y5S1hxXzFublBFVzJIN0ZaN0hiSDNKZw?oc=5",
       "description": "Noa Lang ziet Napoli plannen verrassend omgooien: besluit over transfer genomen FCUpdate.nl",
@@ -511,6 +567,14 @@
       "description": "‘RSCA sluit boekjaar af met verlies, Coucke wil nieuwe kapitaalsverhoging’ VoetbalPrimeur.be",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-02T14:28:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Miljoenenverlies bij Anderlecht: paars-wit gaat weer kapitaalverhoging doorvoeren - Voetbalkrant.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlBWOVctaEVSM3k4anNaN3J6aEVaMEU3MldhOTJ5NEJBaTZuemhGV2FSN2hQa3FOT2VZZEhOTU1aV3k0Z18ydjNCZlJ4WjdwTkR5WlJXSWpxXzdjUnVzcFBQek43blNrVWVxXzFyd1ZKUkFPNk1iVm1jU3FWa25SWGp5X0ppdXFkMEVEU3lMSXlpc1pCamhZN2IzMWdyMDAyTTNZNFlHamhveFRXSGpEaWRlQk9BbDVFQUozejRBMlFLX3pMNlE?oc=5",
+      "description": "Miljoenenverlies bij Anderlecht: paars-wit gaat weer kapitaalverhoging doorvoeren Voetbalkrant.com",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-02T14:11:00+00:00",
       "image": ""
     },
     {
@@ -535,6 +599,14 @@
       "description": "1. FC Union Berlin vs Hamburg Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-02T14:06:27+00:00",
+      "image": ""
+    },
+    {
+      "title": "Lille vs AJ Auxerre Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qbm10ZUtaS0pOLWRXcm5LRlg4cUVBTGt6ZDBjRVlzaktlUmZmdnVVQXVtYVBobVBQc2cxNE5sMmlhczVPd3RVVHo5a2JxZHVxTFlBYWFReGkzV0U1VDFhU0dSamR3M1NKcDhjbA?oc=5",
+      "description": "Lille vs AJ Auxerre Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-02T14:05:35+00:00",
       "image": ""
     },
     {
@@ -567,78 +639,6 @@
       "description": "Santa Clara vs Porto live: aftraptijd, opstellingen & tussenstand (Liga Portugal) | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-02T14:03:13+00:00",
-      "image": ""
-    },
-    {
-      "title": "'Fenerbahçe belt naar Liverpool met interesse voor Oranje-international' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDZKZ041a1NLN19Ic3JXaldMZFduSkpKWURPUkx4UndoOHE3U0l6Q1RNdzlCZVNnZk01VEF0dXR5N2RfYnpSNnUyZzRnN1A4eWN2cTFOQVZxS1lwdE9la2g5STVuTk4zQm5YMWpQWTloZ2pYMUtmN3ZRMUxlek84eDhsTXpZX1J2OXU3eVk1akwwekNqbUdz?oc=5",
-      "description": "'Fenerbahçe belt naar Liverpool met interesse voor Oranje-international' VoetbalPrimeur",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-02T13:48:33+00:00",
-      "image": ""
-    },
-    {
-      "title": "Premier League panel backs Yoro red despite FA overturning ban",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-      "description": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-02T13:26:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6250/live/db25bcb0-e8c9-11f1-ac76-db9e97f93d67.jpg"
-    },
-    {
-      "title": "Machida Zelvia vs Tampines Rovers Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XWE80T05nbmlldnJBWGN1cGFwVTVKLWRqTTBHalBubTJDTDhiUXkwN1pObG14VEVJQ0twN3ZwbWh5M2YyNlJxN3NqbEJZYW9iNWdDTUQ3M1lER1FvVzUwZkx5cGQ0QnhkOXZidQ?oc=5",
-      "description": "Machida Zelvia vs Tampines Rovers Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-02T13:21:02+00:00",
-      "image": ""
-    },
-    {
-      "title": "Northampton sack boss Hogg after poor start",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
-      "description": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-02T12:40:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee87/live/3809ffe0-cd3b-11f1-935f-b9c228680c6f.jpg"
-    },
-    {
-      "title": "Druk verlagen door duidelijkheid - De VoetbalTrainer",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sM0UyeXhqdVRFWVFLVGFQYktPWHRWZnJsbUFWRWllLUI2NEZMRkh5WHZLdVg0ZjdEV0lpd1JrN0QzYzlKOXlLMXE4eGZ0MXQtSl9BbnlqUEpfd2JoSUdaRGVYYTJ6V1g4SFA5R3RjVTY0bnVuVFhz?oc=5",
-      "description": "Druk verlagen door duidelijkheid De VoetbalTrainer",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T12:03:29+00:00",
-      "image": ""
-    },
-    {
-      "title": "American dream: The growing MLS influence in the Championship",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
-      "description": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-02T12:03:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7b1/live/e8390760-edae-11f1-8bdf-df569e9474f5.jpg"
-    },
-    {
-      "title": "Voormalig NAC-trainer Stijn Vreven maakt opmerkelijke move - BN DeStem",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSzNFMlMwS2JLMi15M3dPanI1bmFaeXZWVXdPd1lhNS1ySWhfREh1aDhPcUhjUzcyNTJreGZXd09ueVlyRUc5NmVHWmJKaGNidGVPcG9lRzItX1JkQy0xSlRpNGs1REFjVndnTGVwZ0F1WnBMdGZHNktRaFZEanEyYWlEUVc0OXVRSTA4cVlrRzVrQVZoQk5pT2RScnE?oc=5",
-      "description": "Voormalig NAC-trainer Stijn Vreven maakt opmerkelijke move BN DeStem",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T11:56:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Voormalig NAC-trainer Stijn Vreven maakt opmerkelijke move: Lokeren wordt ingeruild voor belofteteam - BN DeStem",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSVk0VDhGbEVzdlhGTDVwMzVnRzlva2RIOFdfNXNSUTJYdnlNX3ViYWVMbTZ3LUlzdXFLX2JFclVUUS1KX2RWSHhRb1ZMekJVcHFvNGwwLUl2Sm80TGp0Vi10dHFhQmRNYmpUUllLS2tlemM5aF8tM3BrOWkzTWV0NmtsMUpwNERGZERHdkdib09RTTRCREpYS1RRTVVJQ08xOEkzS1NuUTg2NFFBNDJRaGxMaFNKbHU3ZVZWRXpDWE53UzRjS1c1aVBKT3NpV1RDd1Fz?oc=5",
-      "description": "Voormalig NAC-trainer Stijn Vreven maakt opmerkelijke move: Lokeren wordt ingeruild voor belofteteam BN DeStem",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-02T11:56:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Niet alleen sportief succes voor STVV: miljoenenwinst voor de Kanaries - VoetbalPrimeur.be",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHBfNUYxUURoczRFMG55SDUzYTJHclY3ZFNNTUZaZXpReEUybmdXZFpLN1BrZmc3Mktaby1ONGJFSzdPUFQtRUI5cEEwYld3TUF5VU9aRTZSMnhXM0s5N1JCSVV3VG1IX1ZHeEswOHEwdnpDd1V4OHhBU1R6a19xZkp2Q3VoYm95SHQ2dFRPLTNoUzRHZ2lN?oc=5",
-      "description": "Niet alleen sportief succes voor STVV: miljoenenwinst voor de Kanaries VoetbalPrimeur.be",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-02T11:33:01+00:00",
       "image": ""
     }
   ]
