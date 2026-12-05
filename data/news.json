@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-05T11:15:24.938817+00:00",
+  "updatedAt": "2026-12-05T12:13:39.330973+00:00",
   "articles": [
+    {
+      "title": "Listen: Off the Ball",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
+      "description": "The most petty and ill-informed football show on radio.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T14:00:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0d5ff0c.jpg"
+    },
+    {
+      "title": "Trainer neemt na 13 jaar ‘met tranen in zijn ogen’ afscheid van Bossche club: ‘Een tweede familie geworden’ - Brabants Dagblad",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmxnejE2aTRGNUp4N0ctR3R6czgweHlPMUJqRk1mTzFyR1puXzJ1cjZxd0E2UFpnVlZCYnVFYUg2NTVhbzdIbWc0eDRpX01QSjJ0dWt1SmI3N0M2SnAtaWV1aDZlWkhsRjBvYTFiMGk1ZFl4QWlxQUxLY1J4OGhIaVRNQ0txOE1JUFQ5bEd3ck5JTWxCUE83ZTdRcUdvQ0tEREZwdWxZMWZQQVRCVmZFVmRJRE9YbzBmVmRtMkk1c1I4Q0ZUSDFmWl9Ba1NIWjFScDZxVEQtT09aRnlvX0E?oc=5",
+      "description": "Trainer neemt na 13 jaar ‘met tranen in zijn ogen’ afscheid van Bossche club: ‘Een tweede familie geworden’ Brabants Dagblad",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T12:00:55+00:00",
+      "image": ""
+    },
+    {
+      "title": "Middlesbrough vs Derby LIVE!",
+      "link": "https://www.skysports.com/football/middlesbrough-vs-derby-county/live/560719",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T12:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-middlesbrough-derby_7421587.jpg?20261201165129"
+    },
+    {
+      "title": "Burn extends Newcastle deal until summer of 2028",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+      "description": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T11:41:23+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b23a/live/8ec96110-f09d-11f1-b498-15026952acad.jpg"
+    },
     {
       "title": "Newcastle latest: Burn signs one-year contract extension",
       "link": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -90,6 +122,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg"
     },
     {
+      "title": "Podcast: Ex-Motherwell boss Askou on transformational year",
+      "link": "https://www.bbc.co.uk/sounds/play/p0prh6tq?at_medium=RSS&at_campaign=rss",
+      "description": "Jens Berthel Askou discusses culture, coaching and the season that changed Motherwell.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T08:00:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr8116.jpg"
+    },
+    {
       "title": "Who am I? Guess WSL star No 14",
       "link": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
       "description": "Work out the identity of today's player in as few attempts as possible.",
@@ -122,6 +162,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
     },
     {
+      "title": "Jacco Meurs blijft nog een jaar langer hoofdtrainer van Sportclub Westervoort - EdeStad.nl",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWE9HVGZIeWZhZDJoX3pMbUJPY3U0ZHp0Y1V3SDBRSDFkdnBBc3VXOEhadXRPRVpBVXpSZTlGMVBKbG9JUW1LXzMwcF9BWjVnSnc5YmlEcjlZTUhmU3FBNHR6M0VKYVlGVjU3QnZlYjRDbDA5QkRWVTVLME4zclVLMnFVdkJXRGhUVXlRaFFPbDBvY3lpQXN4U3Y3b05GVGRiaktnSVl6N2tQdw?oc=5",
+      "description": "Jacco Meurs blijft nog een jaar langer hoofdtrainer van Sportclub Westervoort EdeStad.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T06:53:00+00:00",
+      "image": ""
+    },
+    {
       "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
       "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
       "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
@@ -146,11 +194,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75b8/live/d9ad77a0-ef37-11f1-a712-bbf507e7303f.jpg"
     },
     {
-      "title": "Ankaragucu selectie: spelers en trainer | footboom1.com - Footboom",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xQTBxNS1XeHotZDYyVVVFTm5ycS1tS194VjB3NHhzcldHaUR4M2sxVncwMVlrdnNHREl5LXQxTVRhd2x6cFJSUTNEV3piX2haYVE4STc0U0VmaU1Eb0o5bFJWcWRTWnVSY1Nj?oc=5",
-      "description": "Ankaragucu selectie: spelers en trainer | footboom1.com Footboom",
+      "title": "Poland W selectie - Footboom",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uaUJ2YklUSG9WNERYckxBdmZlNXZDd1FXZ0c0UlA4cUFfQnJxYk9qb2NDRDJMMUw3ZkdWV0Q5WUtmNVcxNGR6YzUwVUNGMVFMVmxQUWF1ZXVaNW9OOFRNUjZSUDVaTXJa?oc=5",
+      "description": "Poland W selectie Footboom",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-05T02:36:10+00:00",
+      "pubDate": "2026-12-05T02:35:20+00:00",
       "image": ""
     },
     {
@@ -219,14 +267,6 @@
     },
     {
       "title": "Livingston come from behind to beat Raith Rovers",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
-      "description": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T21:55:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
       "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
       "description": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
       "source": "BBC Sport",
@@ -330,17 +370,17 @@
       "image": ""
     },
     {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - ed.nl",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDdnN3JTSzNRZjJlVlJxWWg2cktueGZTR3lLc3R5bmVoUTNyU2NmWlVpME56a2dsUUE3X1JoV05CYjQydDRKRC1uNnNMWnhHS2xQQjZjcTdsV0lQbUdrdXp6WGJsNTlIRTU4eDgxWGF6ZlQ2Sjk4MHd5NUZKb0E0V0VaZnhXZ2tFOXlxM1FCNlN2eGtEdWc0enEzaW5rQ3lrZ3FIYjgtTU55SG5XanhBbkJVczk0S1hlLXdvTjZjdTY5dWFUc1E?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ ed.nl",
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - pzc.nl",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhzbFk2M1k3SHFfV29ZYlF0dTlFcTVfU3FVT1FfalhIOXhVa2tKaHZGT1FKNmprZFJ4Qko5YUZ4dzBTRWU4dUo0ek9pR1YzblNzeThXVk9hSmFXQklqNFBHbFpBVUc4bXBtS0lTYzl6MlZicHJBUXNxZ0Ewby1tNTRoM0hYa0wta0M4VUJZd2x1Q2dxTDZmc2VLYVdKNjhoZFFVbkZTUGNtWWIwNTJOeDRPM2ZScGVBMGJMVzNYczNRSklLLTJR?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ pzc.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
     },
     {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - pzc.nl",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhzbFk2M1k3SHFfV29ZYlF0dTlFcTVfU3FVT1FfalhIOXhVa2tKaHZGT1FKNmprZFJ4Qko5YUZ4dzBTRWU4dUo0ek9pR1YzblNzeThXVk9hSmFXQklqNFBHbFpBVUc4bXBtS0lTYzl6MlZicHJBUXNxZ0Ewby1tNTRoM0hYa0wta0M4VUJZd2x1Q2dxTDZmc2VLYVdKNjhoZFFVbkZTUGNtWWIwNTJOeDRPM2ZScGVBMGJMVzNYczNRSklLLTJR?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ pzc.nl",
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - ed.nl",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDdnN3JTSzNRZjJlVlJxWWg2cktueGZTR3lLc3R5bmVoUTNyU2NmWlVpME56a2dsUUE3X1JoV05CYjQydDRKRC1uNnNMWnhHS2xQQjZjcTdsV0lQbUdrdXp6WGJsNTlIRTU4eDgxWGF6ZlQ2Sjk4MHd5NUZKb0E0V0VaZnhXZ2tFOXlxM1FCNlN2eGtEdWc0enEzaW5rQ3lrZ3FIYjgtTU55SG5XanhBbkJVczk0S1hlLXdvTjZjdTY5dWFUc1E?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ ed.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
@@ -362,14 +402,6 @@
       "image": ""
     },
     {
-      "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
-      "description": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T17:10:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9b6/live/46820ea0-f004-11f1-99b6-a35a62fa4264.png"
-    },
-    {
       "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - de Stentor",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZndYWHFNWVVZMGwtVUJDejZkTFhicWR1T3VxV1o1cmR5aW5SOVFZS2U4QXkwTkg4QTFkME9FYmRRM1g0ZUQ1R2dsb3ZwazlERmxVcGdpbUdnMGd3OFlUcXN5djlhSFBySnk3V0ZFRjVhNFVoZWNoRXBKZXZ1QXR4eWlZYU5uT2Z0SEk3Nmg2MkxNRmdRZkVzT2xhNEJVU0FBd0hPODZKRDhEWlQ5QnlLeFhUU0dXUWlwOWdiYV9IdmRXb1VPVXJLMFhNU2w?oc=5",
       "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ de Stentor",
@@ -379,9 +411,9 @@
     },
     {
       "title": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
-      "link": "https://www.skysports.com/football/news/11095/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
+      "link": "https://www.skysports.com/football/news/11661/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
       "description": "It has been over four years since Tottenham last beat Arsenal.",
-      "source": "Sky Sports",
+      "source": "Sky Premier League",
       "pubDate": "2026-12-04T17:00:00+00:00",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535"
     },
@@ -472,14 +504,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-04T15:26:14+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/406a/live/4071a5f0-eff2-11f1-94e8-f5fc2bd6120d.jpg"
-    },
-    {
-      "title": "NI 'heading in the right direction' - McGinn",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
-      "description": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T15:25:24+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ec3/live/2e2d8280-eff0-11f1-94e8-f5fc2bd6120d.jpg"
     },
     {
       "title": "\"Dat is niet het beeld dat het Belgische voetbal wil uitstralen\" - Voetbalkrant.com",
@@ -616,30 +640,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-04T12:21:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60e5/live/a6cd7360-efd9-11f1-a14b-41252eb5a417.jpg"
-    },
-    {
-      "title": "Spurs latest: De Zerbi expects Maddison to be back for derby",
-      "link": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Premier League",
-      "pubDate": "2026-12-04T12:00:00+00:00",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-tottenham-club-blog_7326708.jpg?20260820165557"
-    },
-    {
-      "title": "'Ajax-back Anton Gaaei is heel interessant in Europa' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjRneHY3UHdFaEFodTdzRGtVTmp2S1ZITGp2ZDBydlVKc2NYMVJlWTAyd2t2SVNYa1RJSzZVdzhUaUVXMmNBQ2pVZUhFcEpGcWpHZTNEQUZic2pmSWloUF9rTmplUHFjV0k5Zzg1WUsxbUc3TDFvdGNaMGpqcGhKUWMzZkZUaklfWTd4anUzX2phSnVsZkIzRU1zbWRvN1N1VkRF?oc=5",
-      "description": "'Ajax-back Anton Gaaei is heel interessant in Europa' VoetbalPrimeur",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-04T11:43:26+00:00",
-      "image": ""
-    },
-    {
-      "title": "Two WSL players apologise for racist language",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
-      "description": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T11:39:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b5/live/23a299c0-efd4-11f1-a094-5fdc692f3e33.png"
     }
   ]
 }
