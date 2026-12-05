@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-05T17:09:22.330702+00:00",
+  "updatedAt": "2026-12-05T18:01:20.286924+00:00",
   "articles": [
+    {
+      "title": "Burrowes scores twice as Wigan beat Barnsley",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq4gnr1dzprno?at_medium=RSS&at_campaign=rss",
+      "description": "Brad Burrowes scores two first-half goals as Wigan Athletic beat Barnsley 2-1 to reach the FA Cup third round.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T17:56:55+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee91/live/44392470-f0d2-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Villa second-half response 'fantastic' - Emery",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq4gnl170gz8o?at_medium=RSS&at_campaign=rss",
+      "description": "Unai Emery described his side's second-half fightback as \"fantastic\" after Villa came from 3-0 down to draw 3-3 with Crystal Palace at Villa Park.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T17:47:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbb7/live/c83c7600-f0d2-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Live Nederland - Slovenië | Oranje Leeuwinnen kunnen definitief dromen van WK voetbal - Sportnieuws.nl",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHg4WmV1T0x5X1ZYNGR1b3k1Y2RsWFZrRmFnTHNzaVl0bFY1aE5oWXVJU1lLMHlvNVRDUXROcjNrVkYxYmZIQTdVMXdMaUlCZ3JhcjlJQ193Z2MzLUpicEdqSGI3cy1iNjVhdjhhTnNWTnczS0dQX1pKQ0ZYWUxocUc5RlpPTHhQZkV3b0JKbU0zZHFuMnFsRk5BM2tQUEhEVDNqLU5mdFB1TlFlTURtM2JlS21FWWZqTjQ0R1k3RFVmVElJc0FhamZDX1FCVDY3NkJsZ3o1YU5NUlRnVlJrRGg3dUEydw?oc=5",
+      "description": "Live Nederland - Slovenië | Oranje Leeuwinnen kunnen definitief dromen van WK voetbal Sportnieuws.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T17:39:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "McLaughlin winner sends Mansfield past Colchester in FA Cup second round",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwlym13xzx93o?at_medium=RSS&at_campaign=rss",
+      "description": "Stephen McLaughlin's first-half header earns Mansfield a 1-0 win over Colchester in the second round of the FA Cup.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T17:39:01+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b085/live/aed7c9b0-f0cf-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Interim-trainer Van Essen gaat met Renswoude opnieuw onderuit - scherpenzeelsekrant.nl",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjh2Snp1dHE1aE1TVWxQVnhxdFZveFhYZUdRNWJUemtqU2tLUl9NWHljVmphRUtJeURFRm52Y0hHQldWUUt4X1dTR0tObzdPVGlYTDVlMkxLMnZTd1AwUnE2aC10QUJRRHQxb1dOMUhIVmdzSEhPMWtWb2U4YnFPcXZqRUlmaTFxWmpmOVZMeWp2NW9jWjVlQnhROElHSV96a1ZrcHBrcXdWTHBKdFAtcEQwWlZVZ0NzZ2c?oc=5",
+      "description": "Interim-trainer Van Essen gaat met Renswoude opnieuw onderuit scherpenzeelsekrant.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T17:32:57+00:00",
+      "image": ""
+    },
+    {
+      "title": "Former Stockport County player Stokes hits double to send Reading through",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
+      "description": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T17:30:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c11e/live/93a84110-f0cf-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Palace crumble again to surrender three-goal lead at Villa",
+      "link": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
+      "description": "Crystal Palace suffered a second late collapse in four days as they conspired to blow a three-goal lead in the final 16 minutes and draw 3-3 at Aston Villa to remain rooted to the bottom of the Premier League.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T17:25:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ibrahim-mbaye-aston-villa_7425317.jpg?20261205170353"
+    },
+    {
+      "title": "Villa stage dramatic three goal second-half comeback to draw with Palace",
+      "link": "https://www.skysports.com/watch/video/13620476/aston-villa-3-3-crystal-palace-premier-league-highlights",
+      "description": "FREE TO WATCH: Highlights from Aston Villa’s match against Crystal Palace in the Premier League.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T17:23:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-villa-palace_7425367.jpg?20261205171418"
+    },
+    {
+      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss",
+      "description": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T17:21:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c5b/live/72d70760-f0ce-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "Calvert-Lewin's late strike snatches win for Leeds",
+      "link": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579",
+      "description": "Dominic Calvert-Lewin scored twice as Leeds beat Ipswich 2-1 at Elland Road, his second goal sealing the win when he headed home Lukas Nmecha's cross in stoppage time after Florentino had brought the visitors level.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T17:15:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-calvert-lewin_7425308.jpg?20261205165901"
+    },
+    {
+      "title": "Wolves thump four past Southampton to go top",
+      "link": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/report/560725",
+      "description": "Wolves went top of the Championship for the first time this season with a comprehensive 4-1 win over Southampton at Molineux.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T17:15:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-wolves-own-goal-championship_7425130.jpg?20261205153134"
+    },
+    {
+      "title": "Scotland vs. Nederland - Voetbal Wedstrijd Samenvatting - 2 maart 2027 - ESPN.nl",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qdnRBbmxRYlZEcVlfU1I1amh5SXM4OHZvRTVMRlF3ektLdE1TMFZJWlpZZ1dCMUhlSXI0YjBza1FYUXI5MkE1bnljUHd5SVFVN3Bma3c0QVN3cmVCREw2cUVkSTdBYkFmb2RKWkRwTU5Edw?oc=5",
+      "description": "Scotland vs. Nederland - Voetbal Wedstrijd Samenvatting - 2 maart 2027 ESPN.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T17:09:16+00:00",
+      "image": ""
+    },
+    {
+      "title": "Forrest scores in 18th consecutive season as Celtic return top",
+      "link": "https://www.skysports.com/football/celtic-vs-st-johnstone/report/558430",
+      "description": "James Forrest scored for an 18th consecutive season as Celtic stormed back to the top of the Scottish Premiership with a dominant 5-1 win against St Johnstone.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T17:09:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-celtic-james-forrest_7425324.jpg?20261205174635"
+    },
+    {
+      "title": "No McBurnie, no problem as Hull end Bournemouth unbeaten run",
+      "link": "https://www.skysports.com/football/bournemouth-vs-hull-city/report/559575",
+      "description": "Hull City climbed to ninth in the Premier League as they ended Bournemouth's 12-game unbeaten run with a 2-0 victory at the Vitality Stadium on Saturday.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T17:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-mohamed-belloumi_7425276.jpg?20261205163749"
+    },
     {
       "title": "Bolton beat Blackburn to end winless home run",
       "link": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
@@ -10,12 +122,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/148a/live/6194d020-f0b7-11f1-a018-a520eb14a056.jpg"
     },
     {
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+      "description": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T16:39:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64f9/live/2630b010-f0c3-11f1-9105-71ad8febac3b.jpg"
+    },
+    {
       "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
       "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
       "description": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
       "source": "BBC Sport",
       "pubDate": "2026-12-05T16:38:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9c9/live/089ff630-f0d4-11f1-9105-71ad8febac3b.jpg"
     },
     {
       "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
@@ -26,44 +146,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ead/live/e5b51a60-f0c9-11f1-9105-71ad8febac3b.jpg"
     },
     {
-      "title": "Nottingham Forest vs Brighton team news LIVE!",
+      "title": "Nottingham Forest chase opener vs Brighton LIVE!",
       "link": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/live/559582",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-12-05T16:30:00+00:00",
-      "image": "https://e2.365dm.com/26/11/1920x1080/skysports-morgan-gibbs-white_7418255.jpg?20261127214157"
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ryan-yates-pascal-gross_7425413.jpg?20261205173913"
     },
     {
-      "title": "Bronze captains England on 150th cap vs Ukraine LIVE!",
+      "title": "Russo slots home opener for England vs Ukraine LIVE!",
       "link": "https://www.skysports.com/football/england-women-vs-ukraine-women/live/578867",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-12-05T16:30:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-lucy-bronze-england_7424280.jpg?20261204143850"
-    },
-    {
-      "title": "Sven Mijnans vs Elliott: statistiekenvergelijking, marktwaarde en onderlinge balans | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlUFBjdXJVMzhUVFB5QXZtcm1HUFgyaGs2Y0NOdjdacXdhTDJTWHV6bmxsX2J3MFlJRXMyUEJHYkppV29GLUN4QnJuSkpUTTU1T0I0YThJQ1ZrcFdOelMzaEtB?oc=5",
-      "description": "Sven Mijnans vs Elliott: statistiekenvergelijking, marktwaarde en onderlinge balans | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T16:28:18+00:00",
-      "image": ""
-    },
-    {
-      "title": "Roord heel duidelijk over toekomstige transfer: \"Nee,… - Twentefans.nl",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmxWTWRXRWxGRlNldXFXN1FpN3kxRXEzOWxBc1RsWUV4Q0JvSk1vVUdnSTg1SDhHbjNkdDhDTGVDM0poYldPWDBnRlFjMVBkTGhRUF9hZ1k1dlJ5cUhUejJXZzd5YUgyaHRiWC1yemtOQlBDRkNEVU5JTDJDYVA4R0lYa1F1RzZPOEtmdUtn?oc=5",
-      "description": "Roord heel duidelijk over toekomstige transfer: \"Nee,… Twentefans.nl",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T16:20:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "De Bataven verlengt ‘uitcomplex’ • Dodewaard slachtoffer van zevenklapper - De Gelderlander",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjR0YXFQeU5GZzdZVlhkS2taZ1NGeTctR2ZScDU5LTdGQkJiVkFfNVFvMFFKT0sxSDZXVzVZQXNfSXlLMWFBRFY1aU1FeE42NlJmczZPZUtDRjk3TDFXVHBNUzBCcFR1emFhMXNmVnAyamVCd3RWdjFkdnVQWkhtbERKdm11ZmdYeUNXOFdmaHhKUGNsWkJyM240WUZMQTNVRklHR1l1ZndGU3RqSkF5ZXFpNjdXbHBpUVJyYVo2cw?oc=5",
-      "description": "De Bataven verlengt ‘uitcomplex’ • Dodewaard slachtoffer van zevenklapper De Gelderlander",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-05T16:16:00+00:00",
-      "image": ""
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-alessia-russo-england_7425438.jpg?20261205175131"
     },
     {
       "title": "Former Swansea boss Sheehan close to Lincoln job",
@@ -90,11 +186,11 @@
       "image": ""
     },
     {
-      "title": "Buijs en Descotte spraken al jaren over transfer: 'We hebben elkaar gevonden' - Voetbal International",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYkRPZ0hHcTd5UFBfbzdVbVhxOFVVS2tTblE4YmdxaDBJd1p1Sk9sbWg3dnZpa0dwV2JoR3R2eF9aRURCY21WdXVDdnRzWkZUSm1XYW1LOU1aTkFnMzljYVNTVlM3RHdOTEF5WjR4RVp4OE9WNzljU0l3RmZSOXllNFM3cXlLSUJ1UnRrTjlac29fOC1pOWplbzNzRjUxWUUy?oc=5",
-      "description": "Buijs en Descotte spraken al jaren over transfer: 'We hebben elkaar gevonden' Voetbal International",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T15:15:00+00:00",
+      "title": "Welke trainer staat er volgend seizoen voor de groep? En waar zijn er vacatures? Bekijk het in ons overzicht - Brabants Dagblad",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZnhVbUVQaWc5UXUyYzd1ZkQ3OXFUTjdFLWxUOTFOVnNrMXNnVG1LU1o1anRvMHA5cGNWWEdGZU5Da3BWNDQ3SFpsdnJNQ2VWVUVJWjZfRlNzV09JRF9ndjFJQjl2WFNRSzRwRUtnZm1vNVZYNWYzay1vZTl1U1NnVUx2SkNxSHNmTVdfQjkyNFVwQXN0M0xzVjdvWlFUbkQ1eTNfLVlMWkRuakNNVU5kVzdnUThRNkV2ajEtdk54ZDVISnliUEZfc0hmcXllQ1pkOVJPR1I4dVMzRVJBZGNEaEgtNA?oc=5",
+      "description": "Welke trainer staat er volgend seizoen voor de groep? En waar zijn er vacatures? Bekijk het in ons overzicht Brabants Dagblad",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T15:23:00+00:00",
       "image": ""
     },
     {
@@ -114,14 +210,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bb6/live/60ebe920-f0bb-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "Lankshear saves the day for Middlesbrough with late leveller against Derby",
-      "link": "https://www.skysports.com/football/middlesbrough-vs-derby-county/report/560719",
-      "description": "Will Lankshear struck with two minutes remaining to enable Middlesbrough to scramble a 1-1 draw with Championship strugglers Derby at the Riverside.",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-05T14:38:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-will-lankshear-middlesbrough_7425000.jpg?20261205143621"
-    },
-    {
       "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
       "link": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
       "description": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them.",
@@ -138,7 +226,7 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-moises-caicedo-chelsea_7424889.jpg?20261205130308"
     },
     {
-      "title": "Man Utd latest: Premier League confirm kick-off delay as Coventry warm-up at Old Trafford",
+      "title": "Man Utd latest: Poch's remarkable exchange with supporter at Carrington",
       "link": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
       "source": "Sky Premier League",
@@ -146,12 +234,12 @@
       "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
     },
     {
-      "title": "Millwall fight back to beat Watford and end run of five straight defeats",
-      "link": "https://www.skysports.com/football/watford-vs-millwall/report/560724",
-      "description": "Josh Coburn scored two second-half goals for Millwall as new Watford boss Edward Iordanescu saw his side lose 2-1 in his first home match in charge.",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-05T14:15:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-josh-coburn-millwall_7425011.jpg?20261205144047"
+      "title": "FC Utrecht-trainer Otten is meer dan een interim: \"Hij kan ook echt de baas zijn\" - ESPN.nl",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjBqNWpLc0lwR1dqY3plSVVKZWV1NUpoZC1oS2lXMzVvM2VnWmdKeHpaSjU0MUhXSk1GLUEyaElORmlTbjJPNldMQ3h0U2N1RGFMS2k2ZWFwNUY3Z2ZnZGMyTzg4VW83aGdwWmRIeTdTblhkaTBxa3lRTE5EbXl4bVBTZjkzQ0NqNnhONUFsbGdvc0hiR2FYbE1mNkZKNkVf?oc=5",
+      "description": "FC Utrecht-trainer Otten is meer dan een interim: \"Hij kan ook echt de baas zijn\" ESPN.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T14:17:59+00:00",
+      "image": ""
     },
     {
       "title": "All done deals from September-December 2026",
@@ -162,44 +250,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aec0/live/fd14b290-e25e-11ef-a819-277e390a7a08.jpg"
     },
     {
-      "title": "UNBELIEVABLE! Mbaye earns Villa draw from 3-0 down against Palace LIVE!",
-      "link": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-05T13:30:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ibrahim-mbaye-aston-villa_7425313.jpg?20261205170153"
-    },
-    {
-      "title": "Calvert-Lewin strikes late as Leeds beat Ipswich LIVE!",
-      "link": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-05T13:30:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ipswich-town-florentino-luis_7425269.jpg?20261205163417"
-    },
-    {
-      "title": "Bournemouth unbeaten run ended by Hull LIVE!",
-      "link": "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-05T13:30:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-mohamed-belloumi_7425276.jpg?20261205163749"
-    },
-    {
-      "title": "Celtic put five past St Johnstone to return top of Premiership LIVE!",
-      "link": "https://www.skysports.com/football/celtic-vs-st-johnstone/live/558430",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-05T13:30:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-celtic-camilo-duran_7425252.jpg?20261205162924"
-    },
-    {
-      "title": "Cunha scores TWICE to give Man Utd dream start over Coventry LIVE!",
+      "title": "Coventry pull one back to leave Man Utd nervous LIVE!",
       "link": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-12-05T13:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7425291.jpg?20261205164856"
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jack-rudoni-coventry_7425455.jpg?20261205175556"
     },
     {
       "title": "Man Utd kick-off delayed after team bus blocked by protesters",
@@ -218,17 +274,17 @@
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-protestors-man-utd_7424936.jpg?20261205134835"
     },
     {
-      "title": "Wiljan Pluim en Jerry Cooke verlengen contract bij VSCO’61 - huisaanhuisoldebroek.nl",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXFWaUxQNUFVUDBQOGZWWm80c2hVSzhVT2VsWEl1YzBneE1BUF9adWFocTE1OVBoLW1ndndHX0V1UzRoUkpRLS1jcEFzRENaTVl2U0themIzZkxCcGRLNXhLNF9fcm1fWXI4MEtfUklCV3VkZjFrdU1md2ZCQlk0eDBFdVFhbEg0bUxSNVRoNEZPcDJxb0l4MnA4bzNqbDFBaGl0V1dIakNxel9sd0VfbHdZNA?oc=5",
-      "description": "Wiljan Pluim en Jerry Cooke verlengen contract bij VSCO’61 huisaanhuisoldebroek.nl",
+      "title": "Mo Messoudi, de succescoach van Beerschot die al twee eersteklassers afwees: “Ik ben niet het type trainer dat zomaar op de eerste trein springt” - HLN",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ05PWlZFdjBpYzVjNWl2TzltSnNiR0tPSGpVaW9YcWhDSndnQkRpWVVZbDZiTXFCVS1lSzRGZDhqckM2X25RV2loUmxpV1JVVWtHd2tNWHFKay1ScGxROER1TUl0dnJLc2s2VGwxWGRfX1EwVl8zeTF6MUJaaDMxQ1d4RC1XNktram1NWGtYTnBxWkZGZ01hTUw1dzVUazRPanh5ZXJibEp1enY1dGR4SHFVQjFaWXBEaTV0ZFcxLVpMNjhSU3RENUdSOXphV0k0VmlNRkJ4YjR4Z0MzOHg4ZXBUbmhNbUljZ0JLVGh3bDJOZ3J5cHpaeG52TV9INUxzZmFDMC1VY1VHX3J3SFpwQ2Y2ODlTUQ?oc=5",
+      "description": "Mo Messoudi, de succescoach van Beerschot die al twee eersteklassers afwees: “Ik ben niet het type trainer dat zomaar op de eerste trein springt” HLN",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-05T12:33:00+00:00",
       "image": ""
     },
     {
-      "title": "Mo Messoudi, de succescoach van Beerschot die al twee eersteklassers afwees: “Ik ben niet het type trainer dat zomaar op de eerste trein springt” - HLN",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ05PWlZFdjBpYzVjNWl2TzltSnNiR0tPSGpVaW9YcWhDSndnQkRpWVVZbDZiTXFCVS1lSzRGZDhqckM2X25RV2loUmxpV1JVVWtHd2tNWHFKay1ScGxROER1TUl0dnJLc2s2VGwxWGRfX1EwVl8zeTF6MUJaaDMxQ1d4RC1XNktram1NWGtYTnBxWkZGZ01hTUw1dzVUazRPanh5ZXJibEp1enY1dGR4SHFVQjFaWXBEaTV0ZFcxLVpMNjhSU3RENUdSOXphV0k0VmlNRkJ4YjR4Z0MzOHg4ZXBUbmhNbUljZ0JLVGh3bDJOZ3J5cHpaeG52TV9INUxzZmFDMC1VY1VHX3J3SFpwQ2Y2ODlTUQ?oc=5",
-      "description": "Mo Messoudi, de succescoach van Beerschot die al twee eersteklassers afwees: “Ik ben niet het type trainer dat zomaar op de eerste trein springt” HLN",
+      "title": "Wiljan Pluim en Jerry Cooke verlengen contract bij VSCO’61 - huisaanhuisoldebroek.nl",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXFWaUxQNUFVUDBQOGZWWm80c2hVSzhVT2VsWEl1YzBneE1BUF9adWFocTE1OVBoLW1ndndHX0V1UzRoUkpRLS1jcEFzRENaTVl2U0themIzZkxCcGRLNXhLNF9fcm1fWXI4MEtfUklCV3VkZjFrdU1md2ZCQlk0eDBFdVFhbEg0bUxSNVRoNEZPcDJxb0l4MnA4bzNqbDFBaGl0V1dIakNxel9sd0VfbHdZNA?oc=5",
+      "description": "Wiljan Pluim en Jerry Cooke verlengen contract bij VSCO’61 huisaanhuisoldebroek.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-05T12:33:00+00:00",
       "image": ""
@@ -242,20 +298,12 @@
       "image": ""
     },
     {
-      "title": "Wolves HAMMER Southampton to move top LIVE!",
-      "link": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
+      "title": "Wolves hammer Saints to go top; WBA, Stoke win - Championship highlights",
+      "link": "https://www.skysports.com/football/live-blog/11095/13620002/middlesbrough-vs-derby-county-live-championship-match-updates-score-stream-and-free-highlights",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-12-05T12:00:00+00:00",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mateus-mane-wolves_7425183.jpg?20261205160255"
-    },
-    {
-      "title": "Club Brugge moet Man United uit crisis helpen - Voetbal24.be",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVEZSeHlad241dWp2UVJ1MFdMOS1uYjFuSk9EOXZWSVc2dVpMaVZmejRrYXJiWEFyZmljazR1ZUt4bW0yckNqZWFHQWVFeVYtQnJPbnZxSkFBTkJ6YlJYa1Z6RS05NzVrSnkyVDBaRnUzeVNiUzhvQ0phaUN6MHJsUTVB?oc=5",
-      "description": "Club Brugge moet Man United uit crisis helpen Voetbal24.be",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T12:00:00+00:00",
-      "image": ""
     },
     {
       "title": "Burn extends Newcastle deal until summer of 2028",
@@ -274,6 +322,14 @@
       "image": ""
     },
     {
+      "title": "Newcastle latest: Burn signs one-year contract extension",
+      "link": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Premier League",
+      "pubDate": "2026-12-05T11:00:00+00:00",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+    },
+    {
       "title": "O'Neill 'confident' NI will qualify for Euro 2028",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
       "description": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
@@ -290,14 +346,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d581/live/56a0c8f0-f025-11f1-baaf-215dc37ff506.jpg"
     },
     {
-      "title": "Winterse transfer Ihattaren voorspeld: 'Zonder hem staat Fortuna vijftiende' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZFpLa09uUjBRUWlyTnV4dURXdHRIYmxuMDVoSHFVaXdoNmhGRkhKY0xfSTd0VmlpRTUtZHpxRHV1b0hsZHZ6RUtHYWRrN2tZSlpTVHMwVV9Vb3U5ZFpTY2hjWUo1WkpPN3dPbjBTNDV5TkJ1NXcyNzk5c2NWVnctSnZhb0dJOTlrQV84cWdRdG5Rb0E2c1FUeUw4ZUxYQWRqbEFXbklhSFdsN2M0enpsRmVIQ1FxU0pLUkxYdlhR?oc=5",
-      "description": "Winterse transfer Ihattaren voorspeld: 'Zonder hem staat Fortuna vijftiende' VoetbalPrimeur",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T09:46:42+00:00",
-      "image": ""
-    },
-    {
       "title": "PSG-trainer Luis Enrique krijgt lachers op de hand met opmerkelijke uitspraak over populaire game GTA VI - Sportnieuws.nl",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYkx1VFo0VDB5WU5TLVhmVDhNVm14Yy03UGl0RkNyWS15NjdCRWVsWUZUTEdUOFJybE5neGxfcUJxT3hnMFJ1Zm1RMkdhLVY2QUIzVFFTRDR3SnMyUGxzVUFaaFdoa3NoWkd3QzVNSWhKdUhnRlg4dWNZTVlGOU9Kb2VMWTFVR1lkZzVINkdTb0RTOHd1RVRycDI4cWhFb1JQT2V5TlRFT29BWFk4LUUzLXJ3V25ycHNRQ0Vma016VUN3YVFCdGhjYklVRnFrcUVDUGZJel9DalR5TXJSZjdyYmVYUUdxNWJRaUhYVG5vcDN5NWxDSlNMUkxER3kyX1BTVm80dUln?oc=5",
       "description": "PSG-trainer Luis Enrique krijgt lachers op de hand met opmerkelijke uitspraak over populaire game GTA VI Sportnieuws.nl",
@@ -306,35 +354,11 @@
       "image": ""
     },
     {
-      "title": "Zeven spelers van PEC Zwolle mogen per 1 januari in gesprek met nieuwe club - FootballTransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdHFMbE1SaENvT1ZOYzJPT0tacS1IR1c2Z0VrdE1kVDdXRGxWelFleTRSb3JXM09fTnBlOXRoS2duY1FOQWwwX3ZkbC1NNVZfVmVFU3NuLUhzSFhTYlNWaGQ0UnpPUGQ1R1FsQS1DLVViRFY0MkNlT0xMU05oSzRVTXJNcmIySUtiSjJyVWprelZ4b0VveGlqbEdmMVViUHhMNzBxcWlTaXZQUy1Dam8yUHpBZjhuM3JTdFM2VjE2VHRlS3VpOUFIS3pVWUU5R0tmeWpMZUo4V2FIT2lVNkxOTldYMA?oc=5",
-      "description": "Zeven spelers van PEC Zwolle mogen per 1 januari in gesprek met nieuwe club FootballTransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T09:21:46+00:00",
-      "image": ""
-    },
-    {
-      "title": "Club Brugge grijpt in en haalt versterking - Voetbal24.be",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1I4VTNjZXAtVGZrR29LbmdIUmRxQ0IwaHdEQW9JcGdyeEVSMnFRME1QeGZ3R1JHQnlJLTNydThoOENDMWoxQ0NDNkR2QTV1MmtYSUdST3htU2UwbkhKUGhPYzRrWFc3ZHZzTzU4TnRsUjAxXzA1QTJEQUJsNmdDaUlFaW1faFE?oc=5",
-      "description": "Club Brugge grijpt in en haalt versterking Voetbal24.be",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T09:00:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Vito Wormgoor ontwikkelt zich als trainer bij FC Utrecht: ‘Ik wil ook altijd blijven meedenken met DOVO, dat is echt mijn club’ - Nieuwsblad De Kaap",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcmdqa3NPYW1QbmhpbHNEUVNIbGd0OTc5aVItR3dpeHB5NENYdzhuSVUwbXUxSldOQTJxQ0xsd2ttdlc0UjJzS1VCR2FVN1k0d1BFZ3Y3WEVCb1JuLVhaZDJkYUMyZEVmc3pFZURpb2ItUkh3TlRIWTVQMUhZVmJnUGJfMndNTFo0YmR5bFU0cXQ3cHpXRzV3c1hlT3QybjY2V09HODFIc010Y1lwYnduNjMxeVhkQQ?oc=5",
       "description": "Vito Wormgoor ontwikkelt zich als trainer bij FC Utrecht: ‘Ik wil ook altijd blijven meedenken met DOVO, dat is echt mijn club’ Nieuwsblad De Kaap",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-05T08:20:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "DOSSIER: Transfers wintermercato 2026/2027 België JPL - VoetbalBelgie",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pWFhJXzlFUUtZOVFoTk5iMEpncm1PQmtoU0dRN2N3b1RqWkQxZEUyYlpKSEFqZ3NodG40QTJKZzlTNjRBSnBDcGxscEdPUnptNllxdGFZN3MxcW1IemowcVNibWc1SnVndWh0c1VjMVU4TFVIRXFN?oc=5",
-      "description": "DOSSIER: Transfers wintermercato 2026/2027 België JPL VoetbalBelgie",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T08:13:54+00:00",
       "image": ""
     },
     {
@@ -394,35 +418,19 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75b8/live/d9ad77a0-ef37-11f1-a712-bbf507e7303f.jpg"
     },
     {
-      "title": "Kohei Shimizu (Transfervrij) - Bio, statistieken en nieuws - 365Scores",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wb0stWFpsejhCNkNuNVhRalVoY2wwUi1TWG1LN2R3S3gzQ3hUT0tIZmlkN0V5VDJvWnVlMjRJbVpQLVFNQkFsX1FLUTRUNFNBZUxuR092YVNDU2hHNEt3NnRmX09qLXE4N3RfX29oTzg5ZkJMWFE?oc=5",
-      "description": "Kohei Shimizu (Transfervrij) - Bio, statistieken en nieuws 365Scores",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T06:28:20+00:00",
-      "image": ""
-    },
-    {
-      "title": "Bevestigde transfers van spelers naar Sioni - www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lbGMwZVlxdFFlejY1cVpFb3VHcVFnd25hQWwzQzl0UDFWMnhzMWpad0xSUkQ2VTZjT3I1cVRaMkdZQXZsMTVDOHBRZXhQNlJwNktiMEE0cThMRnI0QTl5SHNvaWtUcnRwc1pXSU9iMzcwX2pWaGw5U0xB?oc=5",
-      "description": "Bevestigde transfers van spelers naar Sioni www.footballtransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T03:57:27+00:00",
-      "image": ""
-    },
-    {
-      "title": "Bruhl selectie: spelers en trainer | footboom1.com - Footboom",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wM2xrYWlNZ1NYSkliMDQzNzJpSGRJSXhXZTA4eTNYcDNsUWlHYzBvLTU3bzQxREpXajNPSmVGZXJ6M3pQY09QRm1pR01HQTllZWs3VWhrRGRWbFpfdVBXZWZTOEc?oc=5",
-      "description": "Bruhl selectie: spelers en trainer | footboom1.com Footboom",
+      "title": "Sassport Boezinge vindt intern nieuwe trainer, maar moet nu op zoek naar T1 voor B-ploeg - Nieuwsblad",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMHVFUmx2VGdNc1hZaTNIUURwZjFja09kMUloLS1JY3laY1dJZmJPWlJCUXNWRE9NZ2FPdU90b3VROVpsSEs4d0tDM0VQR3hkM2FMSU5rS19WWExTcHFBaVFsRnQxakdoSHhqaWdkU0R1dTduMjhHUUZZbmFmSDlTNFpDc0pjZHFQM2FqX09QaVFhUXIwa2ZzWk9jS085aEVVRENrbnplc3JaX0RDdDlqaXpoSGRGb294R0tSUUszVHYzXzZWdDBqalVtdXQ0UlhvQ2RkTUJ3dFJDcTNPU3c?oc=5",
+      "description": "Sassport Boezinge vindt intern nieuwe trainer, maar moet nu op zoek naar T1 voor B-ploeg Nieuwsblad",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-05T02:36:13+00:00",
+      "pubDate": "2026-12-05T03:07:48+00:00",
       "image": ""
     },
     {
-      "title": "Justin vs Luciano Juba: statistiekenvergelijking, marktwaarde en onderlinge balans | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LT2o2ZUVOUk1QMTl4Ym1mNFJvVGlwN19QX19QYVdDYWJMWmNqdF9zcVpmV3VkcjR3bHhNdktDZ0o0cklGTFZlXzlGUTh3Ymo5ajNEalYzbWJmTUZNdV9OYlZ3?oc=5",
-      "description": "Justin vs Luciano Juba: statistiekenvergelijking, marktwaarde en onderlinge balans | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-05T01:11:53+00:00",
+      "title": "Karabuk Idmanyurdu selectie - Footboom",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41U2RiTjdOMVF1V2RseXRCM3Ric0FrTEtjeVhLRW9OTF9vd3Z4TXprMkJaN3VqVHhHRU9QVjAxaTBJSUV0RXBSXzd3MktuTVhwTVhtYzVMc2hmdS1yaWlVWWdOQlFfdVBlNUp5aHJQc0NlenBkYlE?oc=5",
+      "description": "Karabuk Idmanyurdu selectie Footboom",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-05T02:36:10+00:00",
       "image": ""
     },
     {
@@ -434,20 +442,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Abdulrahman Marie statistieken: doelpunten, assists en wedstrijden per seizoen (2 dec.) | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPVW5GQkV6bUh0Y0xsMmxWTS0zbFRrMmN3UHk1WW55RVFyMUZMLUV5REpycHgwX2syZjZhWGd6c1FnRFRZazVNbTJUNzZKaGpkQUlmdA?oc=5",
-      "description": "Abdulrahman Marie statistieken: doelpunten, assists en wedstrijden per seizoen (2 dec.) | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-04T23:32:24+00:00",
-      "image": ""
-    },
-    {
       "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
       "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
       "description": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
       "source": "BBC Sport",
       "pubDate": "2026-12-04T23:23:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Van Dam kritisch op scheidsrechter Kooij na bekeruitschakeling Emmen tegen Utrecht - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5dEFuS1pIcnVZR1RSMXU0U2Q1WHVUNUItVkc2NlBIYUtxSjg3MjFoSGtKNHRtc0tIZFZRY0lKY3draW5mZ1FZQXlqdjFENFk?oc=5",
+      "description": "Van Dam kritisch op scheidsrechter Kooij na bekeruitschakeling Emmen tegen Utrecht 懂球帝",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-04T23:20:34+00:00",
+      "image": ""
     },
     {
       "title": "European giants eye Donnarumma - Saturday's gossip",
@@ -466,14 +474,6 @@
       "image": ""
     },
     {
-      "title": "Saudi official Alalshikh to revive interest in Derby takeover",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
-      "description": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T21:58:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg"
-    },
-    {
       "title": "Livingston come from behind to beat Raith Rovers",
       "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
       "description": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
@@ -490,9 +490,9 @@
       "image": ""
     },
     {
-      "title": "'We zijn heel erg geschrokken' 😧 🗣️ Meerdere Oranje Lee... - Sportnieuws.nl",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTi13a3B6VWczZXdQTTh5REV2cENfb19qMUFUU0ljS3hITlJQMXg4QlVJUTcxOWdwbzJfSjlQTFhGVTVVUjZ3YkdET1pHWFY1RENmVDBkd1VzZ3JUdkhNcktrcUpKMEpEamE0WWY0VFQybFNZbE1GNnZHdUcxRWlDcnM4SWNIckYxOGxBd04yblN3bklXcGhkMk1hNHVrSG1oZHhsNmF4TEw4SGt3bEpOalFwYTVndlhMTFk5U28zLWtfUG5VNHlfT1pHeGo1cGxWeFVDcm5rbThBY2ZDRHRF?oc=5",
-      "description": "'We zijn heel erg geschrokken' 😧 🗣️ Meerdere Oranje Lee... Sportnieuws.nl",
+      "title": "🫣💍 'Het mooiste moment van mijn leven blijft de EK-wins... - Sportnieuws.nl",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQlhmWGJFSWllZkVhdGJWZExVd3VncFdhZUNiSm5uaXpNdjdzdktqR3AwWG1Od0NaS21LSnZ2NmJibzE0YkRhN3ZKSkotajM2THBEWFpreTFiM0VmeTZXUEhFVmlpcUhjM0lvTmFUMklrQTNCS0pGSzJOSGt0Mm0zankzRUJnUUk2VzQ5Zk5XNGJ2dzBRV1k1RUZ0RXoyNzFCTFZnSmllX0dRajViMFZWV244UzR6TFpYc3dMeWk1N2U2VFdpSm0xTGpSWHRLM2U0WWdZTmtvZ2k2N28?oc=5",
+      "description": "🫣💍 'Het mooiste moment van mijn leven blijft de EK-wins... Sportnieuws.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T20:59:14+00:00",
       "image": ""
@@ -530,14 +530,6 @@
       "image": ""
     },
     {
-      "title": "Club Brugge en Anderlecht hebben hetzelfde probleem - Voetbal24.be",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEZPbWRtcWxBNEpFV3R0LWIyN2FHZUJvZGlBaU85WGpHeTdwU0xicmYxa3BuYk0wckZ5emp5eUhmYjE5S3pSZUliWVNvNmptU0VHTFl0aWRvQWd2aE1oUmFySEpCRWdqZVlwaXB5RU1vbTEyczdXY2tQdEZVSXNkTGRZZVVobnJaSGwxRGFPaHl3TXVjcmc?oc=5",
-      "description": "Club Brugge en Anderlecht hebben hetzelfde probleem Voetbal24.be",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-04T19:00:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Fans will start to trust me when Man Utd win games - Pochettino",
       "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
       "description": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
@@ -554,17 +546,17 @@
       "image": ""
     },
     {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - pzc.nl",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhzbFk2M1k3SHFfV29ZYlF0dTlFcTVfU3FVT1FfalhIOXhVa2tKaHZGT1FKNmprZFJ4Qko5YUZ4dzBTRWU4dUo0ek9pR1YzblNzeThXVk9hSmFXQklqNFBHbFpBVUc4bXBtS0lTYzl6MlZicHJBUXNxZ0Ewby1tNTRoM0hYa0wta0M4VUJZd2x1Q2dxTDZmc2VLYVdKNjhoZFFVbkZTUGNtWWIwNTJOeDRPM2ZScGVBMGJMVzNYczNRSklLLTJR?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ pzc.nl",
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - ed.nl",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDdnN3JTSzNRZjJlVlJxWWg2cktueGZTR3lLc3R5bmVoUTNyU2NmWlVpME56a2dsUUE3X1JoV05CYjQydDRKRC1uNnNMWnhHS2xQQjZjcTdsV0lQbUdrdXp6WGJsNTlIRTU4eDgxWGF6ZlQ2Sjk4MHd5NUZKb0E0V0VaZnhXZ2tFOXlxM1FCNlN2eGtEdWc0enEzaW5rQ3lrZ3FIYjgtTU55SG5XanhBbkJVczk0S1hlLXdvTjZjdTY5dWFUc1E?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ ed.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
     },
     {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - ed.nl",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDdnN3JTSzNRZjJlVlJxWWg2cktueGZTR3lLc3R5bmVoUTNyU2NmWlVpME56a2dsUUE3X1JoV05CYjQydDRKRC1uNnNMWnhHS2xQQjZjcTdsV0lQbUdrdXp6WGJsNTlIRTU4eDgxWGF6ZlQ2Sjk4MHd5NUZKb0E0V0VaZnhXZ2tFOXlxM1FCNlN2eGtEdWc0enEzaW5rQ3lrZ3FIYjgtTU55SG5XanhBbkJVczk0S1hlLXdvTjZjdTY5dWFUc1E?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ ed.nl",
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - pzc.nl",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhzbFk2M1k3SHFfV29ZYlF0dTlFcTVfU3FVT1FfalhIOXhVa2tKaHZGT1FKNmprZFJ4Qko5YUZ4dzBTRWU4dUo0ek9pR1YzblNzeThXVk9hSmFXQklqNFBHbFpBVUc4bXBtS0lTYzl6MlZicHJBUXNxZ0Ewby1tNTRoM0hYa0wta0M4VUJZd2x1Q2dxTDZmc2VLYVdKNjhoZFFVbkZTUGNtWWIwNTJOeDRPM2ZScGVBMGJMVzNYczNRSklLLTJR?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ pzc.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
@@ -578,17 +570,17 @@
       "image": ""
     },
     {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - Brabants Dagblad",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGpFRDVIZGpsMUNBcjFhams5ZVI1V0pnbXFoR09HWnU4Z3d4SzdCeTg3bGNLV1FoM0dTNEdBZFg1TGpHM2lPaTRQN2M0anRhRk52M1pISHk2X1MxeFZ2SUh4TEIzenk2TjZYLW1RWUlGVVJZRGJTZ0dta3FUQmRJY3ZHVUtnWGtjcWxrMklGMWRtU2I2ZzRrYTdGbWtIWDkwd09lTF9WNDJCM1FGcW1xS2JZT3RqNzRjVldfNTlCanFqNWVuWHc?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ Brabants Dagblad",
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - BN DeStem",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUU9xNUJGR0lNYWZqcGJ6VnJPOUlnQ09zTS1iaWxTYUJIVDR4Z3VlZ1dYXzJRRTNlQktGeHNWZ2NpeHlOcEFvN3E3dVhpMnBxWC1Nck9Nb3h0UndCUmFmUW1mdExfUmR5WlNoZV9hNjl3ZllyQnZlQnhiUnFLbFZ4UHRER0l4dmxLY3VNR0J6MjhsTFBSbUZjMFE0ejRsVTVGNmZjVXNnZFRza000UmlrSWpOdEtJRmNwdXNHc2Y5eEt4TU5CUmZjNU1NVkE5dw?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ BN DeStem",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
     },
     {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - BN DeStem",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUU9xNUJGR0lNYWZqcGJ6VnJPOUlnQ09zTS1iaWxTYUJIVDR4Z3VlZ1dYXzJRRTNlQktGeHNWZ2NpeHlOcEFvN3E3dVhpMnBxWC1Nck9Nb3h0UndCUmFmUW1mdExfUmR5WlNoZV9hNjl3ZllyQnZlQnhiUnFLbFZ4UHRER0l4dmxLY3VNR0J6MjhsTFBSbUZjMFE0ejRsVTVGNmZjVXNnZFRza000UmlrSWpOdEtJRmNwdXNHc2Y5eEt4TU5CUmZjNU1NVkE5dw?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ BN DeStem",
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - Brabants Dagblad",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGpFRDVIZGpsMUNBcjFhams5ZVI1V0pnbXFoR09HWnU4Z3d4SzdCeTg3bGNLV1FoM0dTNEdBZFg1TGpHM2lPaTRQN2M0anRhRk52M1pISHk2X1MxeFZ2SUh4TEIzenk2TjZYLW1RWUlGVVJZRGJTZ0dta3FUQmRJY3ZHVUtnWGtjcWxrMklGMWRtU2I2ZzRrYTdGbWtIWDkwd09lTF9WNDJCM1FGcW1xS2JZT3RqNzRjVldfNTlCanFqNWVuWHc?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ Brabants Dagblad",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
@@ -610,11 +602,11 @@
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-roberto-de-zerbi_7424337.jpg?20261204154535"
     },
     {
-      "title": "Ajax kan miljoenenbedrag ontvangen bij transfer Ryan Gravenberch - FootballTransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVnRCbDJPNmNfdl9xOHVNRjZUWFlhN2gweVJ1QnRqYmJETmJ0SXNsV3pxVWhSUUhsWlBWLU9idnNfcV9kMExnbkFLOFFvbFJjR2pSVmdTUHdyNGZoVDNJM2FsN1RORDlUOGRocnJhM3Z0Nm9iSEZZckJTNHZlblJZWkJ6UUo1TXp5bmdVSDVjYnA1bGRtUHNRalE3RHgzSFVFNFA4cTd0bGh1bHZzS3ozOHUyN1NzQl9pbFhRemhVRzkya2M3OE1CSXoxODkzR0FXRkRiaw?oc=5",
-      "description": "Ajax kan miljoenenbedrag ontvangen bij transfer Ryan Gravenberch FootballTransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-04T16:53:38+00:00",
+      "title": "Lunteren speler Fabian Beukhof volgt zijn broer naar VVA Achterberg - EdeStad.nl",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbnJtVUpBR1RJWFhlSzlLQW53TTFCNEZXQnY0VjNGWUhMRllHZkQtQmdicU1wMXJ1Tld6Y2xMWWVaRjgtWEQwQzRXdl9OUTRQZHg3YXRMTlF1Qk1QaTNDZzhkbElVQlE1aE81bmxRcVpyanpDdjdRYWlySFo0NE81NDZETWxZa0ZGdGNpYXdIMFIyUXpvNlhibWVaY2QtYmpkaFJIRDNDTXlndw?oc=5",
+      "description": "Lunteren speler Fabian Beukhof volgt zijn broer naar VVA Achterberg EdeStad.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-04T16:56:00+00:00",
       "image": ""
     },
     {
@@ -626,6 +618,14 @@
       "image": ""
     },
     {
+      "title": "Waarom Alex Pastoor bij PEC Zwolle hamert op veelzijdigheid: ‘Dat is hoe ik tegen voetbal aankijk’ - de Stentor",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYk9kV1VVc2VjNzBrdmV4VTRxbVdBNzFFTkl6NDh4SGJteEwwNVVVRkhuU0tneUZwcTd4eEpXSC1KaTdXRkdJUnhXeWRkQnMzX25ERklhaEJVU3EybDBxdlZOX3lOUjZCTG1QYnRNZ0R3SXhhZ2tJYkhfMVprYVFsc2NSenpZZFVJejYzZTV0Tm9oYmRXNmhESWcyYnU3WW5MdjBWQmR1NUtZbE9LN2R0VWhRTjJyaVJlV243T09vWmlDVTFyUU1CT0M4X3JGOGd5Y09KQ2RqR1Q?oc=5",
+      "description": "Waarom Alex Pastoor bij PEC Zwolle hamert op veelzijdigheid: ‘Dat is hoe ik tegen voetbal aankijk’ de Stentor",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-04T16:06:07+00:00",
+      "image": ""
+    },
+    {
       "title": "‘Moeilijke en emotionele dag’: bondscoach reageert op racisme-rel bij Oranje Leeuwinnen - AD.nl",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0d2OE8ydXpVTGN0WHotZEVVWVdhNmxiVnZDSl9jSFEwVmlMNm9lNFh4RE03blo2ckNXRTFMeUw3aVJSMzdIVGdta1U3NDZyWV9MZndZT3dCQTlsUXJqRTZXclZoR2w1QWhyNE9jUloxTGdQUDNHR3BJV2JYM3JhWDFlb0Q2SFkyQk5BZmR0QXhvRWFDcV9qbHR6UE1IWXZST2dhRGgtMVlKcDI3dUdkUkFMZ292Mll5VmNqOA?oc=5",
       "description": "‘Moeilijke en emotionele dag’: bondscoach reageert op racisme-rel bij Oranje Leeuwinnen AD.nl",
@@ -634,11 +634,11 @@
       "image": ""
     },
     {
-      "title": "Zonder Maddison wint Tottenham bijna niet: De Zerbi noemt januari-transfer 'niet mijn probleem' - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80QXNLV0V4bHFzQlJnU19uUWkyTDVPbU5kTnpaS0hEZzJUN25wQk1ZVHljOXlkYkdxY0hQcHlyYTNJNVhVMUJtSHk1UkVzSVk?oc=5",
-      "description": "Zonder Maddison wint Tottenham bijna niet: De Zerbi noemt januari-transfer 'niet mijn probleem' 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-04T15:40:40+00:00",
+      "title": "Oranje-aanvoerder Dominique Janssen reageert op ontstane commotie: 'Dit is zo'n groot thema...' - Sportnieuws.nl",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQTFDV1hhRkFhUVZBbUdwaklId2JZcy1wcGtoNGI4SnRVbTdONGRxV2t3UmNmTGFjMy1STmdEalN1cG1KZ2k3UEJpR3F6d0RZRHJKS3BtWnlDR25JZ0xwYXJYZWJ2cHhLNk1Nb3hTMjE0OVU3Uk54czRsZlBZdmVvOUw1R2d1ajRxRU02azNuX0Zrdi1kSGxEdTFuaHlkYUVjYlhoUnF6MnkwbkxwWE5GczJCTXhmNXRkelhvbTZENW5DWm1wZTFHUWNUZURadm1xcW9HRG5rc18yQmxIWThIOUxPZ2oxa2ZOa2RSVmluVQ?oc=5",
+      "description": "Oranje-aanvoerder Dominique Janssen reageert op ontstane commotie: 'Dit is zo'n groot thema...' Sportnieuws.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-04T15:57:56+00:00",
       "image": ""
     }
   ]
