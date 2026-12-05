@@ -1,12 +1,68 @@
 {
-  "updatedAt": "2026-12-05T05:23:04.383007+00:00",
+  "updatedAt": "2026-12-05T07:37:26.842528+00:00",
   "articles": [
+    {
+      "title": "Who am I? Guess WSL star No 14",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+      "description": "Work out the identity of today's player in as few attempts as possible.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T07:31:09+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/59d9/live/d4203540-9afd-11f1-aed2-8d6da8d75094.jpg"
+    },
+    {
+      "title": "Man-management is harder without full control of your club - Pulis",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
+      "description": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T07:12:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/2ec0d4a0-eefa-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+      "link": "https://www.skysports.com/football/news/11095/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+      "description": "At every club, there is The Goalkeepers Union - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchester City, where competition for places is fierce, the goalkeepers share a close-k",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-05T07:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-city_7424527.jpg?20261204194911"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
+      "description": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T06:53:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "description": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-05T06:47:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"
+    },
+    {
+      "title": "René Hake treft voormalig Braziliaanse wereldtopper bij nieuwe club Pafos FC - FootballTransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVlDYUViRDhfRG50RkZ2eXpJN09sTFNRVXRsTUw4VEtSdEhSeE5iZnd4anNUUmdKOUNKUFpDWTczRmdZajBuZlMzT093TEw1OWFCVFlsVUMxY3hBa0hKdW5pb20yX3NzeUdocXNlRGs3YzZjRS1FQXdCY3dtTkpfYVg2S0ZwOEJMOE43dkozUWt2Zl9sbUpxb2R5Z0xydUtNdUNKdzJiYWQzODYxUWtBWTFINXBoZFZDSjYtb2g4NFRfOUlmVzJPazg3Rk5xRENvTGxRbVZneEJrWWFJXzRhQWdXMUE?oc=5",
+      "description": "René Hake treft voormalig Braziliaanse wereldtopper bij nieuwe club Pafos FC FootballTransfers.com",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-05T06:38:36+00:00",
+      "image": ""
+    },
     {
       "title": "Genemuiden selectie: spelers en trainer | footboom1.com - Footboom",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mODB2SXc4QXV3cDBRSzJZZnJLQ2d2NG90eEplWUZfVFd1ZnFUc1NPMmxRdnppT3RXR0x1cDFaVkJvdnVYNWxHSVdsS29fYldvNk1nU1dTRmpaWnlIa1RUZm9wOC02akZjbkF3?oc=5",
       "description": "Genemuiden selectie: spelers en trainer | footboom1.com Footboom",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-05T02:36:07+00:00",
+      "image": ""
+    },
+    {
+      "title": "Chelsea vs Liverpool: aftraptijd, tv-zender, vorm, onderlinge duels en blessures | Premier League | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLTUhlWnMtU25pLTQ0REZMRUV0U2VUU21tSTlPdWdsbUVoRXJVYkI1MU9kcGxhMHlEbDFoeVBmRkRVM0RVYzdpNDNRalp1MXpBRm9RZUNxdw?oc=5",
+      "description": "Chelsea vs Liverpool: aftraptijd, tv-zender, vorm, onderlinge duels en blessures | Premier League | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-05T00:05:58+00:00",
       "image": ""
     },
     {
@@ -24,6 +80,14 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-04T23:36:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Bassam Daldoom statistieken: doelpunten, assists en wedstrijden per seizoen (2 dec.) | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uVVVtTFdQU2d1UXRtZ1BOc3pZX1pCY1Q5YVdqZ0MxdHBMaTVLaXY1Z3NWY2xSTXRfeXlMbk9aTUZobXVJLUViTGJyOWd3Vl9va1dBbA?oc=5",
+      "description": "Bassam Daldoom statistieken: doelpunten, assists en wedstrijden per seizoen (2 dec.) | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-04T23:32:23+00:00",
+      "image": ""
     },
     {
       "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
@@ -170,14 +234,6 @@
       "image": ""
     },
     {
-      "title": "Football Daily",
-      "link": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
-      "description": "The TCV team, minus John Murray, look ahead to two big derbies in the Premier League.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T17:42:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
-    },
-    {
       "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - AD.nl",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFdDNTFmamZhd1E3MXVCLV85THhzNHJZQlh2Z1UtWm5yVFhXMzJSLUlvelFYay04Um9VN0d5bUhlRXctM2JNb0ZiaGNibEwxN3JGaC1hM2ZBbHM1NS1lMmxMbUhaN0ZLcHRtbHp0NzVjS3V0THZPN0VlUUxMN3hiMURpN0Q4a19aOTR5a2NpRUdDMGdiSmMwVVlhcjM4aF9ESUVscXZ0dVUtbkt0Tjc4NGFIaFFuZjl3OUpoMUd1QVdENjFGbkE?oc=5",
       "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ AD.nl",
@@ -194,6 +250,14 @@
       "image": ""
     },
     {
+      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - pzc.nl",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhzbFk2M1k3SHFfV29ZYlF0dTlFcTVfU3FVT1FfalhIOXhVa2tKaHZGT1FKNmprZFJ4Qko5YUZ4dzBTRWU4dUo0ek9pR1YzblNzeThXVk9hSmFXQklqNFBHbFpBVUc4bXBtS0lTYzl6MlZicHJBUXNxZ0Ewby1tNTRoM0hYa0wta0M4VUJZd2x1Q2dxTDZmc2VLYVdKNjhoZFFVbkZTUGNtWWIwNTJOeDRPM2ZScGVBMGJMVzNYczNRSklLLTJR?oc=5",
+      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ pzc.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-04T17:15:03+00:00",
+      "image": ""
+    },
+    {
       "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - BN DeStem",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUU9xNUJGR0lNYWZqcGJ6VnJPOUlnQ09zTS1iaWxTYUJIVDR4Z3VlZ1dYXzJRRTNlQktGeHNWZ2NpeHlOcEFvN3E3dVhpMnBxWC1Nck9Nb3h0UndCUmFmUW1mdExfUmR5WlNoZV9hNjl3ZllyQnZlQnhiUnFLbFZ4UHRER0l4dmxLY3VNR0J6MjhsTFBSbUZjMFE0ejRsVTVGNmZjVXNnZFRza000UmlrSWpOdEtJRmNwdXNHc2Y5eEt4TU5CUmZjNU1NVkE5dw?oc=5",
       "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ BN DeStem",
@@ -205,14 +269,6 @@
       "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - Brabants Dagblad",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUGpFRDVIZGpsMUNBcjFhams5ZVI1V0pnbXFoR09HWnU4Z3d4SzdCeTg3bGNLV1FoM0dTNEdBZFg1TGpHM2lPaTRQN2M0anRhRk52M1pISHk2X1MxeFZ2SUh4TEIzenk2TjZYLW1RWUlGVVJZRGJTZ0dta3FUQmRJY3ZHVUtnWGtjcWxrMklGMWRtU2I2ZzRrYTdGbWtIWDkwd09lTF9WNDJCM1FGcW1xS2JZT3RqNzRjVldfNTlCanFqNWVuWHc?oc=5",
       "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ Brabants Dagblad",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-04T17:15:03+00:00",
-      "image": ""
-    },
-    {
-      "title": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ - pzc.nl",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhzbFk2M1k3SHFfV29ZYlF0dTlFcTVfU3FVT1FfalhIOXhVa2tKaHZGT1FKNmprZFJ4Qko5YUZ4dzBTRWU4dUo0ek9pR1YzblNzeThXVk9hSmFXQklqNFBHbFpBVUc4bXBtS0lTYzl6MlZicHJBUXNxZ0Ewby1tNTRoM0hYa0wta0M4VUJZd2x1Q2dxTDZmc2VLYVdKNjhoZFFVbkZTUGNtWWIwNTJOeDRPM2ZScGVBMGJMVzNYczNRSklLLTJR?oc=5",
-      "description": "Arne Slot had graag trainer van PEC Zwolle willen worden: ‘Maar helaas kreeg ik die kans niet’ pzc.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T17:15:03+00:00",
       "image": ""
@@ -304,14 +360,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-04T15:37:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg"
-    },
-    {
-      "title": "Scot Prem: O'Neill discusses January transfer plans as Osmand blow revealed",
-      "link": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-04T15:27:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-martin-oneill-celtic_7424267.jpg?20261204142658"
     },
     {
       "title": "How Brighton-style data helped Swans hire new boss",
@@ -407,6 +455,14 @@
       "description": "Vitesse-trainer staat onder druk in Arnhem: 'Wij zijn geen Bayern München...' VoetbalPrimeur",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-04T14:34:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Hernan Losada (VT302): Overload - De VoetbalTrainer",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ScjVsQUdqRi1pWXMtREJDUG1iekMzQjRYaUd4QWFrQVNEMzFpQTQ5amxWNWdSTW9OQnBHdEJTcmc1OTdwZ2NDamtMWmFkNDlLQVRJNmVLLVA4Ukx3UEUzMDNDZHhkT1RiZ3BqNkxpMjVQQQ?oc=5",
+      "description": "Hernan Losada (VT302): Overload De VoetbalTrainer",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-04T14:24:21+00:00",
       "image": ""
     },
     {
@@ -538,14 +594,6 @@
       "image": ""
     },
     {
-      "title": "How to follow the Premier League on the BBC this weekend",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-      "description": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 14 of the Premier League season on the BBC.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T11:15:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1793/live/1f6b2e70-efd0-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "title": "What are the actual chances of Man Utd getting relegated?",
       "link": "https://www.skysports.com/football/news/11095/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash",
       "description": "Is the once unthinkable prospect of relegation becoming a reality for Manchester United? Defeat to Coventry on Saturday would cause alarm bells to ring louder around Old Trafford.",
@@ -592,54 +640,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-04T10:00:00+00:00",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-estevao-cole-palmer_7423948.png?20261204095434"
-    },
-    {
-      "title": "Lukkien speelde belangrijke rol bij FC Groningen-transfer: 'Toch maar gereageerd' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdE95VV80VVZVMEZOSTQtLVdwXzZJdWRBUDNnYm84S2xBem8zSW9MaFhKUnl5QnN5NGZJanE0RU1JSnd1NFprLU5TTWxBSk9rcW1ocVNDVmN5LVJwWnhVQW5hY3J3NlQ0S0NULUlSdWVFYkdROUhLUW9Tam1wc2ZRSTFJZTFGaG91Ui1fVDVKNlA4MUJpZTJxT0RCN1UwNVhiN29xTURKeFVwdVI1SDRuOHdXN0k0U28?oc=5",
-      "description": "Lukkien speelde belangrijke rol bij FC Groningen-transfer: 'Toch maar gereageerd' VoetbalPrimeur",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-04T08:21:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Premier League predictor - play and see how the table could look!",
-      "link": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-04T08:20:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg?20261117135327"
-    },
-    {
-      "title": "Ward 'has got another level out of me' - Sheva",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw5y12v0mzdro?at_medium=RSS&at_campaign=rss",
-      "description": "Republic of Ireland's Marissa Sheva praises boss Carla Ward for \"getting another level out of me\" since her move to a central midfield role for her country.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T08:09:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/978a/live/6c774620-ef0f-11f1-bd44-5519a705eaf5.jpg"
-    },
-    {
-      "title": "Lucrative FA Cup run helping Dover plan for future",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm5y12xj1ly8o?at_medium=RSS&at_campaign=rss",
-      "description": "Dover chairman Jim Parmeter and goalkeeper Mitch Walker look ahead to Saturday's lucrative FA Cup second round tie with former winners Leicester City.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T08:07:34+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b240/live/4d17b420-ef2a-11f1-9997-39ed46de714d.jpg"
-    },
-    {
-      "title": "Danny Plezier ook volgend seizoen trainer van MMO - Leidenamateurvoetbal, voetbal leidse regio",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSU9nTmFEX2tYLUltVmlKWE5Bd1lGWFpxMG11ejRiS2V0NTZOMllDRFZJU0FWdFppbWZBeUJlREN4SENuY2lVUUs4cXFaa3h5aU1OLVNsVHVvMUVEQ281SkxlREs5N3k1UDZ1bV8zbVJBR2NKaTdyWVFLVXFTaEVQRklsYkkxN2FtODYtSC1xbV9MbHp6cUhmLXdkYWpNQQ?oc=5",
-      "description": "Danny Plezier ook volgend seizoen trainer van MMO Leidenamateurvoetbal, voetbal leidse regio",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-04T08:05:07+00:00",
-      "image": ""
-    },
-    {
-      "title": "Podcast: McCann out, Celtic chaos & heavy metal football",
-      "link": "https://www.bbc.co.uk/sounds/play/p0prfnxy?at_medium=RSS&at_campaign=rss",
-      "description": "The fans have their say: McCann's Killie exit, Celtic chaos and heavy metal revolution.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-04T08:00:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0prfnyd.jpg"
     }
   ]
 }
