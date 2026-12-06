@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-06T19:16:17.082568+00:00",
+  "updatedAt": "2026-12-06T20:13:27.137117+00:00",
   "articles": [
+    {
+      "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+      "link": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+      "description": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T20:00:18+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8cb/live/11768280-f190-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Fulham twice come from behind to draw with Everton",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo?at_medium=RSS&at_campaign=rss",
+      "description": "Fulham twice come from behind through goals from Hugo Larsson and Kenny Tete to draw 2-2 with Everton at the Hill Dickinson Stadium.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T20:00:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a7/live/f374ee20-f18f-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+      "description": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T20:00:11+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a1/live/dbe451a0-f1a4-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "title": "Crewe earn extra-time victory over nine-man Plymouth",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o?at_medium=RSS&at_campaign=rss",
+      "description": "League Two Crewe advance to the third round of the FA Cup as they beat nine-man Plymouth of League One 3-2 after extra-time.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T19:55:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ad/live/256523d0-f1a1-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "England latest: Tuchel hopeful Kane can recover in time for Norway clash",
+      "link": "https://www.skysports.com/football/live-blog/11095/13427059/england-football-news-live-updates-schedule-and-analysis-of-thomas-tuchels-three-lions",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-06T19:53:00+00:00",
+      "image": "https://e1.365dm.com/25/09/1920x1080/skysports-england-tuchel-thomas_7014353.jpg?20250908122212"
+    },
+    {
+      "title": "Redknapp: Spurs starting to behave like a big club",
+      "link": "https://www.skysports.com/football/news/11095/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
+      "description": "Jamie Redknapp says Tottenham are \"starting to behave like a big club\" after their 1-1 draw against Arsenal in the north London derby.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-06T19:50:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tottenham-spurs-james-maddison_7426569.jpg?20261206194041"
+    },
+    {
+      "title": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss",
+      "description": "Tottenham Hotspur head coach Roberto De Zerbi says he is \"disappointed\" his side did not \"win the game\" after a late goal from Arsenal's Gabriel denied Spurs a first north London derby victory since 2022.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T19:46:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e29/live/af6a4070-f1a5-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "Man City latest: Mancini claims to 'not have problem' as judgment names him 325 times",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-06T19:45:00+00:00",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
+    },
+    {
+      "title": "'Belgische grootmacht maakt werk van Steijn, Feyenoord zet in op 10 miljoen euro' - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdk1nSzExZGpTX3I0ZE9ETVV5Q2I5NlhqN0dUQ0tSTU9ELVVPZDZSRDFuRWl1ZnM3UXEyYlRsTjVxYU9GSmhkNF94emlSZkJUUDdkb3FJNXAxSlpLajJxZmpkdW5iQU5YNDFLaVJ4NWM5b0hJeXctWmRKRXhCZEk5SDhhYjBDeU5iVjBHb243SUhfS3FOVlg5dDdtTjc1NHhjdnRZaWV5VXlwdm9xNGJv?oc=5",
+      "description": "'Belgische grootmacht maakt werk van Steijn, Feyenoord zet in op 10 miljoen euro' VoetbalPrimeur",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-06T19:44:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Arsenal latest: Arteta says Gunners generating more chances but stats say otherwise",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-06T19:42:00+00:00",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+    },
+    {
+      "title": "Arsenal latest: January important for 'stuck' Arsenal, says Wright",
+      "link": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Premier League",
+      "pubDate": "2026-12-06T19:42:00+00:00",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+    },
+    {
+      "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+      "description": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T19:30:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e70a/live/d8bcc0f0-f1a6-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+      "description": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T19:26:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71b3/live/b2517b80-f19d-11f1-83d1-754153def42c.png"
+    },
+    {
+      "title": "O'Neill content with NI's Euro 2028 qualifying group",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
+      "description": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T19:25:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0a7/live/0f9461c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg"
+    },
+    {
+      "title": "Man City spent £420m on players after learning of charges verdict",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+      "description": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-06T19:23:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baea/live/8721e450-f1a1-11f1-b840-d5fc1d3f36fd.jpg"
+    },
     {
       "title": "Het nieuwe realisme bij FC Volendam. Lelijk voetbal? ’Ik kan er wel van genieten’, zegt Henk Veerman - Noordhollands Dagblad",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQc2dBc2cwRW9VM1d6MGZRMHUwNmdZY1RSeHZOTmEtSnl2NDBVYnJjQmc0OWFGRmtncmZTampFeDZEWG8zX0lzUXdJNVJxYUc5ZGRhcEZBOHdqU1k5d2xDTW5WYWEwY2dHS3FNYTdUUTNHcTEzcnptODB4Z0UxMXRXQnlxenFkc1Y2cmswd3M5MjdrY2JVVWhTRmZiVTdxaFNURlVzeDlaQWVrbml0enlGOTRnOHhpU2Y2YUtjMVBMWDRGTV9uQ0tBMUY4aHZCZ1d3UFp1V2ZSbnVDaTFGNWJ4cExTQWUySndseWxvdWhrcnE3a1cxb2M5Mg?oc=5",
@@ -42,12 +162,20 @@
       "image": ""
     },
     {
-      "title": "The detail behind the deception in Man City 'sham' deals - over 958 pages",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
       "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
       "description": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
       "source": "BBC Sport",
       "pubDate": "2026-12-06T18:46:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f976/live/91a1d6c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg"
+    },
+    {
+      "title": "Lukas Poelman zet keepersstrijd bij Goes op scherp - pzc.nl",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjVHVnlFN1luRU9EemVSQ2RQOWJ0WmVxREhCVHNfMDJpeDN0Nlk5d3l6SnQwS0tpOENDa29NMVRkNkpLdlVCdjNxdUJlMkNFS0g5aFNCcnBXSEMtY2hXUTVReDhYbmhoaUNDVTYtaldsU0stSTlrSjJGMlhCZnZ4aWVjTlNrV3YtNUQ2bnk2aVZ3ZzRfVEFTbXZB?oc=5",
+      "description": "Lukas Poelman zet keepersstrijd bij Goes op scherp pzc.nl",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-06T18:43:51+00:00",
+      "image": ""
     },
     {
       "title": "Gabriel second-half header cancels out Kudus wonder strike in dramatic derby draw",
@@ -60,7 +188,7 @@
     {
       "title": "Gabriel header denies Spurs north London derby win",
       "link": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583",
-      "description": "Arsenal denied Tottenham a first north London derby win since 2022 as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
+      "description": "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
       "source": "Sky Sports",
       "pubDate": "2026-12-06T18:30:00+00:00",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gabriel-arsenal-premier-league_7426470.jpg?20261206181357"
@@ -79,7 +207,7 @@
       "description": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
       "source": "BBC Sport",
       "pubDate": "2026-12-06T18:29:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86b7/live/404bbfc0-f1a5-11f1-b840-d5fc1d3f36fd.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4308/live/632a7120-f1b0-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "title": "Luton score four in FA Cup win over Fylde",
@@ -96,6 +224,14 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-06T18:19:00+00:00",
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+    },
+    {
+      "title": "Clinge draait 0-2-achterstand om, maar krijgt vlak voor tijd een anticlimax - pzc.nl",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVJDUHJDand1VjUyaTlGLUo5djliamRuQVdFSG55eUVpd1VRY0dTVTE1RnlvUW1lYXNZTmtUSmllZ1N5d2FSNDF6U2FuTVJ6ZzlqdEZFQ2dQTllwMWlQODhJWk8xYWpmeGVYcENRX2JRMVVjZ0ExM2FUYVZFTHg1NVFoNU1XckQ2R0xjM2FlVTYwMEJfUTF0ZWlQeExNZHF6cW1hVENBQ1N4YVZZY1VMZEZIbU5hVzNJSHc?oc=5",
+      "description": "Clinge draait 0-2-achterstand om, maar krijgt vlak voor tijd een anticlimax pzc.nl",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-06T18:13:00+00:00",
+      "image": ""
     },
     {
       "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
@@ -258,6 +394,14 @@
       "image": ""
     },
     {
+      "title": "VIDEO | Joey Weijne (trainer Ariston’80): “Trachten als nummer 1 winterstop in te gaan” - Haaglanden Voetbal",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0FpOGlZQjdiWjN3aVJzdHNUaENhNHk3VnZObXFpbE0yNDVxRUhVMEtXdWlxdkpYZ1R2REl1VG5rNWFYRmpsVmhjSnJ3a21OcUU4OTUxdXVVa0RpVkNkXzFVam5yRHdqTG9Yb2xwX0NJbnpLR2NSYlN5N1F6M00yWG5KS2RJZW5hWGM4QkRLOVl2dTNYeVZaejk5UHluSWFkWi1CeFhyZ3g1NGZpWVFnY0M0Sm9tN2tXWkdHeHlNUTUzeDdVVTdTZXAwRVQwYnZPaHdCdA?oc=5",
+      "description": "VIDEO | Joey Weijne (trainer Ariston’80): “Trachten als nummer 1 winterstop in te gaan” Haaglanden Voetbal",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-06T15:30:30+00:00",
+      "image": ""
+    },
+    {
       "title": "Doelpuntloos gelijkspel MASV • Elsweide en SC Veluwezoom blijven bovenin meedraaien • Knappe zege VDZ-vrouwen - De Gelderlander",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQUFVCTFByVEk4OTcxVHcxTTlpWjNYNy1EMUZuNElPOWJwbjJBN1VCdWZVeGdfaHVLU1ZUVnJUc0VQbDRvTU56aE9NNm15N1I2QlNjY1J6SGlBTExGeEFOMXlUY0M4U09EMy0tVXI0bGh1MkhKNl9IcmM1aGlSOXQ3blozMzNxZjJLbzBPQ0cwQ0Y4ekVWenFBeU5GRWVVVmt0el9lSXdzQlNPbVgwcjFDYjZDWXpNOEJMekVZR2ZaZ3RhVHpuME1meDhYZC11VEpvVFB2MV9QMjBPdHpoSVFhRmNONE9Lc2owTWJhT2lfM2FheXZIV3pIRzFVY1R2TW4zbGxLQ1VBQlVhOUYwTDdJ?oc=5",
       "description": "Doelpuntloos gelijkspel MASV • Elsweide en SC Veluwezoom blijven bovenin meedraaien • Knappe zege VDZ-vrouwen De Gelderlander",
@@ -306,19 +450,11 @@
       "image": ""
     },
     {
-      "title": "Reaction as Gabriel earns Arsenal draw at Spurs LIVE!",
-      "link": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-06T15:00:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-gabriel-mohammed-kudus_7426367.jpg?20261206170432"
-    },
-    {
-      "title": "Boubakary Sadou statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SNnZOX2JaT0JDdFkyTDRwV1B4MkRvNFYwSENla3ZWZUhtczhMcXhJM183eXVEOHUzYU1CR3BRVExQTmEyWHVYRXBOVnVQQXlhSWZoQg?oc=5",
-      "description": "Boubakary Sadou statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
+      "title": "Zhao Lijun statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xU0J5ekFfMDcxZW5VZDlmUTFDak1tRFFVYThHRERrTzNfR19NV0lIU215VXdoVXd0ZlJYVHJ0TG96cWcyZWFiNno3cmtQbjFJb0pxTA?oc=5",
+      "description": "Zhao Lijun statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-06T14:53:31+00:00",
+      "pubDate": "2026-12-06T14:54:01+00:00",
       "image": ""
     },
     {
@@ -360,22 +496,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-06T13:50:00+00:00",
       "image": "https://e2.365dm.com/26/09/1920x1080/skysports-manchester-city-premier-league_7365013.jpg?20260930153110"
-    },
-    {
-      "title": "Man City latest: Mancini stayed in CEO's spare room to keep appointment secret",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-06T13:50:00+00:00",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
-    },
-    {
-      "title": "Alex Fletcher statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Kc0ROd2t3eW9mbmJGVExYN1RUQllwT1FJSEd6TThZbF9uTXdabVRpMTl4ckpTVl9ZM1RmRlpYWFIwanF0ZEZFOXhRejVpQmtHdDhVRw?oc=5",
-      "description": "Alex Fletcher statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-06T13:39:04+00:00",
-      "image": ""
     },
     {
       "title": "'Real Madrid vervangt Courtois door deze topdoelman' - Voetbal24.be",
@@ -498,14 +618,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/826b/live/dcd4cff0-f153-11f1-99a1-253766e7ad8b.png"
     },
     {
-      "title": "Plymouth Parkway - a Middle East takeover without the millions",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo?at_medium=RSS&at_campaign=rss",
-      "description": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-06T08:35:58+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646e/live/b7ab0560-eccf-11f1-9bde-a990e3a760d4.jpg"
-    },
-    {
       "title": "Wales feel the pain at someone else's party",
       "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
       "description": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
@@ -522,124 +634,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg"
     },
     {
-      "title": "Inside the Man Utd protests: What happened at Carrington?",
-      "link": "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
-      "description": "The stated aim of the protesters was to force the postponement of Manchester United's Premier League game against Coventry City . But the real motivation was to make the world take notice of their frustrations. In that sense at least, this ",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-06T08:00:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-manchester-united_7425850.png?20261206085530"
-    },
-    {
       "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
       "link": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
       "description": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
       "source": "BBC Sport",
       "pubDate": "2026-12-06T07:45:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/961f/live/af5a9be0-efeb-11f1-94e8-f5fc2bd6120d.png"
-    },
-    {
-      "title": "PEC-trainer Pastoor hekelt 'theater': 'Ik heb veel mensen zien omrollen...' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkRsZldJLUl4Y05yUWRfN01XLUw3Z3E4TXNCSFhhT0JtR3hJSmZoUGZlWXMteEs2UmVYdGVzYzl5R3FzSjg0aUpQeW85V09VQ2NmckZnSmJUZEpvSGRHblQ0Q2RGblBsTnctT2NUVlIwQ2VIYzRWSEFNd0RZbnBoLWJKd0o0ajhpQmkzbF9BSy1ZMDF0V1Bpd1psaURiRDhndHpoMFlLczJFYkFtaGRvZg?oc=5",
-      "description": "PEC-trainer Pastoor hekelt 'theater': 'Ik heb veel mensen zien omrollen...' VoetbalPrimeur",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-06T07:37:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
-      "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-06T06:57:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-    },
-    {
-      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
-      "description": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-06T06:23:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dd9/live/4e5c8230-efc4-11f1-a716-1bf9cf1a0445.jpg"
-    },
-    {
-      "title": "Union Brescia vs Juventus Next Gen Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Jc0VQYm41aDJmdzlsZjRRVDh4VkFYTGJTcjBaaGN2RHBtY1pnQS13ai14OUdCY2RpeVVDQUNWYzRTVENpYTB3NG04SHRhSHg4dHlzTmhya3lGdm9NTlM1ZEE4Tk1YanFQUmpYQQ?oc=5",
-      "description": "Union Brescia vs Juventus Next Gen Voorspellingsmarkt Kansen – Eerlijke Ja/Nee-Prijs & Strategie | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-06T04:49:28+00:00",
-      "image": ""
-    },
-    {
-      "title": "DOSSIER: Transfers wintermercato 2026/2027 België JPL - VoetbalBelgie",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pWFhJXzlFUUtZOVFoTk5iMEpncm1PQmtoU0dRN2N3b1RqWkQxZEUyYlpKSEFqZ3NodG40QTJKZzlTNjRBSnBDcGxscEdPUnptNllxdGFZN3MxcW1IemowcVNibWc1SnVndWh0c1VjMVU4TFVIRXFN?oc=5",
-      "description": "DOSSIER: Transfers wintermercato 2026/2027 België JPL VoetbalBelgie",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-06T04:38:49+00:00",
-      "image": ""
-    },
-    {
-      "title": "Bevestigde transfers van spelers naar Budaiya Club - www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHJXdGE0ZnFhWWpVbzZlVVBxUFBmaGZrcVNsQ0MwQzJUejNyRmQzMzM0OTluRlVIZkJpNjNvVy1HOUlzeUh5SEhYWkdiUHR4N1ZuQm5xS19RSkVVc01BOFdWQ19HbWZ6X25xV3dnVElfamF0Q3VDckF5cmF5OEhrbVNjQQ?oc=5",
-      "description": "Bevestigde transfers van spelers naar Budaiya Club www.footballtransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-06T01:50:56+00:00",
-      "image": ""
-    },
-    {
-      "title": "Raeka Ee Pei Ying statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CdENWR01QVjdvaVVfWEV5QkZIbGg0NnpkX3gtRWVaQUZNZUxQdWY2bmJBQmFDTkNNY21RUy1xckppM1g3SXFpRUp0dzI1dzJNdnpXbQ?oc=5",
-      "description": "Raeka Ee Pei Ying statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-06T01:47:26+00:00",
-      "image": ""
-    },
-    {
-      "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
-      "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
-      "description": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-06T00:41:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fea/live/cb8f8c40-f10c-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-      "description": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-05T23:55:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca20/live/66eedc20-f100-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&at_campaign=rss",
-      "description": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-05T23:54:53+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dda4/live/df623890-f106-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "The lowest-quality title race in years? Man City and Co stumble again",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-      "description": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-05T23:50:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg"
-    },
-    {
-      "title": "'No other team has our spirit' - Andrews on Man City draw",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo?at_medium=RSS&at_campaign=rss",
-      "description": "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-05T23:21:46+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/45497470-f0fd-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "title": "Bosz over woordenwisseling met Goes: 'Ik was veel erger dan dat hij is' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM2tKN0lzalhJdGZQYm4xLV8zaHhoS1p6VENIRk1YM3BNckxaWjIxeUZuZ0hTTWF5b2FXNkFEMWo0X3BqMC1GSmN2VFM0SmZfdE5Wd2dUZ05NdXdJRDU0VzNaMDlXNXZwRlk0bU1EUldfWU9QdW45MGdienFYYUpfN210b2RiVHVONDROVEl2N0wwek50NEE1ZmltLVRCY25ab0lpN0pxZ3pfYW5EN1VJYmxaVFdYSU9fanNQWUp2bEU?oc=5",
-      "description": "Bosz over woordenwisseling met Goes: 'Ik was veel erger dan dat hij is' VoetbalPrimeur",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-05T23:12:48+00:00",
-      "image": ""
     }
   ]
 }
