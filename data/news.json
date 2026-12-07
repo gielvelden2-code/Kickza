@@ -1,13 +1,29 @@
 {
-  "updatedAt": "2026-12-07T19:48:26.684790+00:00",
+  "updatedAt": "2026-12-07T21:19:08.521424+00:00",
   "articles": [
     {
-      "title": "Monday Night Club: Weekend review, FA Cup draw & Hibs-Rangers",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-      "description": "Alistair Bruce-Ball and guests debate the weekend's football.",
-      "source": "BBC Sport",
+      "title": "Chelsea latest: Fabregas backs 'quiet' Alonso to succeed at Stamford Bridge",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
       "pubDate": "2026-12-07T21:00:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m7np58.jpg"
+      "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
+    },
+    {
+      "title": "Birmingham keeper Beadle to serve extra suspension",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn847kv49o?at_medium=RSS&at_campaign=rss",
+      "description": "Birmingham City goalkeeper James Beadle is to serve an extra game's ban for dissent after his red card against Bolton.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-07T19:57:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43ec/live/d7a03080-f26e-11f1-bd79-bb64d71299ee.jpg"
+    },
+    {
+      "title": "Tweede breuk in zeven maanden voor Eric Meijers: oud-trainer van Helmond Sport per direct weg bij tweedeklasser - Eindhovens Dagblad",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaXdnTUZ6ZFJEeWdnakRoN0FOa3B5d2lMTERRc21XMDF5X3lBRnBTWVBsVFJzb0s0REJ4QlNVeG04c090ZkJFUHZab2xEME5ZRlZKQWNpZ2NNRFZQaWNFY1dEU1F2UDFzODFKMGlranh1NlpZUlVpRnFzdGc4bGlqZ2g0dzdwQWdoM1lPcWtsLTdDRW5vQ21peWMxeXVaX3Z5V1lUalB2RTMzelFKOTU2MHRTc1R0bm9vSGhWaEF4dFRfSnYtQ0xfb1JhbVNtRWVMZVU1aFFKN1d0WGpR?oc=5",
+      "description": "Tweede breuk in zeven maanden voor Eric Meijers: oud-trainer van Helmond Sport per direct weg bij tweedeklasser Eindhovens Dagblad",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-07T19:51:01+00:00",
+      "image": ""
     },
     {
       "title": "Man Utd drawn away to Chelsea in FA Cup third round",
@@ -18,20 +34,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc6/live/ec874e80-f272-11f1-bd79-bb64d71299ee.jpg"
     },
     {
-      "title": "Tweede breuk in zeven maanden voor Eric Meijers: trainer vertrekt na ‘mismatch’ per direct bij VVA Achterberg - De Gelderlander",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcmRnY3R5M3hUSGNtRHNVa0xRcmZBNks5TTF5dmRCNUNaaThJeDZkTFZ2c25nSWdXRVQ1dmpiNDdudk1DWW5HYWZfdDcyN1E0bDVsaTNGNUE5d21STzZYVUpjYm8xVG5xNXpfd3BqU2lDYzhrTEk2WmlBaWxiUTRxVVE5NWFsbjVOM3V0SHU0YnFHRnpsQmF2a3d3c0RlZy1DNUtiUTdsWkpDbEdieXlTRzEzY3FrLWJ4d2hSdHNXWVJzTDBJdVdmSnNBaHhlVnVKX3RyMEV6V1pwdzd6cTJsT2pBRTFyM1dTbVJ4a3VscGhuMG9W?oc=5",
-      "description": "Tweede breuk in zeven maanden voor Eric Meijers: trainer vertrekt na ‘mismatch’ per direct bij VVA Achterberg De Gelderlander",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T19:10:36+00:00",
-      "image": ""
-    },
-    {
       "title": "Man Utd face trip to Chelsea in FA Cup third round",
       "link": "https://www.skysports.com/football/news/11095/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
       "description": "Manchester United have been drawn against Chelsea in the FA Cup third round.",
       "source": "Sky Sports",
       "pubDate": "2026-12-07T19:10:00+00:00",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-manchester-united_7427338.jpg?20261207191118"
+    },
+    {
+      "title": "Tweede breuk in zeven maanden voor Eric Meijers: trainer vertrekt na ‘mismatch’ per direct bij VVA Achterberg - De Gelderlander",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcmRnY3R5M3hUSGNtRHNVa0xRcmZBNks5TTF5dmRCNUNaaThJeDZkTFZ2c25nSWdXRVQ1dmpiNDdudk1DWW5HYWZfdDcyN1E0bDVsaTNGNUE5d21STzZYVUpjYm8xVG5xNXpfd3BqU2lDYzhrTEk2WmlBaWxiUTRxVVE5NWFsbjVOM3V0SHU0YnFHRnpsQmF2a3d3c0RlZy1DNUtiUTdsWkpDbEdieXlTRzEzY3FrLWJ4d2hSdHNXWVJzTDBJdVdmSnNBaHhlVnVKX3RyMEV6V1pwdzd6cTJsT2pBRTFyM1dTbVJ4a3VscGhuMG9W?oc=5",
+      "description": "Tweede breuk in zeven maanden voor Eric Meijers: trainer vertrekt na ‘mismatch’ per direct bij VVA Achterberg De Gelderlander",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-07T19:10:00+00:00",
+      "image": ""
     },
     {
       "title": "The unexpected and surprising details in the 958-page Man City document",
@@ -50,27 +66,35 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd - Twente FM",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZldsei1GOF9xa3EzMFlCbUozLUJuZDRQM011UE1HeEN0dy1jeTAzN1FnU3poT2hEcGVGbWdoRGpHU1FZUTlZRmgwRWFvTnBPQTloWHVveHgyeDViQmxpUndlTTNWelpkUWJj?oc=5",
-      "description": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd Twente FM",
+      "title": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd - 1Twente",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDVoczRnOTJEYzN3Z1Y5enVNcmMyTGlYeHd0UmtyLVJLSEc2eVZzZmIyMzJtZlBXblpUYnptVUFPZEVlLVYtZVlVR3ZVVF96MUxWTURxcmE5cjFaZXd5emRkS00yV0ZwSE5UZklZNTBnWlBTaHVoQnJxWWoya2QwY1pNWGl1a1NSWVMzd3luczFrNXNFY3c?oc=5",
+      "description": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd 1Twente",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T18:02:31+00:00",
+      "pubDate": "2026-12-07T18:03:45+00:00",
       "image": ""
     },
     {
-      "title": "Hibernian vs Rangers team news LIVE!",
+      "title": "Naderi penalty gives Rangers lead at Hibs LIVE!",
       "link": "https://www.skysports.com/football/hibernian-vs-rangers/live/558432",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-12-07T18:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-hibernian-rangers_7421632.jpg?20261201173351"
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-gers-ryan-naderi_7427374.jpg?20261207204129"
     },
     {
-      "title": "Tenerife II vs Antoniano live: aftraptijd, opstellingen & tussenstand (Segunda Federación) | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51UUZvZ0FDTHFTdjVRcnhheHRHVnVDTFQ0SDRKMU9JN19mWmlTUTd5TmE4ZmxvdmZsbUdub0ZEMUJvdmNRQ2NmUnE4bXB0RnZPWEJLbzk2SEs5R0VKRVVaZW85Sk1BU2Z4Ulc3WnNBTmhHR0huRVRoVV9JOFRUNWc?oc=5",
-      "description": "Tenerife II vs Antoniano live: aftraptijd, opstellingen & tussenstand (Segunda Federación) | All Football 懂球帝",
+      "title": "Tresoldi stelt zwaar teleur - Voetbal24.be",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51Z3dvbVlKTkhCOTJYc3h5R0NlM1dBYTdiVDVWWTY3dmx1WTdqenJsdzQ0X1lSemZSZmQ3UVJxN0k5a0tZWW55X2V5QWxsSF8xMC1xZVhEbkNxekRkdFNaWmNCME1leW5QZkE?oc=5",
+      "description": "Tresoldi stelt zwaar teleur Voetbal24.be",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T17:45:15+00:00",
+      "pubDate": "2026-12-07T18:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Catanzaro vs Arezzo live: aftraptijd, opstellingen & tussenstand (Serie B) | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MTXA4NXBnTGNvMmtia2lpc3ZDeExFQjBUNnhJa2I4MFZBbVk1eHlNNllDZmtXZGlwZW55VFFrbVBxR2MyZ0R1eFAzWE16Q3lHTVVtNjR2OVdhVjUyY2NqUE1iYldheWJxTU1uMUZabnpYTjA4WU53TQ?oc=5",
+      "description": "Catanzaro vs Arezzo live: aftraptijd, opstellingen & tussenstand (Serie B) | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T17:50:09+00:00",
       "image": ""
     },
     {
@@ -88,6 +112,14 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-07T17:37:00+00:00",
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
+    },
+    {
+      "title": "Inazuma Eleven: Victory Road demo vanaf 14 december met save transfers - games.gg",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQW45WjJTc3prVWVkWGpKd253V196aGQyRW5OU2ppQzNObFk2U2FpOWVrTV8ta0VUaEtCY3dkcHlLaGRGWERISFFkWEhleWxCY3NqZ05fbmdaWWpEUE1lTGhfTnlBM0RIN1RvX3VEcVZDNGcyUHhtNF83RGpIZV93cjF1NVg4VXd0STBaX21LRk5xbDV5eXUzZUtVRQ?oc=5",
+      "description": "Inazuma Eleven: Victory Road demo vanaf 14 december met save transfers games.gg",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T17:36:10+00:00",
+      "image": ""
     },
     {
       "title": "Sheff Utd win appeal against Tanganga red card",
@@ -128,14 +160,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-07T17:00:00+00:00",
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-japhet-tanganga-sheffield-united_7424622.jpg?20261204213757"
-    },
-    {
-      "title": "Scot Prem latest: Gray appointed Kilmarnock boss",
-      "link": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-07T17:00:00+00:00",
-      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-gray-hibs-david_7353577.jpg?20260916114457"
     },
     {
       "title": "Merijn Zeeman onder vuur na tirade tegen scheids Gözübüyük - Noordhollands Dagblad",
@@ -306,6 +330,14 @@
       "image": ""
     },
     {
+      "title": "Van Bommel zinspeelt op transfer De Bruyne en reageert op afscheid Lukaku - Voetbal International",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTkVxck9tbmFjYU1McmdQWVNMS2hCOE96SnVZQzBzN3VRa2pTZHZsY2dBaHRtRFRWSHAxR2lZeFlOb2E3OXJzMDVnbGkwallLZFlzNDFSd240UEVDYTNJVmpRcnJWN2tIbzZmamt2eFhqUS1yODl5eE42OFg5X1ppXzFyTXR5RUJUazVkaWtNYlVheVQzM1hza0NnX3Q?oc=5",
+      "description": "Van Bommel zinspeelt op transfer De Bruyne en reageert op afscheid Lukaku Voetbal International",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T13:59:23+00:00",
+      "image": ""
+    },
+    {
       "title": "Daniil Ivankov statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pRG4xZ1dBT1ZuX1dRT0VfR1Fxby1PZTFTZFNJR0NlQUZySEkydk9NUWExWjBheElkWVQySU1Ebm9jdDZZN1R2cmlpeDhxNFl0cm94Qw?oc=5",
       "description": "Daniil Ivankov statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
@@ -394,14 +426,6 @@
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-jeff-bezos_7321790.png?20260814175005"
     },
     {
-      "title": "'Verrassende transfer lonkt voor Luuk de Jong, Nederlander gespot in stadion' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVW1xQzB3THAzS1BaS19zNzlTLU1ZbE1LVENvaktsUHJFNU1ld2RTZWh2Nm1WTUlGdEcxdm03RDN1MFNXWnFZYUdieGpONll1LWtCaEplSHowcUFjZUtfbjNsdDdhYXI4UUxyMVUwSkJzTUpzZ3VEOWhqQlZVaERvSFdUNWY3akp5cGJWSGtXelRWN1Y4LUJlUldKeDZHZjdQdmRQMXNwaF9KOEh5R2FrRUhyMDZiVDJGcmJzbUE0TQ?oc=5",
-      "description": "'Verrassende transfer lonkt voor Luuk de Jong, Nederlander gespot in stadion' VoetbalPrimeur",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T12:48:00+00:00",
-      "image": ""
-    },
-    {
       "title": "KNVB schorst AZ-trainer Echteld voor één wedstrijd - ZeelandNet, startpagina van Zeeland",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMFREZHZXRGVGT1pUWGp5bFZ0dkktU3RRdlJ2TUFHMzBHblNPQzFpYmc0aGphc2otU1l0bk9yTFpuZU9iSUtERlNYX2t1N1JfZzVGWEpVRHZXMTJuWjd1dGxCNTJsaXdGU3ctZTZKYV9rSVByNkRlN051bjRGZG85d045cDllem0zZWZV?oc=5",
       "description": "KNVB schorst AZ-trainer Echteld voor één wedstrijd ZeelandNet, startpagina van Zeeland",
@@ -450,6 +474,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dd2/live/eb255c10-f247-11f1-99a1-253766e7ad8b.jpg"
     },
     {
+      "title": "'Verrassende transfer lonkt voor Luuk de Jong, Nederlander gespot in stadion' - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVW1xQzB3THAzS1BaS19zNzlTLU1ZbE1LVENvaktsUHJFNU1ld2RTZWh2Nm1WTUlGdEcxdm03RDN1MFNXWnFZYUdieGpONll1LWtCaEplSHowcUFjZUtfbjNsdDdhYXI4UUxyMVUwSkJzTUpzZ3VEOWhqQlZVaERvSFdUNWY3akp5cGJWSGtXelRWN1Y4LUJlUldKeDZHZjdQdmRQMXNwaF9KOEh5R2FrRUhyMDZiVDJGcmJzbUE0TQ?oc=5",
+      "description": "'Verrassende transfer lonkt voor Luuk de Jong, Nederlander gespot in stadion' VoetbalPrimeur",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T11:59:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Isaias Fretes statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tR0w3Z3JQTlRjMWt6M2J1enZFQ3FrQzZWXzczR1V1dWtfaUJkR1pLU3VBeHZVOFpUQ0wwMVRja053Ml9VdWlFSjhVYWxzR25QWENoNA?oc=5",
       "description": "Isaias Fretes statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
@@ -474,11 +506,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f39/live/f53ddc20-f230-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "title": "Slecht nieuws voor Oranje Leeuwinnen in aanloop naar loting WK voetbal 2027 - Sportnieuws.nl",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2VvSFRkSUZSdXlaTHV0NURNRHZWYXBDVkVseWR4NmUybVA5UlRNdkd3SU1hN0xnUmZVLXRodkFuWjFnVFFZSkdSLTIxVmtLVE82Ylp1dWNzbVZuWExkRW03Zzc2RjM3bHo1WnlIZEtBbzRYazVzblF2QUtSZTdyY0o5NjRRX0xFT3EwMUM2bWNwWWdFUXVXZGVaVF9zMElQZ3RHSGFfOG9pMnplaThQY2VpWjlSOHpzNU43cnVaMnRtWXBwSEJZMWVwdFdtbjhIeTJ3cW5lNng5MUhnX2c?oc=5",
-      "description": "Slecht nieuws voor Oranje Leeuwinnen in aanloop naar loting WK voetbal 2027 Sportnieuws.nl",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T11:30:32+00:00",
+      "title": "Mark Molesley statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55QkgtWDBybklCS0o0WVFGaVdWRTNNSkFTREZ4NnZEckhEZVdrakRjMjBFaTZDT2NHNl9CM25hb3AxRk5RWWxlVHJ6V0tuVTlmZGpiLQ?oc=5",
+      "description": "Mark Molesley statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T11:31:16+00:00",
       "image": ""
     },
     {
@@ -504,14 +536,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-07T11:20:00+00:00",
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-    },
-    {
-      "title": "Kuijt wint bij debuut met OH Leuven van Antwerp, dat Compper ontslaat - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1aDFaZ2NWTzlKRjRKXzU1TENXZV9SX1ZXcG5TQnRPT1NPUmIza05fOUF0NnNMSi1sNFBfdFp2V05rclQ0X2d0MHhlYktWRzQ?oc=5",
-      "description": "Kuijt wint bij debuut met OH Leuven van Antwerp, dat Compper ontslaat 懂球帝",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T11:18:08+00:00",
-      "image": ""
     },
     {
       "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
@@ -616,30 +640,6 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-07T09:13:26+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f286/live/143e5fc0-ed98-11f1-a094-5fdc692f3e33.png"
-    },
-    {
-      "title": "Voor Lemelerveld-trainer Erce Sahin gaat voetbal verder dan wat er binnen de lijnen gebeurt - AD.nl",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVlVueVp4RDdnb1MwWXR6WmRlZkR2YWlhbG0xQjkteENreFhMdmptVWdqN3pHWUpuakh3TkxHWTFDWWRmNHp4clotczFYR2hXV3BWdDFoOURaaXB4RVVpNXAxRjhsMGJCdnY3YVFIRmJUZVJJUTFDeXQ5U0hkQmVYb3llTUJYU3pJYjNxM1NHN2hGLWZTalZqcWdhTFNLaDNKQ2o3b1I2czlEYkhZVVAwZDRXdWF2eXFqcThlZWpYZ1lLSF9QblE?oc=5",
-      "description": "Voor Lemelerveld-trainer Erce Sahin gaat voetbal verder dan wat er binnen de lijnen gebeurt AD.nl",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T09:00:12+00:00",
-      "image": ""
-    },
-    {
-      "title": "Voor Lemelerveld-trainer Erce Sahin gaat voetbal verder dan wat er binnen de lijnen gebeurt - Tubantia",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN09aazRsZHhRRDNiTHJhS3FKV1pxbnJaR2FVVG85dXFRbE9GUnY4MjlnTHoycEtWck81V2tPX0FQNVZnLVAwaDRBbnVMcDNJT29aMVlpaXRENDVDQ1NrY09NTVlXbXc4LXhXbnZkMmdZMXI3NjZMOHJVQnNocnF2OGRuV2VzUE5vb2hGMWhSLWdYeExINVpUNVI3MEhwaFRxdW1EaGhrVXJ4YUxzWlkzTk04UnFpcWZTdG11WlB6WUlZM0xkNmtMcVV1R1A?oc=5",
-      "description": "Voor Lemelerveld-trainer Erce Sahin gaat voetbal verder dan wat er binnen de lijnen gebeurt Tubantia",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T09:00:12+00:00",
-      "image": ""
-    },
-    {
-      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo?at_medium=RSS&at_campaign=rss",
-      "description": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T08:26:52+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6de/live/2519f7f0-f1cb-11f1-aaf7-65b2a1633953.jpg"
     }
   ]
 }
