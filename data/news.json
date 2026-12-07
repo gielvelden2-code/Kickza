@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-07T21:19:08.521424+00:00",
+  "updatedAt": "2026-12-07T23:23:02.060213+00:00",
   "articles": [
+    {
+      "title": "Somali ref to oversee Conference League fixture",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
+      "description": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-07T23:04:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e587/live/c2541be0-f27a-11f1-afc8-1fa1277e7603.jpg"
+    },
+    {
+      "title": "Podcast: Rangers back on top after dramatic night at Hibs",
+      "link": "https://www.bbc.co.uk/sounds/play/p0ps0dp0?at_medium=RSS&at_campaign=rss",
+      "description": "Rangers beat Hibs in an action packed night of Scottish Premiership football.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-07T22:43:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
+    },
+    {
+      "title": "Penalties, retakes, red cards and VAR drama as Rangers go top at Hibs",
+      "link": "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
+      "description": "Rangers returned to the top of the Scottish Premiership after a chaotic encounter with Hibernian, with Ryan Naderi scoring twice from the penalty spot in a 2-1 win.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-07T21:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-gers-ryan-naderi_7427374.jpg?20261207204129"
+    },
+    {
+      "title": "Papers: Maresca has no Man City exit clause in event of sanctions",
+      "link": "https://www.skysports.com/football/news/11095/13621340/man-city-charges-enzo-maresca-has-no-exit-clause-in-event-of-sanctions-paper-talk",
+      "description": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-07T21:45:00+00:00",
+      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
+    },
+    {
+      "title": "The most chaotic penalty (and red card) EVER?!",
+      "link": "https://www.skysports.com/watch/video/13621349/hibernian-vs-rangers-carnage-rangers-gifted-double-shot-at-penalty-while-sallingers-red-is-rescinded",
+      "description": "Ryan Naderi scored for Rangers vs Hibs in a chaotic sequence where a controversial penalty was given, the spot-kick was retaken and the goalkeeper was sent off before VAR overturned the decision.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-07T21:44:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-rangers_7427440.jpg?20261207220752"
+    },
+    {
+      "title": "Gullit geeft Oranje-international dringend transferadvies: 'Hoop dat hij nu gaat' - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFI4MUxTMUI3V25ySGdsNl82cTVlZDAwenNmeWFET09DdERzLUprUmZWbFpCYlN5RlkwWVVtUG9YTF9xamctWEIyR1RaTDJSdXladklqMy1uckxtUDh1X3NzSmFuWUJ3Uld5NzZZcEdQM0JQeTRTMjd0Tkx2YjFvb1hCUnlLT3FRbzljdG5pck9YYUFpN0FsenF0UDlqSUhjdHFuWGpRNUNXZ2s?oc=5",
+      "description": "Gullit geeft Oranje-international dringend transferadvies: 'Hoop dat hij nu gaat' VoetbalPrimeur",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T21:38:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Arsenal latest: Fabregas says Arteta doing 'incredible job'",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-07T21:30:00+00:00",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
+    },
+    {
+      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+      "description": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-07T21:16:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png"
+    },
     {
       "title": "Chelsea latest: Fabregas backs 'quiet' Alonso to succeed at Stamford Bridge",
       "link": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -66,20 +130,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "title": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd - 1Twente",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDVoczRnOTJEYzN3Z1Y5enVNcmMyTGlYeHd0UmtyLVJLSEc2eVZzZmIyMzJtZlBXblpUYnptVUFPZEVlLVYtZVlVR3ZVVF96MUxWTURxcmE5cjFaZXd5emRkS00yV0ZwSE5UZklZNTBnWlBTaHVoQnJxWWoya2QwY1pNWGl1a1NSWVMzd3luczFrNXNFY3c?oc=5",
-      "description": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd 1Twente",
+      "title": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd - Twente FM",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZldsei1GOF9xa3EzMFlCbUozLUJuZDRQM011UE1HeEN0dy1jeTAzN1FnU3poT2hEcGVGbWdoRGpHU1FZUTlZRmgwRWFvTnBPQTloWHVveHgyeDViQmxpUndlTTNWelpkUWJj?oc=5",
+      "description": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd Twente FM",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T18:03:45+00:00",
+      "pubDate": "2026-12-07T18:02:31+00:00",
       "image": ""
-    },
-    {
-      "title": "Naderi penalty gives Rangers lead at Hibs LIVE!",
-      "link": "https://www.skysports.com/football/hibernian-vs-rangers/live/558432",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-07T18:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-gers-ryan-naderi_7427374.jpg?20261207204129"
     },
     {
       "title": "Tresoldi stelt zwaar teleur - Voetbal24.be",
@@ -90,11 +146,19 @@
       "image": ""
     },
     {
-      "title": "Catanzaro vs Arezzo live: aftraptijd, opstellingen & tussenstand (Serie B) | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MTXA4NXBnTGNvMmtia2lpc3ZDeExFQjBUNnhJa2I4MFZBbVk1eHlNNllDZmtXZGlwZW55VFFrbVBxR2MyZ0R1eFAzWE16Q3lHTVVtNjR2OVdhVjUyY2NqUE1iYldheWJxTU1uMUZabnpYTjA4WU53TQ?oc=5",
-      "description": "Catanzaro vs Arezzo live: aftraptijd, opstellingen & tussenstand (Serie B) | All Football 懂球帝",
+      "title": "Tenerife II vs Antoniano live: aftraptijd, opstellingen & tussenstand (Segunda Federación) | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51UUZvZ0FDTHFTdjVRcnhheHRHVnVDTFQ0SDRKMU9JN19mWmlTUTd5TmE4ZmxvdmZsbUdub0ZEMUJvdmNRQ2NmUnE4bXB0RnZPWEJLbzk2SEs5R0VKRVVaZW85Sk1BU2Z4Ulc3WnNBTmhHR0huRVRoVV9JOFRUNWc?oc=5",
+      "description": "Tenerife II vs Antoniano live: aftraptijd, opstellingen & tussenstand (Segunda Federación) | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T17:50:09+00:00",
+      "pubDate": "2026-12-07T17:45:15+00:00",
+      "image": ""
+    },
+    {
+      "title": "Danny Buijs op vrije dag in een restaurant gespot met FC Twente-td Erik ten Hag - De Telegraaf",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1RaOGMyaGsxX3NjeEhJbWYzbDhlRXpsaTlwSUl3bHJJUTZlV2Q2eUx2dFhUU1Bsb1doaFJJdlNKWW1naThSRDVWU0taVlFlRFF4QWw1N1hUY1ROT2xBNXdJTzlQNU5zOVgydXNMWlNXdFRoOElOMnpxYjFJbmQxM0lrWE14VWx4MENnZHJ6X1FJRFRzTFV4LWN5RjM2OTZCQW1QRW9kbS1RQ0xIWDBVSmxHMk5GaThSYUh0b203NW9NSXFOXzR1SEdtRmZuUQ?oc=5",
+      "description": "Danny Buijs op vrije dag in een restaurant gespot met FC Twente-td Erik ten Hag De Telegraaf",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-07T17:43:58+00:00",
       "image": ""
     },
     {
@@ -107,9 +171,9 @@
     },
     {
       "title": "Newcastle latest: Dedic apologises to fans after red card",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "link": "https://www.skysports.com/football/live-blog/11661/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
-      "source": "Sky Sports",
+      "source": "Sky Premier League",
       "pubDate": "2026-12-07T17:37:00+00:00",
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg?20261001114104"
     },
@@ -154,6 +218,14 @@
       "image": ""
     },
     {
+      "title": "Scot Prem latest: Gray appointed Kilmarnock boss",
+      "link": "https://www.skysports.com/football/live-blog/11095/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-07T17:00:00+00:00",
+      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-gray-hibs-david_7353577.jpg?20260916114457"
+    },
+    {
       "title": "Sheff Utd win Tanganga red appeal as Blues' Beadle handed additional ban",
       "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
       "description": "",
@@ -179,9 +251,9 @@
     },
     {
       "title": "Villa latest: PSG match good chance for automatic qualification hopes - Emery",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "link": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
-      "source": "Sky Sports",
+      "source": "Sky Premier League",
       "pubDate": "2026-12-07T16:35:00+00:00",
       "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826"
     },
@@ -210,6 +282,14 @@
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg?20260820165259"
     },
     {
+      "title": "Azië Cup Onder 17 (vrouwen) topscorers 2027: doelpunten, assists en eindstand | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41dE1fZ28xb0JwTTlXRVRZSHY5ZFVIeHFBUWRLQXFJMnRSZUhsczBnQW9LRjFXQzZmejJULTRwaVRXMDRoS1BlNWlGVTlMUVpCMjhrSzUydw?oc=5",
+      "description": "Azië Cup Onder 17 (vrouwen) topscorers 2027: doelpunten, assists en eindstand | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T16:08:07+00:00",
+      "image": ""
+    },
+    {
       "title": "Wales memories led Coleman to shock Lithuania role",
       "link": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o?at_medium=RSS&at_campaign=rss",
       "description": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
@@ -219,9 +299,9 @@
     },
     {
       "title": "Hull City latest: Submit your questions for goal machine McBurnie!",
-      "link": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "link": "https://www.skysports.com/football/live-blog/11661/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "description": "",
-      "source": "Sky Sports",
+      "source": "Sky Premier League",
       "pubDate": "2026-12-07T16:00:00+00:00",
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg?20260820165339"
     },
@@ -234,27 +314,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Arsenal latest: Raya admits Gunners 'concerned' over defensive issues",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-07T15:21:00+00:00",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959"
-    },
-    {
       "title": "Vond Rochefort bekerinspiratie bij Racing Mechelen? Regi van Acker haalde 18 jaar geleden met groen-wit eveneens de kwartfinale van de beker - HLN",
       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZHhsUDlraVRRcFhoOC12TjFrMUFBYXl1SUdRa0N4TnRCbDVBU2FPYmNRclptcDcxc2xFSE03dEpjS1A3d2tpNXdLVjhqZU9tbTJZTTBkUVlQUmhaVTVJUFhzdlhtVW5ueVpyMnVERGd5THk0WGtlVGxmalgxUVJuRXVsMlhvY1JlYmNkeGF3azJqOWxEblh3SHVzSDVUckRmcE94WGxJVlhPX0hqWjBfSl9pck8wbWduaDVHalkyRGZzWFFySFNOMS1ITi1FYXRYY3FvYlU3b1V2Y05IODdsSXdPV2E0MFB4QUhGb0UtQUp2TWk3dll5aVFfTnotWHlFb2dfbk5KdVlQdGwwUk9JSlNpVlo?oc=5",
       "description": "Vond Rochefort bekerinspiratie bij Racing Mechelen? Regi van Acker haalde 18 jaar geleden met groen-wit eveneens de kwartfinale van de beker HLN",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-07T15:20:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "PZC Voetbal Podcast #14: Remco van Keeken over Johan Cruijff, hoe Pierre van Hooijdonk zijn transfer naar NAC verstoorde en waarom hij niet naar Ajax ging - pzc.nl",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQWQ5d3RXcDFtQ3Z2Slcwa3Y0R1JyOG9rU2lETmFLR0dYM3Zud3N5S09ONXAyNXhXNTZDM0V0TGR5a3BYUjkyM2ttbWhmUnFNMV9WUUNVbkIzZFpFYWgzZjNDUGJ0OWtfbkFqR2RFU1Q0YW14bDZZUjNnLU9yeXNJR2N0VkJseEhUalN6cWxHOUg2cGVZYmc3Skl5RGxEczUydE12ZjhUVUxhOW9heVdhaXpFb01wTFpTQmF1cE9hYUp6SmZCUHRWeHc0M3lSV3djN3BNY2h4SlFhWFBHanFmNXRIUjEtd2dfUC1CX2lMazJJMnhpZXo5RGZLSTlxRDBEbjBXRFpCUUF0bTA2UDFhdXBubVpZa0xCbXJzVGtyWC0?oc=5",
-      "description": "PZC Voetbal Podcast #14: Remco van Keeken over Johan Cruijff, hoe Pierre van Hooijdonk zijn transfer naar NAC verstoorde en waarom hij niet naar Ajax ging pzc.nl",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T15:17:55+00:00",
       "image": ""
     },
     {
@@ -298,6 +362,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg"
     },
     {
+      "title": "Juventus wint vijf keer op rij thuis, eerste keer sinds 2024 - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PQzhrY3dKMUJXQWlKVC1NTlJSQ0xCVV9zdlRzaFktanQ3ZXJCUENSd2lnZ2U0WjgyUG00YUx0YWt3LTg3QWtrYWxtLW9iQ1U?oc=5",
+      "description": "Juventus wint vijf keer op rij thuis, eerste keer sinds 2024 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T14:17:04+00:00",
+      "image": ""
+    },
+    {
       "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
       "link": "https://www.skysports.com/football/news/11095/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
       "description": "Mauricio Pochettino has accused the Premier League of treating players like \"robots\" after Manchester United defender Leny Yoro blamed a shortened warm-up for the first muscle injury of his career.",
@@ -306,44 +378,12 @@
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-leny-yoro-manchester-united_7425281.jpg?20261205164541"
     },
     {
-      "title": "Sanchez Ming statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRWx4Zlc3SS1SU2JBSlJaY2Zval9iZ01nWHpuTFBkNWtiQ2dDZUt6X05lbmxELTlMMk05MzQ2eVZwUVp3em1jVzdZNXlSbDZSYlp4aA?oc=5",
-      "description": "Sanchez Ming statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T14:14:16+00:00",
-      "image": ""
-    },
-    {
       "title": "#AskKaveh: Your questions answered on Man City, Man Utd, Bezos and more!",
       "link": "https://www.skysports.com/football/live-blog/11661/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
       "description": "",
       "source": "Sky Premier League",
       "pubDate": "2026-12-07T14:13:00+00:00",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg?20261123170845"
-    },
-    {
-      "title": "Maliq Cadogan statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mSi1kYnpGN0ZydEhCMDVQaEotUVBrTU1MM3dLYlhOaDQzRng1ZWJLT1hDMWpROWxzc1BLZEx4LWRkcVp1Nkd1MG5tZV9RUm96ZzdHbA?oc=5",
-      "description": "Maliq Cadogan statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T14:04:24+00:00",
-      "image": ""
-    },
-    {
-      "title": "Van Bommel zinspeelt op transfer De Bruyne en reageert op afscheid Lukaku - Voetbal International",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTkVxck9tbmFjYU1McmdQWVNMS2hCOE96SnVZQzBzN3VRa2pTZHZsY2dBaHRtRFRWSHAxR2lZeFlOb2E3OXJzMDVnbGkwallLZFlzNDFSd240UEVDYTNJVmpRcnJWN2tIbzZmamt2eFhqUS1yODl5eE42OFg5X1ppXzFyTXR5RUJUazVkaWtNYlVheVQzM1hza0NnX3Q?oc=5",
-      "description": "Van Bommel zinspeelt op transfer De Bruyne en reageert op afscheid Lukaku Voetbal International",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T13:59:23+00:00",
-      "image": ""
-    },
-    {
-      "title": "Daniil Ivankov statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pRG4xZ1dBT1ZuX1dRT0VfR1Fxby1PZTFTZFNJR0NlQUZySEkydk9NUWExWjBheElkWVQySU1Ebm9jdDZZN1R2cmlpeDhxNFl0cm94Qw?oc=5",
-      "description": "Daniil Ivankov statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T13:58:23+00:00",
-      "image": ""
     },
     {
       "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
@@ -400,14 +440,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-07T13:15:00+00:00",
       "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
-    },
-    {
-      "title": "Antwerp zoekt naar nieuwe trainer: de mogelijke opvolgers van Compper - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmxTZTFVbVg4WUZkd3JkSUNKVEwyTWhFTWZuRmZ0anBERXY2aUhqR1lhQmdWN3NQbU9YMEt2Yy1VbWZYMkR3cXRKcnBOM2piTHhHOWxEekJtb1EyVTNrZnV1WEFsc0ttNzg2T3JUaUtGRnpueEk4QWFIMUR5b0tFUmk4clhMbWE1ZzJsZmh3UnVzQmVxc2N0Sm8tdVFlQUNnZkVab01UUVc2SGc?oc=5",
-      "description": "Antwerp zoekt naar nieuwe trainer: de mogelijke opvolgers van Compper VoetbalPrimeur",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T12:58:00+00:00",
-      "image": ""
     },
     {
       "title": "AZ-trainer Leeroy Echteld (58) hoort lengte van schorsing na rode kaart tegen PSV - Sportnieuws.nl",
@@ -482,36 +514,12 @@
       "image": ""
     },
     {
-      "title": "Isaias Fretes statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tR0w3Z3JQTlRjMWt6M2J1enZFQ3FrQzZWXzczR1V1dWtfaUJkR1pLU3VBeHZVOFpUQ0wwMVRja053Ml9VdWlFSjhVYWxzR25QWENoNA?oc=5",
-      "description": "Isaias Fretes statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T11:41:06+00:00",
-      "image": ""
-    },
-    {
-      "title": "Careca statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80RTVFS3dTakpWb2gxRkJ3Z3BWSVNlVjhwckd3NVpubTFQcXYzU3Y5TzViYU1mQ25MYTloRDJPQjZuRGl3VEZiTURrR2o3T2s5ZVR6Sg?oc=5",
-      "description": "Careca statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T11:39:40+00:00",
-      "image": ""
-    },
-    {
       "title": "Mourinho criticises VAR officials after Real red card",
       "link": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o?at_medium=RSS&at_campaign=rss",
       "description": "Real Madrid manager Jose Mourinho questions the consistency of VAR officials after they stepped in to send off Aurelien Tchouameni in his side's 1-1 draw with Atheltic Bilbao.",
       "source": "BBC Sport",
       "pubDate": "2026-12-07T11:31:46+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f39/live/f53ddc20-f230-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "Mark Molesley statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55QkgtWDBybklCS0o0WVFGaVdWRTNNSkFTREZ4NnZEckhEZVdrakRjMjBFaTZDT2NHNl9CM25hb3AxRk5RWWxlVHJ6V0tuVTlmZGpiLQ?oc=5",
-      "description": "Mark Molesley statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T11:31:16+00:00",
-      "image": ""
     },
     {
       "title": "Van Bommel over transfer van De Bruyne: \"Ik acht de kans groot\" - PSVFans",
@@ -562,14 +570,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c842/live/9c3010e0-f22a-11f1-9783-c7064e7ae82a.jpg"
     },
     {
-      "title": "Bozidar Mitrevski statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CSHBwYjVJaWhFeWRNVWhwSEM0djJ0TlhNazJ1bl9fSGhuekw0bDVSb0xwS1NJNnBHZ1NZS0ZpM3h6ZzIzN3gzVUZJTy1HbTFKR0JQQQ?oc=5",
-      "description": "Bozidar Mitrevski statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T10:54:08+00:00",
-      "image": ""
-    },
-    {
       "title": "Merson: I can't believe Coventry played the game at Man Utd",
       "link": "https://www.skysports.com/football/news/11095/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
       "description": "In his latest Sky Sports column, Paul Merson dissects the dramatic Saturday at Manchester United, who beat Coventry after their fans tried to stop them turning up to Old Trafford.",
@@ -578,19 +578,35 @@
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-merson-says_7426938.jpg?20261207111015"
     },
     {
-      "title": "‘Youri Baas (23) voor een schijntje weg bij Ajax’ - Voetbal4U.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcmN0b0pnV2stQk5vRGRRcDljQWhoazNjTGtaUHF4R2ZnbzktYnFPektock93YUJPa3MwTzdDYVFXUThHd0NCSVpVTDFBMlJEX1NBSmtaV2tPV09xTVl4YUtHS3pnZlpTM2p4RUFJZENSaC1ZS1FCQzJfR2Z4T3BROUVtMmxQZnZmRlo4?oc=5",
-      "description": "‘Youri Baas (23) voor een schijntje weg bij Ajax’ Voetbal4U.com",
+      "title": "Ridge Mobulu statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtRzE4WnU1OEFhZDd1V1RENEhUOVlVRm5SNzlqc1JLZ09DdWtfY0JvVmNBd1RJVU5OdDgwSU04Y1RrWlg4dldOLS1LMHVxbXN5Y1RidA?oc=5",
+      "description": "Ridge Mobulu statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T10:35:32+00:00",
+      "pubDate": "2026-12-07T10:14:40+00:00",
       "image": ""
     },
     {
-      "title": "Schedule NBA – 2026-12-13 - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jUE9uQlB5UGpVQ3M2eXViaXlhZHZndzg0YVc2QVc2Z3hrWHlXN20zQUlCa0MySmlEcEdRenlPQWdBb1BlUVh2MDFhcVNONHB3ZHMyRXczaGhXbUlQdFlv?oc=5",
-      "description": "Schedule NBA – 2026-12-13 懂球帝",
+      "title": "Moe Win statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13YXRkdW9YWl9GWURLa1FtWGhpUU5udGJGS3pjR0Q4djI1XzdGM0xaVG1iYzIwdlZmU0psdTNkVmVPRGd2clJGeFJDQU1yZ19MRzgxWg?oc=5",
+      "description": "Moe Win statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T10:09:12+00:00",
+      "pubDate": "2026-12-07T10:09:51+00:00",
+      "image": ""
+    },
+    {
+      "title": "First Vienna FC selectiewaarde: marktwaarden van spelers | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAySENIUk5JbHNDbFBONldmTk00OVlhZ3RHTTcwUTFQbm5KY3Vad3pOdDhMTGhSal9OWUJfUnl0Uk5ENGpKUk9EV3ZTUTF3ajFSQzkyaHhMeHRINURxZTExcWt2alQ?oc=5",
+      "description": "First Vienna FC selectiewaarde: marktwaarden van spelers | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T10:09:32+00:00",
+      "image": ""
+    },
+    {
+      "title": "Cristian Olivera statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GSjBJc0NHTEJRN3Mzb1Nucy01azBLemdTRGFHeUtvTmRpOFBOUUZhaFUxQnpzcDdmbW1NaUlTWVRWejVtLWEzZ3VPWkU5SlNxM1hvTQ?oc=5",
+      "description": "Cristian Olivera statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-07T10:00:57+00:00",
       "image": ""
     },
     {
@@ -610,36 +626,20 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa66/live/72d5fad0-f21f-11f1-99b6-a35a62fa4264.png"
     },
     {
+      "title": "FC Volendam werkt zich het snot voor de ogen en verslaat NAC Breda bij debuut trainer Jeroen Burghout - Noordhollands Dagblad",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXRidDVVamlNQ1R0enowelNSQmVfcmZCendWbEpocl9HWnNHV3NmZWdJbkpRcWRyOUZxMGd4S29kZEJTU2xOcVdlUXh5SzJTYkFLRzFXVzhwWXNxTGdVaUNFMzk0dmw0TVlkcEQzR2EtbmJTb2FQbjdYVjVXZnVOanhLY2JQLWNVeVV1M083NWgtNnNtT18zWHNEdWk5LWY3c1dhajJzM2xMakE3c1pIeTluXzAzbnlFNWpQRXVEZktuTGY1RVFXaWlqNG1VTzliNXVVUTZpXzdWc3VBVmJ2Q2puc0d1dU0ydWdmLURXakdDdUxXSWhWREIxWWc1VUU?oc=5",
+      "description": "FC Volendam werkt zich het snot voor de ogen en verslaat NAC Breda bij debuut trainer Jeroen Burghout Noordhollands Dagblad",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-07T09:47:03+00:00",
+      "image": ""
+    },
+    {
       "title": "Attractief of zorgelijk? Eredivisie is grootste doelpuntenfestijn in Europa - FootballTransfers.com",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMGUzUm5RcDFpbzBZTGplbXRqcWEyczFMaHBYTlNTdjRfTWtDYzduTHNCN2d5aUYwQ3pfVjcyMjVxWS1KdGZIY0JORW92NERqN0d1VkROTHpZWnNOMXo1U3lxc1VCc1NQLTVTbS11WmIwNXpVbTZ1MWEzZjRjWkcwZEJNcWpWWVhmWVBRY09udjNlbmNQNjEyel9mQjZSc3hUZWRBUEdTN0xQOGg3bFdxaUwxVlVQZFc0YkMyVTN3YkN4bmxtdEZIVFZ0bnBNRTNHWDFhTTlkSVJNaThWRUJGUlp3?oc=5",
       "description": "Attractief of zorgelijk? Eredivisie is grootste doelpuntenfestijn in Europa FootballTransfers.com",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-07T09:41:01+00:00",
       "image": ""
-    },
-    {
-      "title": "Cliftonville FC transfers: aanwinsten en vertrekken per transferperiode | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IeE5NSlViTmJKQXo5aE5DeVlHNVA0ZGtfQnFmUzRNa0ZfS1VESk1QRDdjZ1NxRUJGdWhJNzFuajYtU0liRzd4V3llSEFlZmV4eW5uMUR6MFNjVDVlWjRN?oc=5",
-      "description": "Cliftonville FC transfers: aanwinsten en vertrekken per transferperiode | All Football 懂球帝",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T09:33:38+00:00",
-      "image": ""
-    },
-    {
-      "title": "Which Premier League players are close to yellow-card suspensions?",
-      "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
-      "description": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T09:30:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e9/live/12771c70-f1fa-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "title": "The no pros - the EFL managers bucking the trend",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
-      "description": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having had professional playing careers.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T09:13:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f286/live/143e5fc0-ed98-11f1-a094-5fdc692f3e33.png"
     }
   ]
 }
