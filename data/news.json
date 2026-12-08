@@ -1,12 +1,84 @@
 {
-  "updatedAt": "2026-12-08T13:40:43.575192+00:00",
+  "updatedAt": "2026-12-08T15:24:30.030427+00:00",
   "articles": [
+    {
+      "title": "’PSV-trainer ’Peter Bosz háát AZ-verdediger Wouter Goes werkelijk gewoon, tussen die twee komt het nooit meer goed’ - De Telegraaf",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRTAzQkNyUHhkWmNXZHZWTkV0dmM2U29DUmxUb0E0MHhPcnQ2eFVHVWR0djJxdGM5X181WHJSWVAxRFoyN2lxYlpmdTFBaV9icWhiTno5X2s2bTNaTzdyQ1AxTS1iZ1dCLVl6Skt6UW5wWnBEZW1DWDNubE10Y05Qb2lldy1McE90dlNjcHBvZUtSY25ReGZiaVZvMzJ6ZDJtTUxOMUJSY2VDVTBvUVh4YVBsQ1g3ZC1MdkZEQlFTMmhVeU9xNllJNEM1c0dJQ1ZUck1aZEpqSGZXTk5EZXBGbVE4Ym1hS213c2trTlp0d1NPT1dFanlFSQ?oc=5",
+      "description": "’PSV-trainer ’Peter Bosz háát AZ-verdediger Wouter Goes werkelijk gewoon, tussen die twee komt het nooit meer goed’ De Telegraaf",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T15:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Man Utd latest: Yoro's injury timeline revealed",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T14:51:00+00:00",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
+    },
+    {
+      "title": "Championship refereeing standards must improve - Mousinho",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6r7gpnkneg2o?at_medium=RSS&at_campaign=rss",
+      "description": "Portsmouth boss John Mousinho calls for Championship refereeing standards to improve after \"wildly inconsistent\" decision-making.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-08T14:50:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7cb/live/21fa0080-f30e-11f1-88b9-059a8c8889e3.jpg"
+    },
+    {
+      "title": "Het rommelt bij Vitesse, waar spelers en trainer al weken zoeken naar een uitweg uit de sportieve crisis - De Gelderlander",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVmZLUHBmQVhtN0ZvSUtyN2ZydVBoT1QtNXpwNHpyWEhzYjBlREZMQ25qVjlmVjYyNjlSX0psSUptcGVhY3JnNEpybDJhN2JPdDJBekhYZ1ZNQVdyajBVSFhGSUJ3MFd1eURfRVZqemVOMURZX2MzNFcyS2VVaUJQY2VvczNTTFRvQzdrSmlUTmFFbkZneGFUTDBvMjh3LTJ5UUJKZUhhczZXaC1VejdRVUpEMVlDX0tZaVo2Ylg1RWk5SXFqRWFHN3U5UEd2UFdydWRTVWVfWjN1Z2oycTVwbnFnQQ?oc=5",
+      "description": "Het rommelt bij Vitesse, waar spelers en trainer al weken zoeken naar een uitweg uit de sportieve crisis De Gelderlander",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T14:25:57+00:00",
+      "image": ""
+    },
+    {
+      "title": "PSV heeft beleid gewijzigd na vier uitgaande transfers die alsnog stukliepen na de medische keuring - De Telegraaf",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVJwV2w3M0lwRmtiUndPUzRrX0R1WElZM2p6dUE3RFFmUFNIVWtWSEdHMFVTeEtyTFk0d0JablVKQzVXY2d2T1hQTVhFZnRtMnFIUTFhOUNaZXZLbFVKZzVLM3FSZjdSYjY2ellMY1B2cXBTekx4N01sTnRaNVBfOGVrVGZxLWotWkp2ME5kMzRuUTNGVmVRTzV5OUhfZkgzYzBwMy1TdU5DWkRWYzRkQXhvQU8zX3JYbkVnV1NJWkhGd2I5UHkyVDhmSVdJU190UUl3TUl2cmQ1RlhXcHVxMk9iZlZMZmx4?oc=5",
+      "description": "PSV heeft beleid gewijzigd na vier uitgaande transfers die alsnog stukliepen na de medische keuring De Telegraaf",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T14:15:46+00:00",
+      "image": ""
+    },
     {
       "title": "PSV-trainer Peter Bosz snapt de roep om ban op uitsupporters: ’Die onzin hoort niet in een stadion thuis’ - De Telegraaf",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTFVabW4wRExCT0ZDUHl1cDZqZWNrMkw3S1dXUTdfTEpzb296S1VMQW91VnVvWjR6YUE1OEV1UkozOFQ0aVllczV4SUF6X2hyWkpTQXpNWFAxLUlxZU04N2E3ZGpfcjNla29JTkowOVRRaHhhVXZzWHEtcVg1ekZYTlE3Z25LZXd2cGlUM0lCajBockNCRVJLZmNPTl8waDZBdldzY2FUUEVQdUFIN1JIUzZOeXVsQlI3RFZmd1dWdElhTE9VeEkyQnlXa3Q5ZnR5UE14bTFNTkc1LWc3bVNzSTlnMFNHZ2NjNS1UdA?oc=5",
       "description": "PSV-trainer Peter Bosz snapt de roep om ban op uitsupporters: ’Die onzin hoort niet in een stadion thuis’ De Telegraaf",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-08T13:24:42+00:00",
+      "pubDate": "2026-12-08T14:11:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "Liverpool latest: Alisson reiterates desire to extend contract",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T14:00:00+00:00",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
+    },
+    {
+      "title": "Bewondering voor 'iconische' Atlético Madrid-trainer Diego Simeone: 'Je moet het maar volhouden' - Sportnieuws.nl",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPemtuaWhEUVFtbDhBTHNFcW9Cam9lWG5XZFg2dzB0QkNFQ2h3cDBXQmNTUWM1TzVfT2tRWllwSEFBYmZtUVlFT2o2R01HODFaQzB3eS05SDN2cGdHalBINUtUTDY1eXRqTUJxQ3hERnJDakR5SWU2eHpRVFdCeVl5aFBNRHduQUFNbFlXMUJrWHNURzRZNjl0UUVaX1RyblJYWTBUVU5NWDJPRUh0RDFQSHdwblMtTDBnMXlaSUV0bndnazZXLUREMjlEUkVHU1JnOE1XVTJOUTRtakVzVDdpVUhNSm1TZFQ0cGE3bmZQOUhFQnM?oc=5",
+      "description": "Bewondering voor 'iconische' Atlético Madrid-trainer Diego Simeone: 'Je moet het maar volhouden' Sportnieuws.nl",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T13:43:36+00:00",
+      "image": ""
+    },
+    {
+      "title": "Dick Schreuder mist Europa League-duel NEC door privéomstandigheden - Eurosport",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUENZWEMybDZqRUVFcFVJTFJmTlFNQU5PUTk5eEpXcUNTcEdCbkF1S1RWbnhWMlpzZnVpekxVMnBtUzlrSll1b0tFM3puQmVzbF8tUnVVaHg1Vmc1TWx0YTdZWkhnT1dsbUdacUpvTTQzVEFrbU1YUHY2ME9oN3lITDdHVlEyS2xHbEQxcmV6YTA4NGNUeFdGZGxnVm1lcmFKZ3lrNlZ4UVRXdXV0SktSTDdhc2tGNmdhV2RROURGXzRVNU1PeEt6M0txZWtEenlYR3F0eHIyajFkMXY4eWVVc3FKbk9iY09mSjF0a2VueHJadmE3M0JRT0h3cmYxMTlYT2M4RnNaeHpMamJyeGE2TVJ0eU1VcEZyWXY0MWsxb0FVcU8yWU9qdXQxeWJJZ0pwOXIw?oc=5",
+      "description": "Dick Schreuder mist Europa League-duel NEC door privéomstandigheden Eurosport",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T13:38:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Andrew Remenyuk statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tbGJHa1Z6SE9ZdkZXMUN4bFZib2lMV1FrX3ZQVWUyRHBSTUJzX2w5d1dlQ2FBeWluLXZaVFdYbnU1bzlUVjFWWlZuVGQ0cEo3U08wbg?oc=5",
+      "description": "Andrew Remenyuk statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-08T13:10:32+00:00",
       "image": ""
     },
     {
@@ -24,6 +96,14 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-08T12:54:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg"
+    },
+    {
+      "title": "West Ham vs Boro: 75 goals scored... but can either afford another slip?",
+      "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "description": "",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T12:50:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7426998.jpg?20261207115827"
     },
     {
       "title": "Grote verrassing op persconferentie PSV: 'Ik moest wel...' - Sportnieuws.nl",
@@ -74,17 +154,17 @@
       "image": ""
     },
     {
-      "title": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen - BN DeStem",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXBNbUgyOTVUNS1xZ2FvcEFDekhzRUhsUC1oR2FLd2d0WVJZVHNmNmp3QV85VVFOUzRkNFJXR1pJWEF0bXM0Y2dpQ2d2VFN6ZTU5QWdtOWRwSjc0SDEtZ0VQVGxxMWt0VHo2UWRSS1N0Z3RPbEFJUXJBeXYxVzExcHpSbUtfU2hjQVBpbjlPZ0puREtSUnFXWVBCemhPSG03R2NKSTBZVHByR3FJc3VOTHZRM3pJRnp5UG54eVJNVQ?oc=5",
-      "description": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen BN DeStem",
+      "title": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen - pzc.nl",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNl9YZWhBbzh3SUlsRUFxdEtCS2l5Z2NnNENQU0h1SGpkbTNVN0luaDNzcDh0RDZydFpYb0VSOERvMzUzVU1UTmc0SzNUal9YdUN0M0FMRlI0cHBnbTYzVEd3QWFYUlR6YWRqbXdyN0Q3Y21fQ1lpNTVDaG1USW55bVduSXV1eEVGemhRVzV5Nmlka3dFREZnX2NTTkRlY0dGdV9mRzBNSHpxWWh2OW9obHRBYVVsbThO?oc=5",
+      "description": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen pzc.nl",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-08T11:50:00+00:00",
       "image": ""
     },
     {
-      "title": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen - pzc.nl",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNl9YZWhBbzh3SUlsRUFxdEtCS2l5Z2NnNENQU0h1SGpkbTNVN0luaDNzcDh0RDZydFpYb0VSOERvMzUzVU1UTmc0SzNUal9YdUN0M0FMRlI0cHBnbTYzVEd3QWFYUlR6YWRqbXdyN0Q3Y21fQ1lpNTVDaG1USW55bVduSXV1eEVGemhRVzV5Nmlka3dFREZnX2NTTkRlY0dGdV9mRzBNSHpxWWh2OW9obHRBYVVsbThO?oc=5",
-      "description": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen pzc.nl",
+      "title": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen - BN DeStem",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZXBNbUgyOTVUNS1xZ2FvcEFDekhzRUhsUC1oR2FLd2d0WVJZVHNmNmp3QV85VVFOUzRkNFJXR1pJWEF0bXM0Y2dpQ2d2VFN6ZTU5QWdtOWRwSjc0SDEtZ0VQVGxxMWt0VHo2UWRSS1N0Z3RPbEFJUXJBeXYxVzExcHpSbUtfU2hjQVBpbjlPZ0puREtSUnFXWVBCemhPSG03R2NKSTBZVHByR3FJc3VOTHZRM3pJRnp5UG54eVJNVQ?oc=5",
+      "description": "NEC zonder Dick Schreuder in Armenië: trainer blijft thuis vanwege privé-redenen BN DeStem",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-08T11:50:00+00:00",
       "image": ""
@@ -106,6 +186,14 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg"
     },
     {
+      "title": "Diego Caron loodst FC Passendale naar derbyzege en verhoopte vijfde plaats: “Het voetbal hier herleeft” - Nieuwsblad",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTkzZWVVdkY5RWk0bWJMa043UGNoa1FuQjViQV9ScWpLeHRLWW9jRERKMTVCMTFTbDRscU9VbHZVX2hzSVVVRDhmc0ZjdkNRU1RCTDF0Zk5icWhSbmZJN2h0bWZyV1JHNHc0NlVHS0JhVllBVzcteTVJMjNvY1dpOEwzYUFrZ0h1dWhuOXJ2cWVVQkl1OUQyZWJUNG5FcjVYcjktTjhrY20tMjhjRGFlUXhjNTdwUVNPMG85VDZ3QVkzdDZXOFJETW1sc3EyMlNYQ21RRTE2SHhWVW9GYUpSbVVvRlVXcl9ON2o3MUJ4Yw?oc=5",
+      "description": "Diego Caron loodst FC Passendale naar derbyzege en verhoopte vijfde plaats: “Het voetbal hier herleeft” Nieuwsblad",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T11:30:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Live. Transfernieuws 8/12: Declan Rice heeft beslissing over toekomst genomen - Voetbalkrant.com",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVWZubk5RZ1gxQ0t3d3BEQnlscjZaT2o4U3hzV01QR2xNSHlKcjY4T25rMGlWbGVBZE9yVzZYdmpPdXhINms0dzJMcGxYSkg2Nk1QeGN2eFp0RUYxdS1rOG9UeVAxV2dsYnUtMlNyeERoM0Z1UGdjUEloeUZsLW1QOUQ1ajY2U0hJanNDOW40dFNURDY4NEppeEthTWpnRVB2RHZrMTV6Q213NmxCSFVOUlJmTkJhM1ZobkV1bENoNNIBxAFBVV95cUxNX3otRGgtYUEtV1hhVU4xeHZWb2xXWEp3dDc3TUlXc0FYSEtSb2FGbU5CN0NETWZSalVEdjRMcU9mUmhvOUU5T2xnck02ZUJUXy1GT2dhVkVfQlpxUndEVENHbG5Lb0JjNmhYeGVrNTJiRENiRkVzNVlnMGp1RmkzY1c0aDNEZm1IdXlPSzI1TW93MHlnQ3dzUkp1LXNOWS10R0lkYm45YlczSzJ5c29aSFZSdW5WemItSl8tY0Z6cTJrTWJS?oc=5",
       "description": "Live. Transfernieuws 8/12: Declan Rice heeft beslissing over toekomst genomen Voetbalkrant.com",
@@ -120,14 +208,6 @@
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-08T11:21:13+00:00",
       "image": ""
-    },
-    {
-      "title": "Man Utd latest: Is Pochettino right about team spirit turnaround?",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-08T11:16:00+00:00",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
     },
     {
       "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
@@ -146,19 +226,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af4b/live/4cabb100-f24d-11f1-9dd6-fbf6818d6ef3.jpg"
     },
     {
-      "title": "Diego Caron loodst FC Passendale naar derbyzege en verhoopte vijfde plaats: “Het voetbal hier herleeft” - Nieuwsblad",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNTkzZWVVdkY5RWk0bWJMa043UGNoa1FuQjViQV9ScWpLeHRLWW9jRERKMTVCMTFTbDRscU9VbHZVX2hzSVVVRDhmc0ZjdkNRU1RCTDF0Zk5icWhSbmZJN2h0bWZyV1JHNHc0NlVHS0JhVllBVzcteTVJMjNvY1dpOEwzYUFrZ0h1dWhuOXJ2cWVVQkl1OUQyZWJUNG5FcjVYcjktTjhrY20tMjhjRGFlUXhjNTdwUVNPMG85VDZ3QVkzdDZXOFJETW1sc3EyMlNYQ21RRTE2SHhWVW9GYUpSbVVvRlVXcl9ON2o3MUJ4Yw?oc=5",
-      "description": "Diego Caron loodst FC Passendale naar derbyzege en verhoopte vijfde plaats: “Het voetbal hier herleeft” Nieuwsblad",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-08T10:39:42+00:00",
-      "image": ""
-    },
-    {
-      "title": "Karbala selectiewaarde: marktwaarden van spelers | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LVXNuLWZkRzh5U0xPT0szOTlpWEFPSnc0d3cxNkEwUkdYMnFuNjR3ZUdYMDYtT1A0MFJEdW92SmlzYnkxNFIwTDg2OWtOb0FNU0NaWlVZNENFdk51MlptWDlfb2s?oc=5",
-      "description": "Karbala selectiewaarde: marktwaarden van spelers | All Football 懂球帝",
+      "title": "Makelaarskantoor dient klacht in tegen FIFA na transfer Ricca naar Club Brugge - VoetbalFocus",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xX2NLU0lOMFdFaklTY3VRTFZOdXU3czMtYUlzQkJuaXNMV1dZYXhCcHk3WlRzQWx1OFJtLVlTMDBKLUIzWTBSeWJOdmc0TklRZXZ4ay1iYnJzMHlLTkJrV2lGUWdvVmlSSjhqNEJOZE9wNXdTdER4Z01sdVplQQ?oc=5",
+      "description": "Makelaarskantoor dient klacht in tegen FIFA na transfer Ricca naar Club Brugge VoetbalFocus",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T10:38:01+00:00",
+      "pubDate": "2026-12-08T10:32:39+00:00",
       "image": ""
     },
     {
@@ -194,6 +266,14 @@
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7371338.jpg?20261008143645"
     },
     {
+      "title": "Karl Vannieuwkerke haalt uit na woelige periode bij KVDO - Voetbalkrant.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDZZWVZwUDNtanFUYzd1V3BIVjl2YmEzTGVPVE8yZVA1bks3YWdhVlhQZXBRdkJWQkYtZnZXRUhmMWFGMVBVQ3psX3hPbEVSanpfT09ieFZvRWRQcDJUN3J4Nk9WV080NFRHbGlSOVdLRjZhSFNPVU02bV8tblNudTJ1S0d4eFVoaG9fZzRMcnd3eTVGTExpdGZHdkF4YVZUSm9PTmY0UWVyOHBJWU1lZ3JkZUJLOHNndTVPcmtSdEJZRHF2SUpoTmRVQ1pTWlFEZjhvNU95UGdBVDJ40gHiAUFVX3lxTE9kSzB5ZXFYRklTNTQ5OVlCVmExdzdoQks4cnI5U1hwUzV0RXhkOFFjcTNVbnFIbjRXcnJZaDd0YkU0c0hybDRwbVM5MklfQlRIZTBFOF9vQVVnRjRhUU9jTUJTeVpyQWZEVlRycnM0eHFRMlBLTEJWRGt5MEg3YXhpbGNSMFJNWXJTb0VQYUYtTmpsRENBSUEzaENaNklXYU1IUDdUOXdKcTZVQjBCeUZlUWZGSE51RGJiYU1lUldKNC1GV3lZbEVhV3VfeXR3OE9YamJrXzR3c2YzNEtQUzZaS1E?oc=5",
+      "description": "Karl Vannieuwkerke haalt uit na woelige periode bij KVDO Voetbalkrant.com",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-08T10:00:00+00:00",
+      "image": ""
+    },
+    {
       "title": "How to follow the Champions League on the BBC",
       "link": "https://www.bbc.co.uk/sport/football/articles/c5yw79e4zgdo?at_medium=RSS&at_campaign=rss",
       "description": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
@@ -202,15 +282,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/291a/live/f0a04d80-aac6-11f1-8881-75c1b8a858c8.jpg"
     },
     {
-      "title": "Rooney crowned King of the Jungle - who from football should be next in?",
-      "link": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-08T09:50:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-wayne-rooney-im-a-celebrity_7427707.jpg?20261208104755"
-    },
-    {
-      "title": "Points over performance for Boyd as Rangers return top",
+      "title": "Boyd: Points over performance for Rangers amid 'incredible run'",
       "link": "https://www.skysports.com/football/news/11095/13621452/rangers-kris-boyd-happy-with-points-over-performance-as-derek-mcinnes-side-extend-winning-in-scottish-premiership",
       "description": "\"The reality is, win games of football and see where that takes you.\"",
       "source": "Sky Sports",
@@ -282,6 +354,14 @@
       "image": ""
     },
     {
+      "title": "Kraay ergert zich: 'Ajax-trainer Míchel blijft hem vervloeken, stop daar eens mee' - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM210SU1tdkRrMUxOU0pHQ3RDbnF0elR0SzhNYUo2X1d6ZG5EUmVab3NpTVo4ZFFabUJTSG1ZaHNEdUlqV0RVeXJsN3Z1alRnZVNod1VmX3JNNEpVeElKSTJVYmpUb3JFSFJwRnU2cWxJcEM2LVNfWHBXYWk1aGczMm1oLWVQSHBaQ3NDMUFwcHROZkhvUFkyaTk0c1hIc013TTlXUFN6TTNZMG5YdU9sb3R5dmswNE9XbTBkd1hVdw?oc=5",
+      "description": "Kraay ergert zich: 'Ajax-trainer Míchel blijft hem vervloeken, stop daar eens mee' VoetbalPrimeur",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T08:24:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Speed merchant Mbaye only getting started at Villa",
       "link": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
       "description": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
@@ -296,6 +376,14 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-08T08:11:06+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0326/live/81362550-f279-11f1-afc8-1fa1277e7603.jpg"
+    },
+    {
+      "title": "Henk de Jong treedt als vredesbewaarder op in uitvak Cambuur bij Friese derby - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDOGR5cl85YXQtdzZTZG9yZ2JfN2hOMi1QTWYxd28xVnZmcVo5ZFpuTFM4VENsY0tWcUJPU1hjOGhBSEFDQUo5QmstTnV5cGs?oc=5",
+      "description": "Henk de Jong treedt als vredesbewaarder op in uitvak Cambuur bij Friese derby 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-08T08:08:48+00:00",
+      "image": ""
     },
     {
       "title": "Verdediging PSV wacht enorme metamorfose - FootballTransfers.com",
@@ -330,17 +418,9 @@
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-haaland-erling-manchester_7371345.png?20261011121345"
     },
     {
-      "title": "PSV heeft beleid gewijzigd na vier uitgaande transfers die alsnog stukliepen na de medische keuring - De Telegraaf",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVJwV2w3M0lwRmtiUndPUzRrX0R1WElZM2p6dUE3RFFmUFNIVWtWSEdHMFVTeEtyTFk0d0JablVKQzVXY2d2T1hQTVhFZnRtMnFIUTFhOUNaZXZLbFVKZzVLM3FSZjdSYjY2ellMY1B2cXBTekx4N01sTnRaNVBfOGVrVGZxLWotWkp2ME5kMzRuUTNGVmVRTzV5OUhfZkgzYzBwMy1TdU5DWkRWYzRkQXhvQU8zX3JYbkVnV1NJWkhGd2I5UHkyVDhmSVdJU190UUl3TUl2cmQ1RlhXcHVxMk9iZlZMZmx4?oc=5",
-      "description": "PSV heeft beleid gewijzigd na vier uitgaande transfers die alsnog stukliepen na de medische keuring De Telegraaf",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-08T07:44:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "PSV wijzigt werkwijze na mislukte transfers: 'Om dit soort situaties te voorkomen' - Headliner.nl",
+      "title": "PSV grijpt in na mislukte transfers en wijzigt werkwijze: 'Situaties voorkomen' - Headliner.nl",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHZKT05BajFEUDRqZUtHM1RXbXBIM0xPR3pFZGxaZVliWDNfR2prUktwLVA4QVV6THBrQklTTDJTd2hQMjM3WVAtX1NyZXR5bi1MWHdTQWVjYU9xWDJrdDRsVnBzZUlobGxPOERoOUNjSEJrcTFhVU04UEYtcW5IU3hGejgtSkpXLTlMWVM0aWZGV28zY0llZjRpbHZvencxMWZSeUV4d19HcE1EUkJUTGVPWHc1TGQwTEQ1TlRBNjdONFlsU0JoeVZtbEJ4UnZl?oc=5",
-      "description": "PSV wijzigt werkwijze na mislukte transfers: 'Om dit soort situaties te voorkomen' Headliner.nl",
+      "description": "PSV grijpt in na mislukte transfers en wijzigt werkwijze: 'Situaties voorkomen' Headliner.nl",
       "source": "Google Nieuws Transfers",
       "pubDate": "2026-12-08T07:39:00+00:00",
       "image": ""
@@ -458,14 +538,6 @@
       "image": ""
     },
     {
-      "title": "Bevestigde transfers van spelers naar Pattani FC - www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeTRtSUF6ZE5aYTg5bktPQmpCZEdYUjNfTWN2bG9SaThfNHRRUjUwZ0g1MGF6Q0JieXZ4RmsycnBocURZVDNIdmdxVG9oVlBDbkNnQ0tKZWljZ1YzS2F4UXd3MFZYNW1LTnpkQldvSHRHajRzV0pnUVI0S18yUWRBdA?oc=5",
-      "description": "Bevestigde transfers van spelers naar Pattani FC www.footballtransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T00:23:45+00:00",
-      "image": ""
-    },
-    {
       "title": "The best goals from round two of the FA Cup",
       "link": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
       "description": "Watch the best goals from round two of the FA Cup.",
@@ -562,84 +634,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png"
     },
     {
-      "title": "Live. Transfernieuws 7/12: Ex-Bruggeling op radar Club Brugge - Voetbalkrant.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHNQX0dJUlhiYktLbFFVNzVjRk5kMzdUZ0Z3S1ZGQXJ0SGd1STlKRkl0bVJSdjBrQlVaRmprZURHaEhMWXh0aWE5UF92Tmt1UmJfc3FnV3hRak9oX3pBa3dqNEtJRUROYlczQWhETnlUVTRsVzFTYVROS0FqUGZkZGhnLWRfRnJmZUhDVnFOQXlPc1JIaFpuR2ljZ3E0eEN2MVBieTJMU3pDUdIBrwFBVV95cUxOV19TVmZLUTBMR1NMN3hRaExNTzBBZmZ1d29BZWx5eE8zNzZJSEFSWVBmbkNmOVZndGl4WXhhWUtEZWtySHgzVkIxc2xKY0pGc3E5RWE3OGhsRllTTGpuMWptQ053OWNNRDdVVVRPUlp4ZlBTNF9oVk1Sa3UtcVZ3cHgyS05oRkswUkFkeld4QlZFbG14SFRBQkpZdDkwdnEtWmRIbFMydnpKc2FsUTE4?oc=5",
-      "description": "Live. Transfernieuws 7/12: Ex-Bruggeling op radar Club Brugge Voetbalkrant.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T21:10:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Chelsea latest: Fabregas backs 'quiet' Alonso to succeed at Stamford Bridge",
       "link": "https://www.skysports.com/football/live-blog/11661/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "description": "",
       "source": "Sky Premier League",
       "pubDate": "2026-12-07T21:00:00+00:00",
       "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829"
-    },
-    {
-      "title": "Arsenal en Brighton volgen Milan-talent Alphadjo Cisse, januari-vertrek 'niet uitgesloten' - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSkU2Nzl0RzBfNzNyOEdxZ0lEb2RLMmU2d21ROEJGbGRjSEx4NFlJbjNyMlNiNlJnWHA4aTQ2dloxdUQzU3F2VGJxenZfTEU?oc=5",
-      "description": "Arsenal en Brighton volgen Milan-talent Alphadjo Cisse, januari-vertrek 'niet uitgesloten' 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-07T20:12:49+00:00",
-      "image": ""
-    },
-    {
-      "title": "Tweede breuk in zeven maanden voor Eric Meijers: oud-trainer van Helmond Sport per direct weg bij tweedeklasser - Eindhovens Dagblad",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaXdnTUZ6ZFJEeWdnakRoN0FOa3B5d2lMTERRc21XMDF5X3lBRnBTWVBsVFJzb0s0REJ4QlNVeG04c090ZkJFUHZab2xEME5ZRlZKQWNpZ2NNRFZQaWNFY1dEU1F2UDFzODFKMGlranh1NlpZUlVpRnFzdGc4bGlqZ2g0dzdwQWdoM1lPcWtsLTdDRW5vQ21peWMxeXVaX3Z5V1lUalB2RTMzelFKOTU2MHRTc1R0bm9vSGhWaEF4dFRfSnYtQ0xfb1JhbVNtRWVMZVU1aFFKN1d0WGpR?oc=5",
-      "description": "Tweede breuk in zeven maanden voor Eric Meijers: oud-trainer van Helmond Sport per direct weg bij tweedeklasser Eindhovens Dagblad",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T19:51:01+00:00",
-      "image": ""
-    },
-    {
-      "title": "Man Utd drawn away to Chelsea in FA Cup third round",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
-      "description": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T19:31:34+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc6/live/ec874e80-f272-11f1-bd79-bb64d71299ee.jpg"
-    },
-    {
-      "title": "Man Utd face trip to Chelsea in FA Cup third round",
-      "link": "https://www.skysports.com/football/news/11095/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
-      "description": "Manchester United have been drawn against Chelsea in the FA Cup third round.",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-07T19:10:00+00:00",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-manchester-united_7427338.jpg?20261207191118"
-    },
-    {
-      "title": "The unexpected and surprising details in the 958-page Man City document",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-      "description": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T18:37:10+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2538/live/75119ab0-f266-11f1-96a0-edd3735fea89.jpg"
-    },
-    {
-      "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo?at_medium=RSS&at_campaign=rss",
-      "description": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T18:23:54+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "title": "BBC Women's Football Weekly",
-      "link": "https://www.bbc.co.uk/sounds/play/p0przmj5?at_medium=RSS&at_campaign=rss",
-      "description": "What changes are we seeing in the Lionesses squad as the 2027 World Cup approaches?",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-07T18:22:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
-    },
-    {
-      "title": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd - 1Twente",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORDVoczRnOTJEYzN3Z1Y5enVNcmMyTGlYeHd0UmtyLVJLSEc2eVZzZmIyMzJtZlBXblpUYnptVUFPZEVlLVYtZVlVR3ZVVF96MUxWTURxcmE5cjFaZXd5emRkS00yV0ZwSE5UZklZNTBnWlBTaHVoQnJxWWoya2QwY1pNWGl1a1NSWVMzd3luczFrNXNFY3c?oc=5",
-      "description": "'Het wordt saai als je alles wint' | 1Twente VoetbalTijd 1Twente",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-07T18:03:45+00:00",
-      "image": ""
     }
   ]
 }
