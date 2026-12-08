@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-08T21:11:21.285067+00:00",
+  "updatedAt": "2026-12-08T22:15:49.000145+00:00",
   "articles": [
+    {
+      "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+      "link": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
+      "description": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T22:00:00+00:00",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-bruno-fernandes_7428207.jpg?20261208204557"
+    },
+    {
+      "title": "Late PSG leveller denies Villa memorable win",
+      "link": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
+      "description": "Aston Villa were cruelly denied a memorable Champions League win over Paris Saint-Germain as Willian Pacho's late goal earned the holders a 1-1 draw.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T22:00:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-pacho-psg-villa_7428277.jpg?20261208220058"
+    },
+    {
+      "title": "Raphinha fires Barcelona to statement victory over Man City",
+      "link": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+      "description": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T22:00:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-raphinha-barcelona_7428276.jpg?20261208215953"
+    },
+    {
+      "title": "Blackburn hit back to hold Norwich",
+      "link": "https://www.skysports.com/football/blackburn-rovers-vs-norwich-city/report/560727",
+      "description": "Blackburn scored twice in three minutes to produce a stirring second-half comeback and secure an unlikely 2-2 draw with Norwich.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T21:30:00+00:00",
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-baradji-blackburn-rovers_7428236.jpg?20261208212649"
+    },
+    {
+      "title": "Wrexham see off Charlton",
+      "link": "https://www.skysports.com/football/wrexham-vs-charlton-athletic/report/560733",
+      "description": "George Thomason's spectacular strike and a late Jacques Ekomie header gave Wrexham a 2-0 victory over Charlton at the Racecourse Ground.",
+      "source": "Sky Sports",
+      "pubDate": "2026-12-08T21:30:00+00:00",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-george-thomason-wrexham_7428232.jpg?20261208211642"
+    },
     {
       "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
@@ -50,7 +90,7 @@
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jude-bellingham-real-madrid_7427877.jpg?20261208131946"
     },
     {
-      "title": "What a free-kick! Lankshear puts Boro ahead at West Ham LIVE!",
+      "title": "Lankshear nets free-kick as Boro win at West Ham LIVE!",
       "link": "https://www.skysports.com/football/west-ham-united-vs-middlesbrough/live/560732",
       "description": "",
       "source": "Sky Sports",
@@ -82,15 +122,7 @@
       "image": ""
     },
     {
-      "title": "Fermin Lopez strikes for Barca in breathless clash with City LIVE!",
-      "link": "https://www.skysports.com/football/barcelona-vs-manchester-city/live/577689",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-08T18:30:00+00:00",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lopez-fermin_7428205.jpg?20261208204618"
-    },
-    {
-      "title": "Glorious Goretzka goal puts Villa in front against PSG LIVE!",
+      "title": "Pacho rescues a draw for PSG at Aston Villa LIVE!",
       "link": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/live/577688",
       "description": "",
       "source": "Sky Sports",
@@ -106,11 +138,19 @@
       "image": ""
     },
     {
-      "title": "Van afgeketste transfer naar PSV-basis: 'Dit is de mooiste club van Nederland' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcG82LThLZHEtMjVBWEJiSlZYQkRDUkQ0NWFuaXpUbGREZkxpY0R1RUdDVTM0NmZxWDFFV3dTb0dMOGJacF92NVQ0eG5ocVp6djVRRm9LanB3VUpMeGp4WnlOeWlBTFl3bUx4ODB1SnAtanVCUEVuV25aT3Rab1dDaTV6YWZ0a3ZzczhkcHlDSHhpMTJTd1hEdktNU1NIU3hRa21xVnpUcw?oc=5",
-      "description": "Van afgeketste transfer naar PSV-basis: 'Dit is de mooiste club van Nederland' VoetbalPrimeur",
+      "title": "Hubert waarschuwt Belgische clubs na vele trainersontslagen tot dusver - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHcyd1BFeVpDZnd0QUdYejZfaDJHZEZsZHJtQWdrQXpsRk13S08yRWFLYnJ4RlBZZk1oVGJqUmxJNVJiUUVuM2Vwd1VLbHJ1REVkQmhtMkd3bDVMajl2NElXTHk1MG4yLXVGYkEzV2Y4cl9mcGg4R0UyTzFyTlEtaUt4S1RDMDNSTDBaaXNaZ1AzUkJFQnFobzA1eFppcjRvcWRDUk1JbkNRcmxuc1h5SjNxdmtQOHM?oc=5",
+      "description": "Hubert waarschuwt Belgische clubs na vele trainersontslagen tot dusver VoetbalPrimeur",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T18:14:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Marathón uitslagen, programma en statistieken (29 nov.) | All Football - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CY0lzVFRfLWNzRnBwSEZ4Q2l5OVJBRGxBYXZVdjN1cmFvZmNPUFI0Ujg5ZHQwN014OXNFV2lzWEsxZWpraG5haVN3bDhvbVQwUlRTaHlpTXpzQQ?oc=5",
+      "description": "Marathón uitslagen, programma en statistieken (29 nov.) | All Football 懂球帝",
       "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T18:07:00+00:00",
+      "pubDate": "2026-12-08T18:12:18+00:00",
       "image": ""
     },
     {
@@ -162,12 +202,12 @@
       "image": ""
     },
     {
-      "title": "Man Utd leading RB Leipzig against run of play LIVE!",
+      "title": "Reaction after Man Utd's draw with Leipzig LIVE!",
       "link": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
       "description": "",
       "source": "Sky Sports",
       "pubDate": "2026-12-08T17:00:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-man-utd-rb-leipzig_7428211.jpg?20261208205142"
+      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-rb-leipzig-man-utd_7428248.jpg?20261208213157"
     },
     {
       "title": "The emails that first revealed how Man City planned to falsify their accounts",
@@ -176,14 +216,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-08T17:00:00+00:00",
       "image": "https://e1.365dm.com/26/09/1920x1080/skysports-manchester-city-man-city_7365014.jpg?20260930153117"
-    },
-    {
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "description": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-08T16:59:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg"
     },
     {
       "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
@@ -200,6 +232,14 @@
       "source": "BBC Sport",
       "pubDate": "2026-12-08T16:21:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg"
+    },
+    {
+      "title": "Van afgeketste transfer naar PSV-basis: 'Dit is de mooiste club van Nederland' - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcG82LThLZHEtMjVBWEJiSlZYQkRDUkQ0NWFuaXpUbGREZkxpY0R1RUdDVTM0NmZxWDFFV3dTb0dMOGJacF92NVQ0eG5ocVp6djVRRm9LanB3VUpMeGp4WnlOeWlBTFl3bUx4ODB1SnAtanVCUEVuV25aT3Rab1dDaTV6YWZ0a3ZzczhkcHlDSHhpMTJTd1hEdktNU1NIU3hRa21xVnpUcw?oc=5",
+      "description": "Van afgeketste transfer naar PSV-basis: 'Dit is de mooiste club van Nederland' VoetbalPrimeur",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-08T16:11:38+00:00",
+      "image": ""
     },
     {
       "title": "Manchester City say their defence is irrefutable - this is their argument",
@@ -266,11 +306,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7cb/live/21fa0080-f30e-11f1-88b9-059a8c8889e3.jpg"
     },
     {
-      "title": "Albertini prijst Amorim: 'Zijn Milan heeft een internationale dna en speelt aanvallend voetbal' - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Jd1RIX2dkWi1TdkdrZmw3TVUwaUNSRjlQc3dRelZDMDN5ZUQzMlltaUNzV1VoR0tlZzBMRnJsLWJjdk1JdDdQUnM2WGplMlE?oc=5",
-      "description": "Albertini prijst Amorim: 'Zijn Milan heeft een internationale dna en speelt aanvallend voetbal' 懂球帝",
+      "title": "Amrabat prijst FC Utrecht-trainer Otten: 'Hij is een beetje een kleine generaal' - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwT0ZBekJsd3VyUGxDQzF2ZThrS0oyeU1CQXNSU1NuN1lEcGxUWFVGS1M2aF9TZ0YyTG9ndUVZWDhDeWFtWmRmd2VIQjVXdGM?oc=5",
+      "description": "Amrabat prijst FC Utrecht-trainer Otten: 'Hij is een beetje een kleine generaal' 懂球帝",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-08T14:49:53+00:00",
+      "pubDate": "2026-12-08T14:44:31+00:00",
       "image": ""
     },
     {
@@ -314,14 +354,6 @@
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
     },
     {
-      "title": "Bevestigde transfers van spelers naar TSV Cossebaude - www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW5NVHExNnFSdHpXYzV6REFJLTNZV2VDWE5jWFdZaTVKRENCeVR2RGx2UXVNaFNfNWx6Z1VIdHFWWWRqSUEzYWdVUWNvTGotLXNhcjhnUjZKMjExZC1WekVtVmpYV3VNTjgzZ1J1TUp3UDN1UGhTZ0QxZ05HOGUwNGdjR2lxUQ?oc=5",
-      "description": "Bevestigde transfers van spelers naar TSV Cossebaude www.footballtransfers.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T13:54:21+00:00",
-      "image": ""
-    },
-    {
       "title": "Bewondering voor 'iconische' Atlético Madrid-trainer Diego Simeone: 'Je moet het maar volhouden' - Sportnieuws.nl",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPemtuaWhEUVFtbDhBTHNFcW9Cam9lWG5XZFg2dzB0QkNFQ2h3cDBXQmNTUWM1TzVfT2tRWllwSEFBYmZtUVlFT2o2R01HODFaQzB3eS05SDN2cGdHalBINUtUTDY1eXRqTUJxQ3hERnJDakR5SWU2eHpRVFdCeVl5aFBNRHduQUFNbFlXMUJrWHNURzRZNjl0UUVaX1RyblJYWTBUVU5NWDJPRUh0RDFQSHdwblMtTDBnMXlaSUV0bndnazZXLUREMjlEUkVHU1JnOE1XVTJOUTRtakVzVDdpVUhNSm1TZFQ0cGE3bmZQOUhFQnM?oc=5",
       "description": "Bewondering voor 'iconische' Atlético Madrid-trainer Diego Simeone: 'Je moet het maar volhouden' Sportnieuws.nl",
@@ -330,19 +362,19 @@
       "image": ""
     },
     {
+      "title": "Transfernieuws en Transfergeruchten 08/12: Bakayoko - Ricca - Voetbalkrant.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMG1EYWlZVTQ5RW1ISkJ2WFFhLTg0TW12MkZBSGZWNjZVQk92T3ViR1ljMFZiYVlMNDBKRTh0QnEwUTJfU0ozX2ZLMEdjZ3FBZ3M1NlJULWd3X1ZUdWpwaGpZN1R2TkJyTWV3Xy02SDJfbml4eUZMQ0FjUU1lQmRadVV0REpnUQ?oc=5",
+      "description": "Transfernieuws en Transfergeruchten 08/12: Bakayoko - Ricca Voetbalkrant.com",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-08T13:40:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Dick Schreuder mist Europa League-duel NEC door privéomstandigheden - Eurosport",
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOUENZWEMybDZqRUVFcFVJTFJmTlFNQU5PUTk5eEpXcUNTcEdCbkF1S1RWbnhWMlpzZnVpekxVMnBtUzlrSll1b0tFM3puQmVzbF8tUnVVaHg1Vmc1TWx0YTdZWkhnT1dsbUdacUpvTTQzVEFrbU1YUHY2ME9oN3lITDdHVlEyS2xHbEQxcmV6YTA4NGNUeFdGZGxnVm1lcmFKZ3lrNlZ4UVRXdXV0SktSTDdhc2tGNmdhV2RROURGXzRVNU1PeEt6M0txZWtEenlYR3F0eHIyajFkMXY4eWVVc3FKbk9iY09mSjF0a2VueHJadmE3M0JRT0h3cmYxMTlYT2M4RnNaeHpMamJyeGE2TVJ0eU1VcEZyWXY0MWsxb0FVcU8yWU9qdXQxeWJJZ0pwOXIw?oc=5",
       "description": "Dick Schreuder mist Europa League-duel NEC door privéomstandigheden Eurosport",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-08T13:38:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Mario Brlecic statistieken: doelpunten, assists en wedstrijden per seizoen | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zR1U0V0NYNHpacW5PQmJGVUxPY3ZBWi1tamFNLXNFeWlFVEZpanJSQjBVa3VSTlYtcl9QZUdNT2VJdEFZYWhBbW8wd1VVck16SkVOaw?oc=5",
-      "description": "Mario Brlecic statistieken: doelpunten, assists en wedstrijden per seizoen | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T13:31:02+00:00",
       "image": ""
     },
     {
@@ -498,14 +530,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af4b/live/4cabb100-f24d-11f1-9dd6-fbf6818d6ef3.jpg"
     },
     {
-      "title": "Karbala selectiewaarde: marktwaarden van spelers | All Football - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LVXNuLWZkRzh5U0xPT0szOTlpWEFPSnc0d3cxNkEwUkdYMnFuNjR3ZUdYMDYtT1A0MFJEdW92SmlzYnkxNFIwTDg2OWtOb0FNU0NaWlVZNENFdk51MlptWDlfb2s?oc=5",
-      "description": "Karbala selectiewaarde: marktwaarden van spelers | All Football 懂球帝",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T10:38:01+00:00",
-      "image": ""
-    },
-    {
       "title": "Makelaarskantoor dient klacht in tegen FIFA na transfer Ricca naar Club Brugge - VoetbalFocus",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xX2NLU0lOMFdFaklTY3VRTFZOdXU3czMtYUlzQkJuaXNMV1dZYXhCcHk3WlRzQWx1OFJtLVlTMDBKLUIzWTBSeWJOdmc0TklRZXZ4ay1iYnJzMHlLTkJrV2lGUWdvVmlSSjhqNEJOZE9wNXdTdER4Z01sdVplQQ?oc=5",
       "description": "Makelaarskantoor dient klacht in tegen FIFA na transfer Ricca naar Club Brugge VoetbalFocus",
@@ -536,30 +560,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-08T10:00:00+00:00",
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7371338.jpg?20261008143645"
-    },
-    {
-      "title": "Karl Vannieuwkerke haalt uit na woelige periode bij KVDO - Voetbalkrant.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDZZWVZwUDNtanFUYzd1V3BIVjl2YmEzTGVPVE8yZVA1bks3YWdhVlhQZXBRdkJWQkYtZnZXRUhmMWFGMVBVQ3psX3hPbEVSanpfT09ieFZvRWRQcDJUN3J4Nk9WV080NFRHbGlSOVdLRjZhSFNPVU02bV8tblNudTJ1S0d4eFVoaG9fZzRMcnd3eTVGTExpdGZHdkF4YVZUSm9PTmY0UWVyOHBJWU1lZ3JkZUJLOHNndTVPcmtSdEJZRHF2SUpoTmRVQ1pTWlFEZjhvNU95UGdBVDJ40gHiAUFVX3lxTE9kSzB5ZXFYRklTNTQ5OVlCVmExdzdoQks4cnI5U1hwUzV0RXhkOFFjcTNVbnFIbjRXcnJZaDd0YkU0c0hybDRwbVM5MklfQlRIZTBFOF9vQVVnRjRhUU9jTUJTeVpyQWZEVlRycnM0eHFRMlBLTEJWRGt5MEg3YXhpbGNSMFJNWXJTb0VQYUYtTmpsRENBSUEzaENaNklXYU1IUDdUOXdKcTZVQjBCeUZlUWZGSE51RGJiYU1lUldKNC1GV3lZbEVhV3VfeXR3OE9YamJrXzR3c2YzNEtQUzZaS1E?oc=5",
-      "description": "Karl Vannieuwkerke haalt uit na woelige periode bij KVDO Voetbalkrant.com",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-08T10:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "How to follow the Champions League on the BBC",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5yw79e4zgdo?at_medium=RSS&at_campaign=rss",
-      "description": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-08T09:51:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/291a/live/f0a04d80-aac6-11f1-8881-75c1b8a858c8.jpg"
-    },
-    {
-      "title": "Boyd: Points over performance for Rangers amid 'incredible run'",
-      "link": "https://www.skysports.com/football/news/11095/13621452/rangers-kris-boyd-happy-with-points-over-performance-as-derek-mcinnes-side-extend-winning-in-scottish-premiership",
-      "description": "\"The reality is, win games of football and see where that takes you.\"",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-08T09:44:00+00:00",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-hibs-easter-road_7427696.jpg?20261208103525"
     },
     {
       "title": "NEC-trainer Schreuder doet onthulling: 'Dan stuur ik ze na lunch naar huis' - VoetbalPrimeur",
@@ -602,14 +602,6 @@
       "image": ""
     },
     {
-      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
-      "description": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-08T08:59:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee8d/live/b85a6c20-ef28-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
       "title": "Luuk Admiraal met jubileumgoal op kop én dicht bij persoonlijk record - pzc.nl",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2ZvVjM2Q0hYS2hxQXBEVDBkWGZhRko3TUp1NFdhc3F5V3lqd2Z4SktTSlduX2hDZ1l0UlhwVUJfV05TX3dzTEJxWDdiTWhld2RkMmRXbmlZbzA4OTdabkNULUNsRU9qZ3pRM2VIZkczWXRVNnBqTzV3OV9NemdudmR1NDJBYTRLYXRaRUFEWWp2ZnZUZ1Z1LVR3bEo0UFBqb2U1ckxlcHNQbll2Wi1Gb3otNA?oc=5",
       "description": "Luuk Admiraal met jubileumgoal op kop én dicht bij persoonlijk record pzc.nl",
@@ -639,6 +631,14 @@
       "description": "Kraay ergert zich: 'Ajax-trainer Míchel blijft hem vervloeken, stop daar eens mee' VoetbalPrimeur",
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-08T08:24:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Antwerp zoekt naar nieuwe trainer: de mogelijke opvolgers van Compper - VoetbalPrimeur",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmxTZTFVbVg4WUZkd3JkSUNKVEwyTWhFTWZuRmZ0anBERXY2aUhqR1lhQmdWN3NQbU9YMEt2Yy1VbWZYMkR3cXRKcnBOM2piTHhHOWxEekJtb1EyVTNrZnV1WEFsc0ttNzg2T3JUaUtGRnpueEk4QWFIMUR5b0tFUmk4clhMbWE1ZzJsZmh3UnVzQmVxc2N0Sm8tdVFlQUNnZkVab01UUVc2SGc?oc=5",
+      "description": "Antwerp zoekt naar nieuwe trainer: de mogelijke opvolgers van Compper VoetbalPrimeur",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-08T08:13:00+00:00",
       "image": ""
     }
   ]
