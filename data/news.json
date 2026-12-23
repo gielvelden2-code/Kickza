@@ -1,12 +1,100 @@
 {
-  "updatedAt": "2026-12-23T00:32:47.359561+00:00",
+  "updatedAt": "2026-12-23T07:20:44.725450+00:00",
   "articles": [
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
+      "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-23T07:07:41+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+      "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "source": "BBC Sport",
+      "pubDate": "2026-12-23T06:57:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Top 15 Eredivisie-transfers zomersom 2025: Brandt en Weghorst blinken uit - Head Topics",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmg2cDlBTXJObmFNSkhhV1E0bnNwa1Zva1NJUXAxUjlsSG9ZMENaUXNtUkpJdDBZbTRmaEJXeEtvTGxrQnJrTWxyRkVGQUhDcnVNS2lnLWRRWHdNaE9ocU8zaFU0VElWU3hFaUtPc2RlcXRyb2QxdGZWd3B2WWd1OXhoWnY1Q2hKY3R0RFoxQklMV1N4eHc?oc=5",
+      "description": "Top 15 Eredivisie-transfers zomersom 2025: Brandt en Weghorst blinken uit Head Topics",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T06:38:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Beste Eredivisie-transfers 2026/27: de 15 beste aanwinsten tot nu toe - Voetbalzone",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa01wMGxZbjRiNzZyZzFJRmxoUmZKdnNvbEZjYy05WVhORDVXOUJFVHN0M01lRUg2V0lIV3NWaDBsT3VHcHBYWkNaU3hfMVltUUVrdktuVXhBLUZTOXRBbXptaHhqd2t2VTU2N05fWVJ2WGk2b1ZXUW15ckFIRDd2QWthM2hJdHBkaE9WYXYyM3NTRGd1NEdyN19xX3hwMzktOHF1Um9XZU5RbTZ1WG96TzJsUEZlVEJTaExQbnc3RFRJNWRqbnc0?oc=5",
+      "description": "Beste Eredivisie-transfers 2026/27: de 15 beste aanwinsten tot nu toe Voetbalzone",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T06:30:59+00:00",
+      "image": ""
+    },
+    {
+      "title": "Laporta spreekt 650 La Masia-spelers toe: 'Jullie zijn het heden en de toekomst' - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4WWVRU3lWQ0lRYkRYTlNFbkFKU1ozdmQtQUJkaUJGRjEzaHdQREpnVV9sWjNBZG5tSzlpRmpVOVVDV1U4dkRnX1hidk82RG8?oc=5",
+      "description": "Laporta spreekt 650 La Masia-spelers toe: 'Jullie zijn het heden en de toekomst' 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T04:10:14+00:00",
+      "image": ""
+    },
+    {
+      "title": "Juventus verslaat Roma met 3-0, Kolo Muani scoort in de 18e minuut - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wT19yZkxMb0N4b2ZaWDlzdVJJSHp6aEZ4eWFmMXFCaVZmY1ZlcFphNkVaZDMzTnNCbGd1RUt0bUFCZW5aazdpMGs2NGJVRXM?oc=5",
+      "description": "Juventus verslaat Roma met 3-0, Kolo Muani scoort in de 18e minuut 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T04:09:56+00:00",
+      "image": ""
+    },
+    {
+      "title": "DOSSIER: Transfers wintermercato 2026/2027 België JPL - VoetbalBelgie",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pWFhJXzlFUUtZOVFoTk5iMEpncm1PQmtoU0dRN2N3b1RqWkQxZEUyYlpKSEFqZ3NodG40QTJKZzlTNjRBSnBDcGxscEdPUnptNllxdGFZN3MxcW1IemowcVNibWc1SnVndWh0c1VjMVU4TFVIRXFN?oc=5",
+      "description": "DOSSIER: Transfers wintermercato 2026/2027 België JPL VoetbalBelgie",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-23T03:56:23+00:00",
+      "image": ""
+    },
     {
       "title": "Dick Schreuder dreigt NEC te verlaten voor avontuur in Amerika - De Telegraaf",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVXgxal9hdlRhVjktdTJIZHQtck1qRGZXYWpSZWotNFVzVzY5U0V2bFVJSlQ5ZDJrbEl0QUdoWDdXRFlrMVo5S1NEMVN5akwxbnlFb3g2a2JtSWNlTGxfRVBqWGk0WkVUMG5meVp1bjBYdFpCRU14WjNuVlY2a19hNzFUMUdvMEZOYnhfazlVVUdsb2liN2s4bzF1bGdqWDhRSDNTUWV3dWNCcXJPbFNFRTBZcWp6dnlPT194RF9JZTBTSzZEczZiampnSmd1elBPMGF6YklDeDBMVEkwMXFheDBSMXhaWkVNWm9fUDhSazhtU0ZQd2RrUUdFVUQwR2hzTzVCWW9GbkJmblU0U05wc2FZckxFZkE2?oc=5",
       "description": "Dick Schreuder dreigt NEC te verlaten voor avontuur in Amerika De Telegraaf",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-23T00:23:22+00:00",
+      "pubDate": "2026-12-23T03:22:10+00:00",
+      "image": ""
+    },
+    {
+      "title": "Zothwane over ontbreken Buthelezi bij Sekhukhune United: 'het waren blessures en blessures' - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lOEIycHdINTJYc1FsMF9FSWEzSlVfdi1FN0pHck5CRXFRZWFMYlhYSVppWl83TXBCVnoyY3ZwSks4aUlHdnVIaVBlcTlOX3M?oc=5",
+      "description": "Zothwane over ontbreken Buthelezi bij Sekhukhune United: 'het waren blessures en blessures' 懂球帝",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-23T03:17:39+00:00",
+      "image": ""
+    },
+    {
+      "title": "PSV wil Ilyes Hamache halen en hem daarna nog een half seizoen bij SC Cambuur laten - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vQjBBZ3oxN2ZVSnhhTG1JenE5Y19YOHlFWkd1SWlrbHBkWHNVeHVWT1Uyb2xTOF9jdV9VWUFWcGpfV2FPVUswcUpiaTR3XzA?oc=5",
+      "description": "PSV wil Ilyes Hamache halen en hem daarna nog een half seizoen bij SC Cambuur laten 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T03:17:17+00:00",
+      "image": ""
+    },
+    {
+      "title": "Manchester United haalt Chido Obi terug van Willem II na zeven invalbeurten - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoYThxb2d5MU0zVVFKNmhOQWZPNlBCTlVWcjREQ3FPNzRvY3VPajZNNEhsbUdsdFRpeEE5VU1xYXlvUVkxVGZTQjBFVlRhWEE?oc=5",
+      "description": "Manchester United haalt Chido Obi terug van Willem II na zeven invalbeurten 懂球帝",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T03:14:15+00:00",
+      "image": ""
+    },
+    {
+      "title": "Denzell García, één stap van de versterking van Atlas - Tu Futbolero",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdnpXS1RfSzBaTC1YZzNjQ3BZa2hlTU44aEl3SEZkemJMUTNPYW8zWWk0YTVaOUd2Sy0xWnU4TDlIdFNESUxsR2hxMzRySTVkUWlKRDRSVVVMbjltV1hyZHBOOEFFUDdsYndsb2xzS3VJRE9jNFhnb1FVenVBX0FnMzhObzc3RThQZkJsbHliUGI1aHU5SGx1Zmc3cWRXQQ?oc=5",
+      "description": "Denzell García, één stap van de versterking van Atlas Tu Futbolero",
+      "source": "Google Nieuws Transfers",
+      "pubDate": "2026-12-23T01:49:04+00:00",
       "image": ""
     },
     {
@@ -34,6 +122,14 @@
       "image": ""
     },
     {
+      "title": "“Als ik ooit nog trainer wil worden in nationale, is het nu”: ex-Rode Duivel Tom Soetaers stopt na tien jaar bij Out-Hoegaarden - Nieuwsblad",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQW0yMHd1WVVPeUhLeXFvaEEzU2xCOEMwYl9SSFNKNERqNFRYYkpyU1JnWm1hbms4SGRrZS1TMVpGOVdhYktWcEk5T0V4QUE1YlN6TXBlTzYwOTB3MGtUa000em93d0EweXV2b1EtUUU5ejBMcG5nVnFjaklJQ2t5cGhzOFByNVkyN0FTVlZYVGtVckJuY0RhWGM2TW13RTk1eDNxeUh6NTFOYWNZdTVwNXlZQzBMVDMybzQxTlJrMDNpUTdNZDVNNmEyVnVJeHpCRWlsSVJNZ2VRWUlNZlNVMzNrYzBtS0owekRIZV8zN0lsM3JTeHpnSlluYnM4Y1pzM2ZIdFU0NHQzOXlpYVE?oc=5",
+      "description": "“Als ik ooit nog trainer wil worden in nationale, is het nu”: ex-Rode Duivel Tom Soetaers stopt na tien jaar bij Out-Hoegaarden Nieuwsblad",
+      "source": "Google Nieuws NL",
+      "pubDate": "2026-12-22T23:02:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Radio-dj Wijnand voorspelt grote PSV-transfer: 'Hij vertrekt voor heel veel geld' - VoetbalPrimeur",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUR3SFpQY01SNXBwVnJrRXZ4S1p4MGRZV3JPdk03WVkxZ3ZZM2hEWE5SeVNmVGM1SWUzOWdvVXNZY3JUSUEwVm12ZkxYbjdubFh5SlVPZklUSmZCZE9lX2FQWElvYXRwd250SXRlSnRQWHk1NmQ5MEdJU0xDZ09vSmc2enhGUTNRbnZDOXBrUHFPNmlwOUtSem9kWQ?oc=5",
       "description": "Radio-dj Wijnand voorspelt grote PSV-transfer: 'Hij vertrekt voor heel veel geld' VoetbalPrimeur",
@@ -48,30 +144,6 @@
       "source": "Sky Sports",
       "pubDate": "2026-12-22T22:51:00+00:00",
       "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-    },
-    {
-      "title": "Trainer en overige stafleden stappen per direct op bij Babberich: ‘Niet op één lijn met de spelers’ - De Gelderlander",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWVRUQ2JTTG1uZF82aFhnVEJneWNLb2lMYTFCQ0cxekxhSnJJbHZuNnNxd1R1bzA5cTVnVXVnNndWVkFBR3Fxc19lZGRkbE5KV3h6ZVRpNmdsOS00NkVsZE5xZngzVFp2VGZXQ2FEcW5fbkk2emgwanpTVEhyMU44VjgtQW5aZEZDck1FcF9JQXZfSkt4Vjl5WUNiUktld2NmX3p6TTlQQmhfZ2FZS1RjMWZQRHZaX0JMajdld2hHYVZlYWJFZEVITlJWc01hal9wUU1sazRXTFlRbVNHcDZmU0NwZw?oc=5",
-      "description": "Trainer en overige stafleden stappen per direct op bij Babberich: ‘Niet op één lijn met de spelers’ De Gelderlander",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-22T22:51:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "‘Barcelona volgt Tornike Kvaratskhelia in strijd met Bayern’ - VoetbalFocus",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96d3dVektHT1VIZTdTR2NlLWJ2WmhfVDliR1RoZ3JMU3dRS0NjUlU5d25LeG5pcXFPVVVpQnpndDhUcl9CRG9wdWF4TG9WZVlWN2R3RmpLV19hcWpnQUdBRk5nc1M0Yk1CRUppa3h4elNpTFc0RVhEZl9YUUlyZw?oc=5",
-      "description": "‘Barcelona volgt Tornike Kvaratskhelia in strijd met Bayern’ VoetbalFocus",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-22T22:40:21+00:00",
-      "image": ""
-    },
-    {
-      "title": "Ajax leidt de belangstelling voor Noa Lang van Napoli - Tu Futbolero",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSy1PTW9zRU51di1pMTlaUk5qQTNjN2JjT3V4NUFNcE8yaWVaMjloOXJ4X3ExcmdjdFUzdHkwT3RUOE10OTVCMUhNdVlZSUhjNmZOZUFsVGRXN3FtOVB5U0JTWnBMd0Q5Zmx1OWgzQmxhU1Rna1J2eF9qYWVGblBpZU9jRkdHMy1uSG9YUkRGdExneWx1SnMtU0hoVjZWR2c?oc=5",
-      "description": "Ajax leidt de belangstelling voor Noa Lang van Napoli Tu Futbolero",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-22T21:43:33+00:00",
-      "image": ""
     },
     {
       "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
@@ -338,28 +410,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg"
     },
     {
-      "title": "Léo Maná keert terug bij Corinthians en komt in de plannen van Seedorf - Tu Futbolero",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGN1NTFaOG44eXFRRzBEYUNjNG9FS0dJVk9GeUtUWktuMTAyWElJaDI1RWJibjRJSkE3UHVndVRuMkNWLWFOTWVlY2steUFfZzlqUE0zaHhMUWlhTWRVa3YzTV9rUmVETTZHeXk4Yy1qTW9rN0VEZTdoeGxES1lsbHM1b0ZIWXJoV3pwdjI1WG55ajZsOXVaYmRROFFKT1JRUGd4V2hn?oc=5",
-      "description": "Léo Maná keert terug bij Corinthians en komt in de plannen van Seedorf Tu Futbolero",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-22T15:30:55+00:00",
-      "image": ""
-    },
-    {
       "title": "Blackburn post loss of £15.8m despite player sales",
       "link": "https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo?at_medium=RSS&at_campaign=rss",
       "description": "Blackburn Rovers post a loss of £15.8m for the financial year ending March 31 despite a £9.1m profit on player sales.",
       "source": "BBC Sport",
       "pubDate": "2026-12-22T15:06:09+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6ef/live/a42261f0-fe0e-11f1-946f-6352b676968a.jpg"
-    },
-    {
-      "title": "“Als ik ooit nog trainer wil worden in nationale, is het nu”: ex-Rode Duivel Tom Soetaers stopt na tien jaar bij Out-Hoegaarden - Nieuwsblad",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQW0yMHd1WVVPeUhLeXFvaEEzU2xCOEMwYl9SSFNKNERqNFRYYkpyU1JnWm1hbms4SGRrZS1TMVpGOVdhYktWcEk5T0V4QUE1YlN6TXBlTzYwOTB3MGtUa000em93d0EweXV2b1EtUUU5ejBMcG5nVnFjaklJQ2t5cGhzOFByNVkyN0FTVlZYVGtVckJuY0RhWGM2TW13RTk1eDNxeUh6NTFOYWNZdTVwNXlZQzBMVDMybzQxTlJrMDNpUTdNZDVNNmEyVnVJeHpCRWlsSVJNZ2VRWUlNZlNVMzNrYzBtS0owekRIZV8zN0lsM3JTeHpnSlluYnM4Y1pzM2ZIdFU0NHQzOXlpYVE?oc=5",
-      "description": "“Als ik ooit nog trainer wil worden in nationale, is het nu”: ex-Rode Duivel Tom Soetaers stopt na tien jaar bij Out-Hoegaarden Nieuwsblad",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-22T15:02:00+00:00",
-      "image": ""
     },
     {
       "title": "Arsenal bottom of the class? WSL mid-season grades",
@@ -398,7 +454,7 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNDdzaEhtbW1ZT1lHRmJjdU5UQUpzUU95TkhuaEF2WDVkLXNXRmNzQ1NDWjB4c1ZmSGlEQmo5ZlJ3dDFOMTI2VXE5Z3dJeHRZWld5UURCM3Q4S1o1dk9GS0RsRnFqQUNHUGwxYUprak85M3hOMW1tN1Jjc1dJSFVtaTI4ajhZUHNYRGQ5TUZIRmZUY1RBSXVyV1ltR0s0U3hhZ3IySnAwNTBEUTgxMzBUWlZR?oc=5",
       "description": "Wie is Hugo Oliveira, de Portugese trainer die op het lijstje van Feyenoord staat? VoetbalPrimeur",
       "source": "Google Nieuws NL",
-      "pubDate": "2026-12-22T14:34:00+00:00",
+      "pubDate": "2026-12-22T14:24:03+00:00",
       "image": ""
     },
     {
@@ -584,62 +640,6 @@
       "source": "Google Nieuws NL",
       "pubDate": "2026-12-22T10:52:35+00:00",
       "image": ""
-    },
-    {
-      "title": "Man City appeal hearing concludes - this is what happens now",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-      "description": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-22T10:39:11+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"
-    },
-    {
-      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-      "description": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-22T10:12:36+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg"
-    },
-    {
-      "title": "'PSV denkt aan definitieve transfer van Braziliaanse aanvaller, vraagprijs bekend' - VoetbalPrimeur",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3dKMmg4STAzWmo1T1RFYzk1bWtkNVc5T0l0ckhPSlYyZDRkbE1XNkVHUGtWNm1lbXROTEplT2FXMlZVWVNpdUluTTNGbGhPWmFDQTZ1d0R5aWhoZjBZRE1nYXVLQnhLUXh5OWFLMk52NmRxQU1QdXVGSTNnd2JLbjY0NmZKdnZBaGhXd2o3dW02SHhOV1FVVG1hNVgxUFhIZkFfblVWQm1rNTMzX0oweHBIRDY?oc=5",
-      "description": "'PSV denkt aan definitieve transfer van Braziliaanse aanvaller, vraagprijs bekend' VoetbalPrimeur",
-      "source": "Google Nieuws Transfers",
-      "pubDate": "2026-12-22T10:10:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Which Premier League players are close to yellow-card suspensions?",
-      "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
-      "description": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-22T09:54:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77b/live/2efff980-fded-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
-      "title": "FC Porto-trainer Farioli ontevreden over defensieve zwakte na nederlaag van Famalicão - Head Topics",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2FnTHlqN3V1QXRwMDAwQUVrV3JjLWg1RW5rY2x2eldXb01QYWJWb2E5OTdVSUVEN0lNUjZRN19EQXloUEJyQXVKbHhBMG9EMFczRmU1SlpTaF9NTTZWSnpHb0stT2xEdmVETjNIb2xxZF9PUjNBd2xtOXdTU0VPM25RenFkYjB4NGFsU3JKRmpWbGE2cFRmb0Q3S2ZTc0U?oc=5",
-      "description": "FC Porto-trainer Farioli ontevreden over defensieve zwakte na nederlaag van Famalicão Head Topics",
-      "source": "Google Nieuws NL",
-      "pubDate": "2026-12-22T09:38:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
-      "description": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-      "source": "BBC Sport",
-      "pubDate": "2026-12-22T09:37:14+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg"
-    },
-    {
-      "title": "Man City latest: Atletico interested in Ait-Nouri",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "description": "",
-      "source": "Sky Sports",
-      "pubDate": "2026-12-22T09:30:00+00:00",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453"
     }
   ]
 }
